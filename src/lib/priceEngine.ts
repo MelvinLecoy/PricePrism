@@ -50,6 +50,9 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   KZT: { symbol: '₸', perUsd: 463.09, decimals: 0 },
   INR: { symbol: '₹', perUsd: 92.74, decimals: 2 },
   VND: { symbol: '₫', perUsd: 25990, decimals: 0 },
+  ZAR: { symbol: 'R', perUsd: 17.44, decimals: 2 },
+  ARS: { symbol: 'ARS ', perUsd: 1630, decimals: 0 },
+  CLP: { symbol: 'CLP ', perUsd: 1030, decimals: 0 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);

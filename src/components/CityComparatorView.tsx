@@ -27,12 +27,12 @@ interface CityComparatorViewProps {
 }
 
 const INTERESTING_PAIRS: Array<{ a: CityId; b: CityId; label: string }> = [
+  { a: 'CapeTown', b: 'Johannesburg', label: 'Cape Town vs. Joburg' },
+  { a: 'BuenosAires', b: 'Santiago', label: 'Buenos Aires vs. Santiago' },
   { a: 'Mumbai', b: 'NewDelhi', label: 'Mumbai vs. New Delhi' },
   { a: 'HongKong', b: 'Shenzhen', label: 'Hong Kong vs. Shenzhen' },
   { a: 'Almaty', b: 'Tashkent', label: 'Almaty vs. Tashkent' },
   { a: 'HoChiMinhCity', b: 'Hanoi', label: 'HCMC vs. Hanoi' },
-  { a: 'HongKong', b: 'Singapore', label: 'Hong Kong vs. Singapore' },
-  { a: 'Beijing', b: 'Chongqing', label: 'Beijing vs. Chongqing' },
   { a: 'NYC', b: 'SanFrancisco', label: 'NYC vs. San Francisco' },
   { a: 'Zurich', b: 'Budapest', label: 'Zurich vs. Budapest' },
 ];

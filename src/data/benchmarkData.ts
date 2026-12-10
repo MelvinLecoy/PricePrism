@@ -4,14 +4,16 @@ export type CityId =
   | 'Moscow' | 'StPetersburg' | 'Kyiv' | 'Rome' | 'SanFrancisco' | 'Vancouver'
   | 'Toronto' | 'Melbourne' | 'Budapest' | 'Bucharest' | 'Madrid' | 'Lisbon'
   | 'Beijing' | 'Chongqing' | 'HongKong' | 'Taipei' | 'KualaLumpur' | 'Jakarta'
-  | 'Shenzhen' | 'Tashkent' | 'Astana' | 'Almaty' | 'Mumbai' | 'NewDelhi' | 'HoChiMinhCity' | 'Hanoi';
+  | 'Shenzhen' | 'Tashkent' | 'Astana' | 'Almaty' | 'Mumbai' | 'NewDelhi' | 'HoChiMinhCity' | 'Hanoi'
+  | 'CapeTown' | 'Johannesburg' | 'BuenosAires' | 'Santiago';
 
 export type CurrencyCode =
   | 'USD' | 'GBP' | 'JPY' | 'BRL' | 'AED' | 'CNY' | 'SGD'
   | 'CHF' | 'EUR' | 'KRW' | 'AUD' | 'THB' | 'MXN'
   | 'RUB' | 'UAH' | 'CAD' | 'HUF' | 'RON'
   | 'HKD' | 'TWD' | 'MYR' | 'IDR'
-  | 'UZS' | 'KZT' | 'INR' | 'VND';
+  | 'UZS' | 'KZT' | 'INR' | 'VND'
+  | 'ZAR' | 'ARS' | 'CLP';
 
 export interface CityMeta {
   id: CityId;
@@ -1211,6 +1213,126 @@ export const CITIES: CityMeta[] = [
       pubBar: 'Tay Ho & Old Quarter craft/Western pubs (Standing Bar, Furbrew, Turtle Lake Brewing)',
     },
   },
+  {
+    id: 'CapeTown',
+    name: 'Cape Town',
+    shortName: 'Cape Town',
+    country: 'South Africa',
+    region: 'Africa',
+    currency: 'ZAR',
+    currencySymbol: 'R',
+    fxPerUsd: 17.44,
+    color: '#0077B6',
+    zoneADesc: 'City Bowl, Gardens, Sea Point, Green Point & Woodstock Core (≤20 min CBD)',
+    zoneBDesc: 'Wynberg, Table View, Century City & Bellville (35–45 min MyCiTi/commute)',
+    taxSummary: '15% VAT incl. across shelf & menu prices (2025 hike reversed); 0% zero-rated eggs, rice, bananas & fresh milk; 15% VAT on raw chicken breast, cheddar & soda (+sugar levy); 0% leases & transit',
+    tipSummary: '+10% customary tip at sit-down dining (6C) & taverns/pubs (11B); 0% at fast food, coffee counters, transit & walk-in barbers',
+    policy2026: 'City of Cape Town FY26/27 Home User power R5.26/kWh (incl. R424.30 fixed wires charge); semigration pushed WC rents +10.1% YoY (+34% above JHB); DMRE Dec 2026 Coastal 95 ULP R25.85/L; no CPT airport rail',
+    healthcareRegime: 'Dual Public Health System (Free/UPFS Means-Tested) + Private Medical Aid/Cash Clinics',
+    healthcarePublicNote: 'Public provincial clinics charge R0–UPFS means-tested fees; 10A/10B price uninsured private urban cash clinics (Medicross/Intercare GP R680, dental R1,450 incl. 15% VAT)',
+    netHourlyWageLocal: 105.61,
+    netMonthlyWageLocal: 19221.88,
+    wageSourceNote: 'Stats SA QES Q2 2026 & PayInc Net Salary Index Oct 2026 formal urban median calibrated to WC (R22,000 gross) less SARS 2026/27 PAYE (R2,601) & 1% UIF cap (R177.12; 182h/mo)',
+    specialWageNote: 'Formal urban salaried median sits far above SA’s all-worker QLFS median (~R5.7k incl. informal/agricultural). Semigration rent boom makes Cape Town notably less affordable than Johannesburg vs. local pay.',
+    peers: {
+      supermarket: 'Checkers Sixty60, Pick n Pay & Checkers LiquorShop',
+      quickLunch: 'Nando’s 1/4 chicken + side, Eastern Food Bazaar & CBD counter hot lunch (no drink)',
+      sitDown: 'Spur, Ocean Basket & local Cape Town neighborhood bistros (+10% tip)',
+      barber: 'Sea Point, Gardens & Observatory walk-in neighborhood barbers (R130–R200)',
+      localBar: 'Observatory, Woodstock & Southern Suburbs neighborhood sports bars (+10% tip)',
+      pubBar: 'Sea Point, City Bowl & Forester’s Arms pub draught pints (+10% tip)',
+    },
+  },
+  {
+    id: 'Johannesburg',
+    name: 'Johannesburg',
+    shortName: 'Joburg',
+    country: 'South Africa',
+    region: 'Africa',
+    currency: 'ZAR',
+    currencySymbol: 'R',
+    fxPerUsd: 17.44,
+    color: '#D48806',
+    zoneADesc: 'Sandton, Rosebank, Melrose, Hyde Park & Illovo Core (≤20 min Sandton CBD)',
+    zoneBDesc: 'Randburg, Fourways, Midrand & Bedfordview (35–45 min commute)',
+    taxSummary: '15% VAT incl. across shelf & menu prices (2025 hike reversed); 0% zero-rated eggs, rice, bananas & fresh milk; 15% VAT on raw chicken breast, cheddar & soda (+sugar levy); 0% leases & transit',
+    tipSummary: '+10% customary tip at sit-down dining (6C) & taverns/pubs (11B); 0% at fast food, coffee counters, transit & walk-in barbers',
+    policy2026: 'Gautrain Airport Express OR Tambo→Sandton R228 (eff. Sep 1, 2026); City Power FY26/27 Prepaid R4.31/kWh (incl. R241.50 fixed); DMRE Inland 95 ULP R26.72/L (+R0.87 pipeline); Rea Vaya BRT R11.50',
+    healthcareRegime: 'Dual Public Health System (Free/UPFS Means-Tested) + Private Medical Aid/Cash Clinics',
+    healthcarePublicNote: 'Public provincial clinics charge R0–UPFS means-tested fees; 10A/10B price uninsured private urban cash clinics (Medicross/Intercare GP R650, dental R1,380 incl. 15% VAT)',
+    netHourlyWageLocal: 113.75,
+    netMonthlyWageLocal: 20701.88,
+    wageSourceNote: 'Stats SA QES Q2 2026, PayInc Oct 2026 & SARS Gauteng tax stats formal urban median (R24,000 gross) less SARS 2026/27 PAYE (R3,121) & 1% UIF cap (R177.12; 182h/mo)',
+    specialWageNote: 'South Africa’s financial hub delivers +7.7% higher net median pay AND 26% lower core rents than Cape Town, yielding vastly superior local purchasing power.',
+    peers: {
+      supermarket: 'Checkers Sixty60, Pick n Pay & Checkers LiquorShop',
+      quickLunch: 'Nando’s 1/4 chicken + side & Sandton/Joburg CBD counter hot lunch (no drink)',
+      sitDown: 'Spur, Ocean Basket & Rosebank/Sandton casual neighborhood dining (+10% tip)',
+      barber: 'Rosebank, Randburg & Melville walk-in neighborhood barbers (R120–R180)',
+      localBar: 'Randburg, Melville & Braamfontein neighborhood sports bars/taverns (+10% tip)',
+      pubBar: 'Sandton, Rosebank & Jolly Roger Parkhurst pub draught pints (+10% tip)',
+    },
+  },
+  {
+    id: 'BuenosAires',
+    name: 'Buenos Aires',
+    shortName: 'Buenos Aires',
+    country: 'Argentina',
+    region: 'Latin America',
+    currency: 'ARS',
+    currencySymbol: 'ARS ',
+    fxPerUsd: 1630,
+    color: '#3B82F6',
+    zoneADesc: 'Palermo, Recoleta, Belgrano & Retiro Core (≤20 min Microcentro, incl. tenant expensas)',
+    zoneBDesc: 'Flores, Outer Almagro, Outer Caballito & Saavedra (35–45 min Subte/rail, incl. expensas)',
+    taxSummary: '21% IVA embedded in retail, dining, hotels & power (+6.383% CABA municipal power levy); 53% CABA streaming tax (21% IVA + 30% ARCA Ganancias + 2% IIBB; PAIS ended Dec 2024)',
+    tipSummary: '+10% customary propina at sit-down bodegones/parrillas (6C) & bars/pubs (11B); 0% at rotiserías, fast food, cafés, transit, taxis & barbers',
+    policy2026: 'FX converged (~1,630 BNA vs. 1,658 MEP, <2% brecha) lifting real USD prices; Dec 2026 ENReGE N1 unsubsidized power ARS 211/kWh; Dec 1 Subte ARS 1,966; ARCA Ganancias floor ~ARS 3.51M (0% median PIT)',
+    healthcareRegime: 'Universal Free Public Hospitals + Obras Sociales / Private Prepagas',
+    healthcarePublicNote: 'Public CABA hospitals are free at point of care alongside union Obras Sociales; 10A/10B measure uninsured private urban clinic cash consultations (ARS 60k GP / ARS 90k dental)',
+    netHourlyWageLocal: 10227,
+    netMonthlyWageLocal: 1800000,
+    wageSourceNote: 'SIPA/OEDE CABA Q4 2026 formal private median (triangulated w/ RIPTE Sep 2026 & IDECBA ETOI Q2 2026): ARS 2,168,675 gross less 17% SS (11% SIPA + 3% PAMI + 3% OS), 0% PIT (176h/mo)',
+    specialWageNote: 'Excludes statutory 13th-month SAC/aguinaldo (ARS 1.95M/mo annualized); all-occupied CABA ETOI median incl. informal workers is ~ARS 1.35M net. No EZE/AEP rail or IKEA → null.',
+    peers: {
+      supermarket: 'Coto Digital, Carrefour Argentina & INDEC IPC GBA benchmarks',
+      quickLunch: 'Neighborhood CABA rotiserías, empanada counters & bodegón counter plates (no drink)',
+      sitDown: 'Neighborhood CABA bodegones, cantinas & parrillas (main + drink + cubierto + 10% tip)',
+      barber: 'Neighborhood CABA peluquerías & walk-in barbershops (ARS 16,000)',
+      localBar: 'Classic CABA bodegones & pizzerías (El Imparcial 1 L Quilmes ÷ 2 + 10% tip)',
+      pubBar: 'Palermo & San Telmo craft breweries (Antares, Temple, Patagonia + 10% tip)',
+    },
+  },
+  {
+    id: 'Santiago',
+    name: 'Santiago',
+    shortName: 'Santiago',
+    country: 'Chile',
+    region: 'Latin America',
+    currency: 'CLP',
+    currencySymbol: 'CLP ',
+    fxPerUsd: 1030,
+    color: '#7C2D12',
+    zoneADesc: 'Providencia, Las Condes (El Golf/Esc. Militar), Ñuñoa Metro Core & Lastarria (≤20 min CBD, incl. gastos comunes)',
+    zoneBDesc: 'Maipú, La Florida, Macul & San Miguel (35–45 min Metro, incl. gastos comunes)',
+    taxSummary: '19% IVA embedded across retail, dining, utilities, telecom, digital streaming & IKEA; 0% IVA on residential leases, public transit & clinical care',
+    tipSummary: '+10% propina sugerida at sit-down restaurants (6C) & schoperías/craft pubs (11B); 0% at colación/picadas, fast food, cafés, transit, taxis & barbers',
+    policy2026: 'Ley 40 Horas stepped workweek to 42h/wk (eff. Apr 26, 2026); PEC tariff unfreezing lifted Enel BT1 to CLP 247/kWh; DS 157 froze Metro (CLP 855) & DaleQR cap (CLP 42,000) thru Dec 2026; IKEA Chile active',
+    healthcareRegime: 'Universal Public Fonasa (Copago Cero Public / Bono MLE) + Private Isapres',
+    healthcarePublicNote: 'Fonasa Copago Cero gives CLP 0 public CESFAM care (MLE Nivel 3 private GP copay ~CLP 7,880); 10A/10B price uninsured particular private clinics (IntegraMédica/RedSalud CLP 41k GP)',
+    netHourlyWageLocal: 4394.3,
+    netMonthlyWageLocal: 799762,
+    wageSourceNote: 'INE Chile ESI 2025 RM median líquido (CLP 740,312, already net of ~19% AFP/Fonasa/AFC & 0% tax) indexed 13 mos via INE Nominal IR (+8.03%) = CLP 799,762/mo (182h/mo @ 42h/wk)',
+    specialWageNote: 'INE ESI directly measures net take-home (líquido) median pay; RM median sits below Chile’s 13.5 UTM (CLP 983k) income-tax threshold (0% PIT). Only South American city with active IKEA.',
+    peers: {
+      supermarket: 'Jumbo (jumbo.cl) & Lider (lider.cl) Santiago retail',
+      quickLunch: 'Santiago Centro & Providencia galerías/picadas menú del día / colación (no drink)',
+      sitDown: 'Fuente Alemana, Liguria, La Piccola Italia & Uncle Fletch (+10% propina)',
+      barber: 'Providencia & Ñuñoa neighborhood walk-in peluquerías/barberías (CLP 13,000)',
+      localBar: 'Classic Santiago fuentes de soda & schoperías (Fuente Alemana/Mardoqueo 500 mL schop +10%)',
+      pubBar: 'Providencia, Bellavista & Barrio Italia craft pubs (KrossBar, Kunstmann, Intrinsical +10%)',
+    },
+  },
 ];
 
 export const CITY_MAP: Record<CityId, CityMeta> = Object.fromEntries(
@@ -1245,7 +1367,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Zone A/B',
     confidence: 'A',
     driver: '1. Urban Land',
-    pricesLocal: { NYC: 4400, London: 2303, Tokyo: 225000, Rio: 4780, Dubai: 9625, Shanghai: 6500, Singapore: 3800, Zurich: 2450, Paris: 1645, Seoul: 1612500, Sydney: 3033.33, Bangkok: 31500, CDMX: 25000, Moscow: 115000, StPetersburg: 70000, Kyiv: 25000, Rome: 1300, SanFrancisco: 4150, Vancouver: 2500, Toronto: 2400, Melbourne: 2340, Budapest: 300000, Bucharest: 3660, Madrid: 1234, Lisbon: 1298, Beijing: 5500, Chongqing: 1700, HongKong: 20600, Taipei: 33800, KualaLumpur: 2500, Jakarta: 12000000, Shenzhen: 5500, Tashkent: 6600000, Astana: 260000, Almaty: 330000, Mumbai: 52000, NewDelhi: 25000, HoChiMinhCity: 15300000, Hanoi: 13700000 },
+    pricesLocal: { NYC: 4400, London: 2303, Tokyo: 225000, Rio: 4780, Dubai: 9625, Shanghai: 6500, Singapore: 3800, Zurich: 2450, Paris: 1645, Seoul: 1612500, Sydney: 3033.33, Bangkok: 31500, CDMX: 25000, Moscow: 115000, StPetersburg: 70000, Kyiv: 25000, Rome: 1300, SanFrancisco: 4150, Vancouver: 2500, Toronto: 2400, Melbourne: 2340, Budapest: 300000, Bucharest: 3660, Madrid: 1234, Lisbon: 1298, Beijing: 5500, Chongqing: 1700, HongKong: 20600, Taipei: 33800, KualaLumpur: 2500, Jakarta: 12000000, Shenzhen: 5500, Tashkent: 6600000, Astana: 260000, Almaty: 330000, Mumbai: 52000, NewDelhi: 25000, HoChiMinhCity: 15300000, Hanoi: 13700000, CapeTown: 16800, Johannesburg: 12500, BuenosAires: 1225000, Santiago: 845000 },
     notes: {
       NYC: 'Typical ~54 m²; no tenant property tax',
       London: '£2,150 rent + £153 avg Band C Council Tax (~50 m²)',
@@ -1280,6 +1402,10 @@ export const ANCHORS: AnchorItem[] = [
       Shenzhen: 'Zhujianju & Leyoujia/Beike 2026 Futian/Nanshan 50 m² 1BR: ¥5,300 base + ¥200 tenant-paid wuyefei',
       Mumbai: 'Magicbricks/NoBroker Dec 2026 Dadar/Bandra E/Andheri W 50 m² 1BHK (CHS owner-paid; 2.1× New Delhi!)',
       NewDelhi: 'Magicbricks/NoBroker Dec 2026 South Delhi Saket/Lajpat/Hauz Khas 50 m² 1BHK incl. ₹1.5k upkeep',
+      CapeTown: 'Property24 Dec 2026 City Bowl/Sea Point/Gardens 50 m² 1BR (+34% above JHB amid semigration boom)',
+      Johannesburg: 'Property24 Dec 2026 Sandton/Rosebank/Melrose 50 m² 1BR incl. ~R800 CoJ domestic effluent recovery',
+      BuenosAires: 'Zonaprop/Roomix Nov 2026 Palermo/Recoleta/Belgrano 50 m² 2-amb: ARS 980k base + ARS 245k expensas',
+      Santiago: 'Portal Inmobiliario/TOCTOC Dec 2026 Providencia/Las Condes/Ñuñoa 50 m²: CLP 700k + CLP 145k gastos comunes',
     },
     sourceSummary: 'StreetEasy/Elliman, ONS PIPR Oct 2026, At Home/Tokyo Kantei, FipeZAP H2 2026, Bayut/Property Finder, Beike/Lianjia, URA/PropertyGuru',
   },
@@ -1292,7 +1418,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Zone A/B',
     confidence: 'A',
     driver: '1. Urban Land',
-    pricesLocal: { NYC: 81.66, London: 46.06, Tokyo: 5000, Rio: 95.6, Dubai: 137.5, Shanghai: 130, Singapore: 76, Zurich: 49, Paris: 35, Seoul: 33947, Sydney: 60.67, Bangkok: 700, CDMX: 500, Moscow: 2300, StPetersburg: 1400, Kyiv: 500, Rome: 26, SanFrancisco: 65.46, Vancouver: 50, Toronto: 48, Melbourne: 50.87, Budapest: 6000, Bucharest: 73.2, Madrid: 24.68, Lisbon: 25.96, Beijing: 110, Chongqing: 34, HongKong: 515, Taipei: 704.2, KualaLumpur: 50, Jakarta: 250000, Shenzhen: 110, Tashkent: 132000, Astana: 5400, Almaty: 6800, Mumbai: 1040, NewDelhi: 500, HoChiMinhCity: 306000, Hanoi: 274000 },
+    pricesLocal: { NYC: 81.66, London: 46.06, Tokyo: 5000, Rio: 95.6, Dubai: 137.5, Shanghai: 130, Singapore: 76, Zurich: 49, Paris: 35, Seoul: 33947, Sydney: 60.67, Bangkok: 700, CDMX: 500, Moscow: 2300, StPetersburg: 1400, Kyiv: 500, Rome: 26, SanFrancisco: 65.46, Vancouver: 50, Toronto: 48, Melbourne: 50.87, Budapest: 6000, Bucharest: 73.2, Madrid: 24.68, Lisbon: 25.96, Beijing: 110, Chongqing: 34, HongKong: 515, Taipei: 704.2, KualaLumpur: 50, Jakarta: 250000, Shenzhen: 110, Tashkent: 132000, Astana: 5400, Almaty: 6800, Mumbai: 1040, NewDelhi: 500, HoChiMinhCity: 306000, Hanoi: 274000, CapeTown: 336, Johannesburg: 250, BuenosAires: 24500, Santiago: 16900 },
     sourceSummary: 'Normalized from verified Zone A 1BR open-market medians & local typical floor areas',
   },
   {
@@ -1304,7 +1430,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Zone A/B',
     confidence: 'A',
     driver: '1. Urban Land',
-    pricesLocal: { NYC: 3450, London: 2072, Tokyo: 195000, Rio: 4060, Dubai: 7700, Shanghai: 5400, Singapore: 2800, Zurich: 2560, Paris: 1925, Seoul: 1830000, Sydney: 2946.67, Bangkok: 36000, CDMX: 20000, Moscow: 96000, StPetersburg: 62000, Kyiv: 20080, Rome: 1600, SanFrancisco: 3650, Vancouver: 2539, Toronto: 2455, Melbourne: 2600, Budapest: 295000, Bucharest: 3100, Madrid: 1460, Lisbon: 1437, Beijing: 5400, Chongqing: 2080, HongKong: 19800, Taipei: 29500, KualaLumpur: 2000, Jakarta: 7500000, Shenzhen: 5000, Tashkent: 6000000, Astana: 240000, Almaty: 290000, Mumbai: 38000, NewDelhi: 28000, HoChiMinhCity: 10850000, Hanoi: 10500000 },
+    pricesLocal: { NYC: 3450, London: 2072, Tokyo: 195000, Rio: 4060, Dubai: 7700, Shanghai: 5400, Singapore: 2800, Zurich: 2560, Paris: 1925, Seoul: 1830000, Sydney: 2946.67, Bangkok: 36000, CDMX: 20000, Moscow: 96000, StPetersburg: 62000, Kyiv: 20080, Rome: 1600, SanFrancisco: 3650, Vancouver: 2539, Toronto: 2455, Melbourne: 2600, Budapest: 295000, Bucharest: 3100, Madrid: 1460, Lisbon: 1437, Beijing: 5400, Chongqing: 2080, HongKong: 19800, Taipei: 29500, KualaLumpur: 2000, Jakarta: 7500000, Shenzhen: 5000, Tashkent: 6000000, Astana: 240000, Almaty: 290000, Mumbai: 38000, NewDelhi: 28000, HoChiMinhCity: 10850000, Hanoi: 10500000, CapeTown: 15600, Johannesburg: 11200, BuenosAires: 1360000, Santiago: 665000 },
     notes: {
       London: '£1,900 rent + £172 avg Band D Council Tax (~75 m²)',
       Rio: 'R$3,100 base + R$960 condomínio & IPTU (~75 m²)',
@@ -1327,7 +1453,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Zone A/B',
     confidence: 'A',
     driver: '1. Urban Land',
-    pricesLocal: { NYC: 42.2, London: 27.63, Tokyo: 2889, Rio: 54.13, Dubai: 70, Shanghai: 69.23, Singapore: 41.79, Zurich: 32, Paris: 25, Seoul: 23613, Sydney: 36.83, Bangkok: 480, CDMX: 250, Moscow: 1200, StPetersburg: 775, Kyiv: 251, Rome: 20, SanFrancisco: 41.48, Vancouver: 31.74, Toronto: 30.69, Melbourne: 37.14, Budapest: 3688, Bucharest: 38.75, Madrid: 18.25, Lisbon: 17.97, Beijing: 67.5, Chongqing: 26, HongKong: 330, Taipei: 378.2, KualaLumpur: 25, Jakarta: 100000, Shenzhen: 62.5, Tashkent: 80000, Astana: 3300, Almaty: 4000, Mumbai: 475, NewDelhi: 350, HoChiMinhCity: 155000, Hanoi: 150000 },
+    pricesLocal: { NYC: 42.2, London: 27.63, Tokyo: 2889, Rio: 54.13, Dubai: 70, Shanghai: 69.23, Singapore: 41.79, Zurich: 32, Paris: 25, Seoul: 23613, Sydney: 36.83, Bangkok: 480, CDMX: 250, Moscow: 1200, StPetersburg: 775, Kyiv: 251, Rome: 20, SanFrancisco: 41.48, Vancouver: 31.74, Toronto: 30.69, Melbourne: 37.14, Budapest: 3688, Bucharest: 38.75, Madrid: 18.25, Lisbon: 17.97, Beijing: 67.5, Chongqing: 26, HongKong: 330, Taipei: 378.2, KualaLumpur: 25, Jakarta: 100000, Shenzhen: 62.5, Tashkent: 80000, Astana: 3300, Almaty: 4000, Mumbai: 475, NewDelhi: 350, HoChiMinhCity: 155000, Hanoi: 150000, CapeTown: 195, Johannesburg: 140, BuenosAires: 19429, Santiago: 9500 },
     sourceSummary: 'Normalized from Zone B 2BR open-market medians & typical floor areas',
   },
   {
@@ -1339,7 +1465,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'B',
     driver: '1. Tourism Land',
-    pricesLocal: { NYC: 273.16, London: 145, Tokyo: 24200, Rio: 480, Dubai: 531, Shanghai: 600, Singapore: 245.8, Zurich: 208.5, Paris: 193.45, Seoul: 175000, Sydney: 220, Bangkok: 3060, CDMX: 2987.5, Moscow: 7200, StPetersburg: 5900, Kyiv: 2886.47, Rome: 152.5, SanFrancisco: 249.94, Vancouver: 280.06, Toronto: 269.51, Melbourne: 215, Budapest: 50140, Bucharest: 604, Madrid: 138, Lisbon: 154, Beijing: 480, Chongqing: 360, HongKong: 881, Taipei: 4100, KualaLumpur: 334, Jakarta: 900000, Shenzhen: 500, Tashkent: 1460000, Astana: 42000, Almaty: 47000, Mumbai: 7140, NewDelhi: 6510, HoChiMinhCity: 2100000, Hanoi: 1950000 },
+    pricesLocal: { NYC: 273.16, London: 145, Tokyo: 24200, Rio: 480, Dubai: 531, Shanghai: 600, Singapore: 245.8, Zurich: 208.5, Paris: 193.45, Seoul: 175000, Sydney: 220, Bangkok: 3060, CDMX: 2987.5, Moscow: 7200, StPetersburg: 5900, Kyiv: 2886.47, Rome: 152.5, SanFrancisco: 249.94, Vancouver: 280.06, Toronto: 269.51, Melbourne: 215, Budapest: 50140, Bucharest: 604, Madrid: 138, Lisbon: 154, Beijing: 480, Chongqing: 360, HongKong: 881, Taipei: 4100, KualaLumpur: 334, Jakarta: 900000, Shenzhen: 500, Tashkent: 1460000, Astana: 42000, Almaty: 47000, Mumbai: 7140, NewDelhi: 6510, HoChiMinhCity: 2100000, Hanoi: 1950000, CapeTown: 2050, Johannesburg: 1680, BuenosAires: 185000, Santiago: 85700 },
     notes: {
       NYC: '$235 base + 14.75% tax + $3.50 unit fees',
       Dubai: 'AED 420 base × 1.2285 (10% SC + 7% Muni + 5% VAT) + AED 15 Tourism Dirham',
@@ -1359,7 +1485,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '5. State Subsidy',
-    pricesLocal: { NYC: 11.75, London: 5.9, Tokyo: 536, Rio: 12.9, Dubai: 5, Shanghai: 10, Singapore: 2.24, Zurich: 7.2, Paris: 14, Seoul: 4750, Sydney: 22.29, Bangkok: 45, CDMX: 30, Moscow: 700, StPetersburg: 130, Kyiv: null, Rome: 14, SanFrancisco: 11.8, Vancouver: 10.7, Toronto: 9.25, Melbourne: 25.9, Budapest: 2500, Bucharest: 6.5, Madrid: 5, Lisbon: 1.9, Beijing: 25, Chongqing: 7, HongKong: 120, Taipei: 160, KualaLumpur: 55, Jakarta: 70000, Shenzhen: 6.65, Tashkent: null, Astana: 200, Almaty: null, Mumbai: 50, NewDelhi: 64, HoChiMinhCity: null, Hanoi: null },
+    pricesLocal: { NYC: 11.75, London: 5.9, Tokyo: 536, Rio: 12.9, Dubai: 5, Shanghai: 10, Singapore: 2.24, Zurich: 7.2, Paris: 14, Seoul: 4750, Sydney: 22.29, Bangkok: 45, CDMX: 30, Moscow: 700, StPetersburg: 130, Kyiv: null, Rome: 14, SanFrancisco: 11.8, Vancouver: 10.7, Toronto: 9.25, Melbourne: 25.9, Budapest: 2500, Bucharest: 6.5, Madrid: 5, Lisbon: 1.9, Beijing: 25, Chongqing: 7, HongKong: 120, Taipei: 160, KualaLumpur: 55, Jakarta: 70000, Shenzhen: 6.65, Tashkent: null, Astana: 200, Almaty: null, Mumbai: 50, NewDelhi: 64, HoChiMinhCity: null, Hanoi: null, CapeTown: null, Johannesburg: 228, BuenosAires: null, Santiago: null },
     notes: {
       NYC: 'AirTrain $8.75 + Subway $3.00 (LIRR CityTicket $14.00)',
       London: 'Piccadilly Line £5.90 (Elizabeth Line £15.50)',
@@ -1394,6 +1520,10 @@ export const ANCHORS: AnchorItem[] = [
       NewDelhi: 'DMRC Airport Metro Express (Orange Line) IGI T3→New Delhi Station ₹64 (post-Aug 2025 revision)',
       HoChiMinhCity: 'Unavailable (null): Tan Son Nhat (SGN) has no active airport rail link in Dec 2026',
       Hanoi: 'Unavailable (null): Noi Bai (HAN) has no active airport rail link in Dec 2026',
+      CapeTown: 'Unavailable (null): Cape Town Int’l Airport (CPT) has no rail link in Dec 2026',
+      Johannesburg: 'Gautrain Airport Express OR Tambo→Sandton official single fare R228 (eff. Sep 1, 2026)',
+      BuenosAires: 'Unavailable (null): Neither Ezeiza (EZE) nor Aeroparque (AEP) has an airport rail/Subte link in Dec 2026',
+      Santiago: 'Unavailable (null): Santiago Airport (SCL) has no rail link in Dec 2026 (Line A airport branch opens 2032)',
     },
     sourceSummary: 'Official airport & metro transit fare schedules (2026)',
   },
@@ -1406,7 +1536,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '2A. Mass Labor',
-    pricesLocal: { NYC: 94.54, London: 95, Tokyo: 9400, Rio: 123, Dubai: 70, Shanghai: 175, Singapore: 27.34, Zurich: 58.65, Paris: 56, Seoul: 59200, Sydney: 60, Bangkok: 392, CDMX: 450, Moscow: 1150, StPetersburg: 900, Kyiv: null, Rome: 55, SanFrancisco: 65.87, Vancouver: 52.9, Toronto: 74.75, Melbourne: 65.68, Budapest: 14320, Bucharest: 68, Madrid: 33, Lisbon: 19, Beijing: 110, Chongqing: 71, HongKong: 350, Taipei: 1350, KualaLumpur: 85, Jakarta: 211400, Shenzhen: 122, Tashkent: 45000, Astana: 2800, Almaty: 4200, Mumbai: 780, NewDelhi: 820, HoChiMinhCity: 155000, Hanoi: 320000 },
+    pricesLocal: { NYC: 94.54, London: 95, Tokyo: 9400, Rio: 123, Dubai: 70, Shanghai: 175, Singapore: 27.34, Zurich: 58.65, Paris: 56, Seoul: 59200, Sydney: 60, Bangkok: 392, CDMX: 450, Moscow: 1150, StPetersburg: 900, Kyiv: null, Rome: 55, SanFrancisco: 65.87, Vancouver: 52.9, Toronto: 74.75, Melbourne: 65.68, Budapest: 14320, Bucharest: 68, Madrid: 33, Lisbon: 19, Beijing: 110, Chongqing: 71, HongKong: 350, Taipei: 1350, KualaLumpur: 85, Jakarta: 211400, Shenzhen: 122, Tashkent: 45000, Astana: 2800, Almaty: 4200, Mumbai: 780, NewDelhi: 820, HoChiMinhCity: 155000, Hanoi: 320000, CapeTown: 215, Johannesburg: 315, BuenosAires: 60000, Santiago: 28500 },
     notes: {
       Zurich: 'ZRH → HB ~11.5 km metered City Taxi Zürich (deregulated PTLG)',
       Paris: 'CDG → Paris Right Bank official 2026 fixed fare (Left Bank = €65)',
@@ -1426,7 +1556,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'State/Utility',
     confidence: 'A',
     driver: '4. Energy Policy',
-    pricesLocal: { NYC: 0.397, London: 0.318, Tokyo: 37.39, Rio: 1.24, Dubai: 0.3045, Shanghai: 0.524, Singapore: 0.3116, Zurich: 0.274, Paris: 0.2635, Seoul: 179.5, Sydney: 0.5337, Bangkok: 3.74, CDMX: 2.89, Moscow: 8.9, StPetersburg: 7.88, Kyiv: 4.32, Rome: 0.4343, SanFrancisco: 0.4193, Vancouver: 0.1546, Toronto: 0.3319, Melbourne: 0.4071, Budapest: 42.36, Bucharest: 1.47, Madrid: 0.299, Lisbon: 0.226, Beijing: 0.4903, Chongqing: 0.53, HongKong: 1.46, Taipei: 2.08, KualaLumpur: 0.1993, Jakarta: 1479.37, Shenzhen: 0.6679, Tashkent: 700, Astana: 35.77, Almaty: 45.56, Mumbai: 9.66, NewDelhi: 3.62, HoChiMinhCity: 2435, Hanoi: 2435 },
+    pricesLocal: { NYC: 0.397, London: 0.318, Tokyo: 37.39, Rio: 1.24, Dubai: 0.3045, Shanghai: 0.524, Singapore: 0.3116, Zurich: 0.274, Paris: 0.2635, Seoul: 179.5, Sydney: 0.5337, Bangkok: 3.74, CDMX: 2.89, Moscow: 8.9, StPetersburg: 7.88, Kyiv: 4.32, Rome: 0.4343, SanFrancisco: 0.4193, Vancouver: 0.1546, Toronto: 0.3319, Melbourne: 0.4071, Budapest: 42.36, Bucharest: 1.47, Madrid: 0.299, Lisbon: 0.226, Beijing: 0.4903, Chongqing: 0.53, HongKong: 1.46, Taipei: 2.08, KualaLumpur: 0.1993, Jakarta: 1479.37, Shenzhen: 0.6679, Tashkent: 700, Astana: 35.77, Almaty: 45.56, Mumbai: 9.66, NewDelhi: 3.62, HoChiMinhCity: 2435, Hanoi: 2435, CapeTown: 5.26, Johannesburg: 4.31, BuenosAires: 211, Santiago: 247 },
     notes: {
       London: 'Ofgem Q4 2026 London Cap (0% temp VAT Oct 2026–Jun 2027)',
       Shanghai: 'State Grid TOU Tier 1 blended (70% peak ¥0.617 / 30% valley ¥0.307)',
@@ -1463,6 +1593,10 @@ export const ANCHORS: AnchorItem[] = [
       NewDelhi: 'BSES Rajdhani 250 kWh/mo net of Delhi Govt 201–400 slab 50% subsidy = ₹3.62/kWh ($0.039/kWh!)',
       HoChiMinhCity: 'EVN 5-tier reform eff. Nov 1, 2026 (Dec. 2892) at 250 kWh/mo incl. 8% VAT = ₫2,435/kWh',
       Hanoi: 'EVN 5-tier reform eff. Nov 1, 2026 (Dec. 2892) at 250 kWh/mo incl. 8% VAT = ₫2,435/kWh',
+      CapeTown: 'City of Cape Town FY26/27 Home User (eff. Jul 2026): 355.95c/kWh + R424.30/mo wires fee ÷ 250 = R5.26/kWh',
+      Johannesburg: 'City Power FY26/27 Prepaid High (eff. Jul 2026): R3.34/kWh + R241.50/mo fixed ÷ 250 = R4.31/kWh',
+      BuenosAires: 'ENReGE Dec 2026 N1 unsubsidized Edenor/Edesur incl. 21% IVA + 6.383% CABA levy = ARS 211/kWh (N3 subsidized ~115)',
+      Santiago: 'Enel Distribución Chile BT1 H2 2026 post-PEC unfreezing incl. cargo fijo ÷ 250 & 19% IVA = CLP 247/kWh',
     },
     sourceSummary: 'ConEd SC1, Ofgem Q4 2026, TEPCO Dec 2026, Light/ANEEL Mar 2026, DEWA, State Grid SH, SP Group Q4 2026',
   },
@@ -1475,7 +1609,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3/5. Telecom Mkt',
-    pricesLocal: { NYC: 35, London: 12, Tokyo: 2970, Rio: 59.9, Dubai: 195, Shanghai: 99, Singapore: 10.8, Zurich: 13, Paris: 9.99, Seoul: 18900, Sydney: 30, Bangkok: 320, CDMX: 300, Moscow: 700, StPetersburg: 650, Kyiv: 450, Rome: 7.99, SanFrancisco: 25, Vancouver: 39.2, Toronto: 39.55, Melbourne: 30, Budapest: 9020, Bucharest: 26.21, Madrid: 5, Lisbon: 5, Beijing: 39, Chongqing: 39, HongKong: 58, Taipei: 599, KualaLumpur: 30, Jakarta: 75000, Shenzhen: 39, Tashkent: 65000, Astana: 5490, Almaty: 5490, Mumbai: 320, NewDelhi: 320, HoChiMinhCity: 120000, Hanoi: 120000 },
+    pricesLocal: { NYC: 35, London: 12, Tokyo: 2970, Rio: 59.9, Dubai: 195, Shanghai: 99, Singapore: 10.8, Zurich: 13, Paris: 9.99, Seoul: 18900, Sydney: 30, Bangkok: 320, CDMX: 300, Moscow: 700, StPetersburg: 650, Kyiv: 450, Rome: 7.99, SanFrancisco: 25, Vancouver: 39.2, Toronto: 39.55, Melbourne: 30, Budapest: 9020, Bucharest: 26.21, Madrid: 5, Lisbon: 5, Beijing: 39, Chongqing: 39, HongKong: 58, Taipei: 599, KualaLumpur: 30, Jakarta: 75000, Shenzhen: 39, Tashkent: 65000, Astana: 5490, Almaty: 5490, Mumbai: 320, NewDelhi: 320, HoChiMinhCity: 120000, Hanoi: 120000, CapeTown: 299, Johannesburg: 299, BuenosAires: 96440, Santiago: 12990 },
     notes: {
       NYC: 'Visible+ by Verizon ($35 all-in); T-Mobile flagship postpaid = $77.85',
       Dubai: 'Virgin Mobile UAE non-annual 20 GB (~AED 195 incl. VAT); e&/du flagship = AED 315',
@@ -1497,7 +1631,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3/5. Telecom Mkt',
-    pricesLocal: { NYC: 49.99, London: 27, Tokyo: 4400, Rio: 99.9, Dubai: 408.45, Shanghai: 80, Singapore: 39.9, Zurich: 49.95, Paris: 24.99, Seoul: 22000, Sydney: 95, Bangkok: 641, CDMX: 349, Moscow: 600, StPetersburg: 500, Kyiv: 350, Rome: 26.99, SanFrancisco: 59.99, Vancouver: 56, Toronto: 73.45, Melbourne: 99, Budapest: 7140, Bucharest: 33.44, Madrid: 20, Lisbon: 15, Beijing: 66.67, Chongqing: 57.5, HongKong: 168, Taipei: 899, KualaLumpur: 104.94, Jakarta: 277500, Shenzhen: 66.67, Tashkent: 165000, Astana: 5799, Almaty: 5799, Mumbai: 825, NewDelhi: 825, HoChiMinhCity: 235000, Hanoi: 235000 },
+    pricesLocal: { NYC: 49.99, London: 27, Tokyo: 4400, Rio: 99.9, Dubai: 408.45, Shanghai: 80, Singapore: 39.9, Zurich: 49.95, Paris: 24.99, Seoul: 22000, Sydney: 95, Bangkok: 641, CDMX: 349, Moscow: 600, StPetersburg: 500, Kyiv: 350, Rome: 26.99, SanFrancisco: 59.99, Vancouver: 56, Toronto: 73.45, Melbourne: 99, Budapest: 7140, Bucharest: 33.44, Madrid: 20, Lisbon: 15, Beijing: 66.67, Chongqing: 57.5, HongKong: 168, Taipei: 899, KualaLumpur: 104.94, Jakarta: 277500, Shenzhen: 66.67, Tashkent: 165000, Astana: 5799, Almaty: 5799, Mumbai: 825, NewDelhi: 825, HoChiMinhCity: 235000, Hanoi: 235000, CapeTown: 897, Johannesburg: 897, BuenosAires: 80586, Santiago: 18990 },
     notes: {
       NYC: 'Verizon Fios 300 Mbps standalone (ITFA 0% tax)',
       Dubai: 'du Home Starter 250 Mbps (AED 389 + 5% VAT)',
@@ -1515,7 +1649,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '7. Local Agro',
-    pricesLocal: { NYC: 2.49, London: 3.15, Tokyo: 389, Rio: 12.99, Dubai: 9.25, Shanghai: 15.12, Singapore: 3.42, Zurich: 6.3, Paris: 3.09, Seoul: 2952, Sydney: 6.7, Bangkok: 80, CDMX: 35, Moscow: 138, StPetersburg: 132, Kyiv: 93.6, Rome: 3.59, SanFrancisco: 4.49, Vancouver: 4.49, Toronto: 3.93, Melbourne: 6.4, Budapest: 960, Bucharest: 18.59, Madrid: 2.95, Lisbon: 3.69, Beijing: 11.96, Chongqing: 10.76, HongKong: 24, Taipei: 82.8, KualaLumpur: 5.76, Jakarta: 24700, Shenzhen: 13.2, Tashkent: 24000, Astana: 692, Almaty: 840, Mumbai: 112, NewDelhi: 105, HoChiMinhCity: 36000, Hanoi: 39000 },
+    pricesLocal: { NYC: 2.49, London: 3.15, Tokyo: 389, Rio: 12.99, Dubai: 9.25, Shanghai: 15.12, Singapore: 3.42, Zurich: 6.3, Paris: 3.09, Seoul: 2952, Sydney: 6.7, Bangkok: 80, CDMX: 35, Moscow: 138, StPetersburg: 132, Kyiv: 93.6, Rome: 3.59, SanFrancisco: 4.49, Vancouver: 4.49, Toronto: 3.93, Melbourne: 6.4, Budapest: 960, Bucharest: 18.59, Madrid: 2.95, Lisbon: 3.69, Beijing: 11.96, Chongqing: 10.76, HongKong: 24, Taipei: 82.8, KualaLumpur: 5.76, Jakarta: 24700, Shenzhen: 13.2, Tashkent: 24000, Astana: 692, Almaty: 840, Mumbai: 112, NewDelhi: 105, HoChiMinhCity: 36000, Hanoi: 39000, CapeTown: 41.99, Johannesburg: 41.99, BuenosAires: 4590, Santiago: 3690 },
     sourceSummary: 'ShopRite, Tesco UK, MIC Tokyo Oct 2026 (10s×1.2), Pão de Açúcar, Carrefour UAE (30s norm), Hema SH, FairPrice SG',
   },
   {
@@ -1527,7 +1661,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '7. Local Agro',
-    pricesLocal: { NYC: 7.69, London: 7, Tokyo: 1190, Rio: 17.98, Dubai: 51.99, Shanghai: 25, Singapore: 15, Zurich: 33.5, Paris: 11.5, Seoul: 11900, Sydney: 13, Bangkok: 95, CDMX: 172, Moscow: 499, StPetersburg: 479, Kyiv: 225, Rome: 10.5, SanFrancisco: 11, Vancouver: 15.85, Toronto: 15.41, Melbourne: 11.5, Budapest: 2055, Bucharest: 33.99, Madrid: 7.1, Lisbon: 6.55, Beijing: 23.8, Chongqing: 21, HongKong: 103, Taipei: 300, KualaLumpur: 15.9, Jakarta: 66900, Shenzhen: 24.8, Tashkent: 48990, Astana: 2750, Almaty: 2600, Mumbai: 380, NewDelhi: 350, HoChiMinhCity: 98000, Hanoi: 105000 },
+    pricesLocal: { NYC: 7.69, London: 7, Tokyo: 1190, Rio: 17.98, Dubai: 51.99, Shanghai: 25, Singapore: 15, Zurich: 33.5, Paris: 11.5, Seoul: 11900, Sydney: 13, Bangkok: 95, CDMX: 172, Moscow: 499, StPetersburg: 479, Kyiv: 225, Rome: 10.5, SanFrancisco: 11, Vancouver: 15.85, Toronto: 15.41, Melbourne: 11.5, Budapest: 2055, Bucharest: 33.99, Madrid: 7.1, Lisbon: 6.55, Beijing: 23.8, Chongqing: 21, HongKong: 103, Taipei: 300, KualaLumpur: 15.9, Jakarta: 66900, Shenzhen: 24.8, Tashkent: 48990, Astana: 2750, Almaty: 2600, Mumbai: 380, NewDelhi: 350, HoChiMinhCity: 98000, Hanoi: 105000, CapeTown: 96.99, Johannesburg: 94.99, BuenosAires: 13500, Santiago: 6690 },
     notes: {
       Rio: 'Guanabara/Mundial fresh tray R$15.97–R$18.98/kg',
       Singapore: 'Pasar fresh chilled S$15/kg (frozen Seara S$7.29/kg)',
@@ -1549,7 +1683,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '7. Local Agro',
-    pricesLocal: { NYC: 2.52, London: 1.25, Tokyo: 698, Rio: 6.8, Dubai: 11.29, Shanghai: 7.5, Singapore: 3.02, Zurich: 1.35, Paris: 1.75, Seoul: 3598, Sydney: 1.8, Bangkok: 42, CDMX: 39, Moscow: 150, StPetersburg: 140, Kyiv: 64, Rome: 2.39, SanFrancisco: 3.85, Vancouver: 2.49, Toronto: 2.49, Melbourne: 1.8, Budapest: 670, Bucharest: 8.5, Madrid: 1.18, Lisbon: 1.15, Beijing: 6.58, Chongqing: 6.16, HongKong: 13.4, Taipei: 74, KualaLumpur: 3.26, Jakarta: 15000, Shenzhen: 6.98, Tashkent: 16000, Astana: 590, Almaty: 481, Mumbai: 78, NewDelhi: 74, HoChiMinhCity: 32000, Hanoi: 35000 },
+    pricesLocal: { NYC: 2.52, London: 1.25, Tokyo: 698, Rio: 6.8, Dubai: 11.29, Shanghai: 7.5, Singapore: 3.02, Zurich: 1.35, Paris: 1.75, Seoul: 3598, Sydney: 1.8, Bangkok: 42, CDMX: 39, Moscow: 150, StPetersburg: 140, Kyiv: 64, Rome: 2.39, SanFrancisco: 3.85, Vancouver: 2.49, Toronto: 2.49, Melbourne: 1.8, Budapest: 670, Bucharest: 8.5, Madrid: 1.18, Lisbon: 1.15, Beijing: 6.58, Chongqing: 6.16, HongKong: 13.4, Taipei: 74, KualaLumpur: 3.26, Jakarta: 15000, Shenzhen: 6.98, Tashkent: 16000, Astana: 590, Almaty: 481, Mumbai: 78, NewDelhi: 74, HoChiMinhCity: 32000, Hanoi: 35000, CapeTown: 32.99, Johannesburg: 32.99, BuenosAires: 2400, Santiago: 1790 },
     notes: { Tokyo: 'MIC Tokyo Oct–Nov 2026 5 kg bag (¥3,490 ÷ 5; late-Nov MAFF POS ¥548/kg)' },
     sourceSummary: 'ShopRite, Tesco UK, MIC Tokyo Oct–Nov 2026, Pão de Açúcar/Guanabara, Carrefour UAE, Hema/RT-Mart, FairPrice',
   },
@@ -1562,7 +1696,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '7. Local Agro',
-    pricesLocal: { NYC: 1.52, London: 0.9, Tokyo: 360, Rio: 8.5, Dubai: 5.5, Shanghai: 9.9, Singapore: 3.95, Zurich: 2.5, Paris: 1.99, Seoul: 2900, Sydney: 4.9, Bangkok: 68, CDMX: 20, Moscow: 155, StPetersburg: 149, Kyiv: 78, Rome: 1.85, SanFrancisco: 1.74, Vancouver: 1.74, Toronto: 1.52, Melbourne: 4.2, Budapest: 599, Bucharest: 8.99, Madrid: 1.49, Lisbon: 1.39, Beijing: 11.8, Chongqing: 8.58, HongKong: 24.5, Taipei: 69, KualaLumpur: 5.79, Jakarta: 29900, Shenzhen: 8.72, Tashkent: 23990, Astana: 920, Almaty: 799, Mumbai: 62, NewDelhi: 58, HoChiMinhCity: 24000, Hanoi: 28000 },
+    pricesLocal: { NYC: 1.52, London: 0.9, Tokyo: 360, Rio: 8.5, Dubai: 5.5, Shanghai: 9.9, Singapore: 3.95, Zurich: 2.5, Paris: 1.99, Seoul: 2900, Sydney: 4.9, Bangkok: 68, CDMX: 20, Moscow: 155, StPetersburg: 149, Kyiv: 78, Rome: 1.85, SanFrancisco: 1.74, Vancouver: 1.74, Toronto: 1.52, Melbourne: 4.2, Budapest: 599, Bucharest: 8.99, Madrid: 1.49, Lisbon: 1.39, Beijing: 11.8, Chongqing: 8.58, HongKong: 24.5, Taipei: 69, KualaLumpur: 5.79, Jakarta: 29900, Shenzhen: 8.72, Tashkent: 23990, Astana: 920, Almaty: 799, Mumbai: 62, NewDelhi: 58, HoChiMinhCity: 24000, Hanoi: 28000, CapeTown: 19.99, Johannesburg: 19.99, BuenosAires: 3115, Santiago: 1690 },
     sourceSummary: 'ShopRite ($0.69/lb), Tesco Loose, MIC Tokyo, Guanabara/Mundial, Carrefour UAE, Hema SH, FairPrice SG',
   },
   {
@@ -1574,11 +1708,12 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '7. Dairy / Cold-Chain',
-    pricesLocal: { NYC: 1.69, London: 1.14, Tokyo: 262, Rio: 6.29, Dubai: 6.99, Shanghai: 19.47, Singapore: 3.89, Zurich: 1.4, Paris: 1.45, Seoul: 2970, Sydney: 1.75, Bangkok: 59, CDMX: 30, Moscow: 110, StPetersburg: 106, Kyiv: 62.22, Rome: 1.35, SanFrancisco: 1.58, Vancouver: 1.64, Toronto: 1.86, Melbourne: 1.75, Budapest: 459, Bucharest: 9.4, Madrid: 1.15, Lisbon: 1.09, Beijing: 14.63, Chongqing: 15.68, HongKong: 27.5, Taipei: 94, KualaLumpur: 7.99, Jakarta: 35674, Shenzhen: 16.74, Tashkent: 15990, Astana: 670, Almaty: 673, Mumbai: 76, NewDelhi: 76, HoChiMinhCity: 53158, Hanoi: 53158 },
+    pricesLocal: { NYC: 1.69, London: 1.14, Tokyo: 262, Rio: 6.29, Dubai: 6.99, Shanghai: 19.47, Singapore: 3.89, Zurich: 1.4, Paris: 1.45, Seoul: 2970, Sydney: 1.75, Bangkok: 59, CDMX: 30, Moscow: 110, StPetersburg: 106, Kyiv: 62.22, Rome: 1.35, SanFrancisco: 1.58, Vancouver: 1.64, Toronto: 1.86, Melbourne: 1.75, Budapest: 459, Bucharest: 9.4, Madrid: 1.15, Lisbon: 1.09, Beijing: 14.63, Chongqing: 15.68, HongKong: 27.5, Taipei: 94, KualaLumpur: 7.99, Jakarta: 35674, Shenzhen: 16.74, Tashkent: 15990, Astana: 670, Almaty: 673, Mumbai: 76, NewDelhi: 76, HoChiMinhCity: 53158, Hanoi: 53158, CapeTown: 24.99, Johannesburg: 24.99, BuenosAires: 2225, Santiago: 3350 },
     notes: {
       NYC: 'Half-gallon $3.19 → $1.69/L (1-gallon jug = $1.24/L)',
       London: '2-pint £1.30 → £1.14/L (4-pint jug = £0.77/L)',
       Shanghai: 'Chilled pasteurized 950 mL (Bright/Hema); UHT ambient = ¥12–¥16/L',
+      Santiago: 'Jumbo Ecoterra chilled fresh pasteurized 1 L bottle CLP 3,350 (mass-market Colun/Soprole 1 L bricks are UHT at ~CLP 1,350)',
     },
     sourceSummary: 'ShopRite, Tesco UK, MIC Tokyo Oct 2026, Pão de Açúcar, Carrefour UAE (Almarai), Hema/Bright SH, FairPrice SG',
   },
@@ -1591,7 +1726,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '3/7. Western Dairy',
-    pricesLocal: { NYC: 5.49, London: 4, Tokyo: 1640, Rio: 23.5, Dubai: 27.99, Shanghai: 99.75, Singapore: 14.26, Zurich: 12.13, Paris: 6.88, Seoul: 15154, Sydney: 6.6, Bangkok: 518, CDMX: 103.33, Moscow: 650, StPetersburg: 613, Kyiv: 522.5, Rome: 10.25, SanFrancisco: 7.71, Vancouver: 7.49, Toronto: 7.49, Melbourne: 6.6, Budapest: 3955, Bucharest: 39.9, Madrid: 5.45, Lisbon: 5.48, Beijing: 79.8, Chongqing: 79.8, HongKong: 106, Taipei: 325, KualaLumpur: 39.5, Jakarta: 205000, Shenzhen: 79.8, Tashkent: 70000, Astana: 3385, Almaty: 3429, Mumbai: 498, NewDelhi: 498, HoChiMinhCity: 310000, Hanoi: 320000 },
+    pricesLocal: { NYC: 5.49, London: 4, Tokyo: 1640, Rio: 23.5, Dubai: 27.99, Shanghai: 99.75, Singapore: 14.26, Zurich: 12.13, Paris: 6.88, Seoul: 15154, Sydney: 6.6, Bangkok: 518, CDMX: 103.33, Moscow: 650, StPetersburg: 613, Kyiv: 522.5, Rome: 10.25, SanFrancisco: 7.71, Vancouver: 7.49, Toronto: 7.49, Melbourne: 6.6, Budapest: 3955, Bucharest: 39.9, Madrid: 5.45, Lisbon: 5.48, Beijing: 79.8, Chongqing: 79.8, HongKong: 106, Taipei: 325, KualaLumpur: 39.5, Jakarta: 205000, Shenzhen: 79.8, Tashkent: 70000, Astana: 3385, Almaty: 3429, Mumbai: 498, NewDelhi: 498, HoChiMinhCity: 310000, Hanoi: 320000, CapeTown: 96.87, Johannesburg: 96.87, BuenosAires: 12125, Santiago: 7400 },
     notes: {
       Tokyo: 'Natural cheddar block (Seijo Ishii 200 g × 2.5); MIC domestic processed = ¥1,280',
       Shanghai: 'Imported natural cheddar block (Hema/JD 200 g × 2.5) — steep Western dairy premium',
@@ -1613,7 +1748,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3. Local Bottled CPG',
-    pricesLocal: { NYC: 3.21, London: 2.19, Tokyo: 240, Rio: 9.99, Dubai: 6, Shanghai: 5.8, Singapore: 2.65, Zurich: 2.4, Paris: 2.05, Seoul: 3317, Sydney: 3, Bangkok: 34, CDMX: 32, Moscow: 150, StPetersburg: 145, Kyiv: 52, Rome: 1.69, SanFrancisco: 2.76, Vancouver: 2.9, Toronto: 2.79, Melbourne: 3, Budapest: 735, Bucharest: 10.05, Madrid: 1.9, Lisbon: 1.85, Beijing: 4.88, Chongqing: 4.65, HongKong: 13.2, Taipei: 42, KualaLumpur: 3.9, Jakarta: 14900, Shenzhen: 5.18, Tashkent: 14790, Astana: 789, Almaty: 789, Mumbai: 75, NewDelhi: 75, HoChiMinhCity: 21400, Hanoi: 21400 },
+    pricesLocal: { NYC: 3.21, London: 2.19, Tokyo: 240, Rio: 9.99, Dubai: 6, Shanghai: 5.8, Singapore: 2.65, Zurich: 2.4, Paris: 2.05, Seoul: 3317, Sydney: 3, Bangkok: 34, CDMX: 32, Moscow: 150, StPetersburg: 145, Kyiv: 52, Rome: 1.69, SanFrancisco: 2.76, Vancouver: 2.9, Toronto: 2.79, Melbourne: 3, Budapest: 735, Bucharest: 10.05, Madrid: 1.9, Lisbon: 1.85, Beijing: 4.88, Chongqing: 4.65, HongKong: 13.2, Taipei: 42, KualaLumpur: 3.9, Jakarta: 14900, Shenzhen: 5.18, Tashkent: 14790, Astana: 789, Almaty: 789, Mumbai: 75, NewDelhi: 75, HoChiMinhCity: 21400, Hanoi: 21400, CapeTown: 21.99, Johannesburg: 21.99, BuenosAires: 3600, Santiago: 2290 },
     notes: {
       Dubai: 'Includes Jan 1, 2026 UAE volumetric sugar tax (AED 1.09/L)',
       London: 'Includes UK Soft Drinks Industry Levy (SDIL) + 20% VAT',
@@ -1629,7 +1764,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '2A + 7. Mass Food',
-    pricesLocal: { NYC: 11.98, London: 9.5, Tokyo: 950, Rio: 34, Dubai: 23, Shanghai: 29, Singapore: 5.5, Zurich: 14.5, Paris: 10.5, Seoul: 10000, Sydney: 18, Bangkok: 65, CDMX: 110, Moscow: 520, StPetersburg: 420, Kyiv: 260, Rome: 8, SanFrancisco: 15.75, Vancouver: 15.75, Toronto: 16.95, Melbourne: 14.5, Budapest: 2500, Bucharest: 40, Madrid: 10.5, Lisbon: 9.5, Beijing: 22, Chongqing: 16, HongKong: 55, Taipei: 130, KualaLumpur: 10.5, Jakarta: 25000, Shenzhen: 22, Tashkent: 53000, Astana: 2560, Almaty: 2560, Mumbai: 170, NewDelhi: 150, HoChiMinhCity: 55000, Hanoi: 50000 },
+    pricesLocal: { NYC: 11.98, London: 9.5, Tokyo: 950, Rio: 34, Dubai: 23, Shanghai: 29, Singapore: 5.5, Zurich: 14.5, Paris: 10.5, Seoul: 10000, Sydney: 18, Bangkok: 65, CDMX: 110, Moscow: 520, StPetersburg: 420, Kyiv: 260, Rome: 8, SanFrancisco: 15.75, Vancouver: 15.75, Toronto: 16.95, Melbourne: 14.5, Budapest: 2500, Bucharest: 40, Madrid: 10.5, Lisbon: 9.5, Beijing: 22, Chongqing: 16, HongKong: 55, Taipei: 130, KualaLumpur: 10.5, Jakarta: 25000, Shenzhen: 22, Tashkent: 53000, Astana: 2560, Almaty: 2560, Mumbai: 170, NewDelhi: 150, HoChiMinhCity: 55000, Hanoi: 50000, CapeTown: 85, Johannesburg: 79, BuenosAires: 13500, Santiago: 5500 },
     sourceSummary: 'Named neighborhood eateries: Joe’s/Halal/Los Tacos (NYC), Wasabi/itsu/Roti King (LDN), Yayoi-ken/ramen (TYO), PF/kilo (RIO), Ravi/Al Mallah (DXB), Yang’s/Lao Xiang Ji (SH), Maxwell/heartland hawkers (SG)',
   },
   {
@@ -1641,7 +1776,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '3 + 2A. QSR',
-    pricesLocal: { NYC: 12.76, London: 8.29, Tokyo: 840, Rio: 39.9, Dubai: 30, Shanghai: 32, Singapore: 9.5, Zurich: 14.5, Paris: 11, Seoul: 7600, Sydney: 13.85, Bangkok: 219, CDMX: 159, Moscow: 415, StPetersburg: 399, Kyiv: 299, Rome: 10.2, SanFrancisco: 13.57, Vancouver: 15, Toronto: 16.15, Melbourne: 13.5, Budapest: 2750, Bucharest: 26, Madrid: 8.9, Lisbon: 8.5, Beijing: 38, Chongqing: 36, HongKong: 44.5, Taipei: 148, KualaLumpur: 20.8, Jakarta: 65000, Shenzhen: 37, Tashkent: 85000, Astana: 4150, Almaty: 4150, Mumbai: 345, NewDelhi: 335, HoChiMinhCity: 99000, Hanoi: 99000 },
+    pricesLocal: { NYC: 12.76, London: 8.29, Tokyo: 840, Rio: 39.9, Dubai: 30, Shanghai: 32, Singapore: 9.5, Zurich: 14.5, Paris: 11, Seoul: 7600, Sydney: 13.85, Bangkok: 219, CDMX: 159, Moscow: 415, StPetersburg: 399, Kyiv: 299, Rome: 10.2, SanFrancisco: 13.57, Vancouver: 15, Toronto: 16.15, Melbourne: 13.5, Budapest: 2750, Bucharest: 26, Madrid: 8.9, Lisbon: 8.5, Beijing: 38, Chongqing: 36, HongKong: 44.5, Taipei: 148, KualaLumpur: 20.8, Jakarta: 65000, Shenzhen: 37, Tashkent: 85000, Astana: 4150, Almaty: 4150, Mumbai: 345, NewDelhi: 335, HoChiMinhCity: 99000, Hanoi: 99000, CapeTown: 92.9, Johannesburg: 92.9, BuenosAires: 16900, Santiago: 8190 },
     notes: {
       Moscow: 'Local successor peer: Vkusno – i tochka Big Hit Medium Combo (former McDonald’s Russia)',
       StPetersburg: 'Local successor peer: Vkusno – i tochka Big Hit Medium Combo (former McDonald’s Russia)',
@@ -1665,7 +1800,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '2B + 1. Dining',
-    pricesLocal: { NYC: 34.47, London: 21.94, Tokyo: 2500, Rio: 90.2, Dubai: 83.6, Shanghai: 85, Singapore: 24.58, Zurich: 28, Paris: 21, Seoul: 24200, Sydney: 31.5, Bangkok: 300, CDMX: 280, Moscow: 1034, StPetersburg: 902, Kyiv: 445.5, Rome: 18.5, SanFrancisco: 39.39, Vancouver: 35.06, Toronto: 37.34, Melbourne: 34.5, Budapest: 7500, Bucharest: 79.2, Madrid: 17.5, Lisbon: 15.5, Beijing: 88, Chongqing: 62, HongKong: 154, Taipei: 407, KualaLumpur: 35.96, Jakarta: 88000, Shenzhen: 82, Tashkent: 126500, Astana: 6380, Almaty: 6820, Mumbai: 505, NewDelhi: 500, HoChiMinhCity: 190000, Hanoi: 175000 },
+    pricesLocal: { NYC: 34.47, London: 21.94, Tokyo: 2500, Rio: 90.2, Dubai: 83.6, Shanghai: 85, Singapore: 24.58, Zurich: 28, Paris: 21, Seoul: 24200, Sydney: 31.5, Bangkok: 300, CDMX: 280, Moscow: 1034, StPetersburg: 902, Kyiv: 445.5, Rome: 18.5, SanFrancisco: 39.39, Vancouver: 35.06, Toronto: 37.34, Melbourne: 34.5, Budapest: 7500, Bucharest: 79.2, Madrid: 17.5, Lisbon: 15.5, Beijing: 88, Chongqing: 62, HongKong: 154, Taipei: 407, KualaLumpur: 35.96, Jakarta: 88000, Shenzhen: 82, Tashkent: 126500, Astana: 6380, Almaty: 6820, Mumbai: 505, NewDelhi: 500, HoChiMinhCity: 190000, Hanoi: 175000, CapeTown: 230, Johannesburg: 220, BuenosAires: 33550, Santiago: 17900 },
     notes: {
       NYC: '$26.75 base + 8.875% tax + 20% tip (Malatesta, Thai Villa, Lil’ Frankie’s)',
       London: '£19.50 + 12.5% service charge (Dishoom, Padella, Franco Manca, gastropubs)',
@@ -1690,7 +1825,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '3 + 1. Lifestyle Café',
-    pricesLocal: { NYC: 5.17, London: 4.65, Tokyo: 515, Rio: 20.9, Dubai: 19, Shanghai: 33, Singapore: 7.1, Zurich: 7.2, Paris: 5.2, Seoul: 5200, Sydney: 6, Bangkok: 135, CDMX: 82, Moscow: 395, StPetersburg: 380, Kyiv: null, Rome: 3, SanFrancisco: 5.59, Vancouver: 4.67, Toronto: 5.03, Melbourne: 5.8, Budapest: 1590, Bucharest: 22, Madrid: 4.2, Lisbon: 3.6, Beijing: 32, Chongqing: 32, HongKong: 39, Taipei: 125, KualaLumpur: 15.9, Jakarta: 55000, Shenzhen: 32, Tashkent: null, Astana: 1950, Almaty: 1950, Mumbai: 368, NewDelhi: 368, HoChiMinhCity: 87000, Hanoi: 87000 },
+    pricesLocal: { NYC: 5.17, London: 4.65, Tokyo: 515, Rio: 20.9, Dubai: 19, Shanghai: 33, Singapore: 7.1, Zurich: 7.2, Paris: 5.2, Seoul: 5200, Sydney: 6, Bangkok: 135, CDMX: 82, Moscow: 395, StPetersburg: 380, Kyiv: null, Rome: 3, SanFrancisco: 5.59, Vancouver: 4.67, Toronto: 5.03, Melbourne: 5.8, Budapest: 1590, Bucharest: 22, Madrid: 4.2, Lisbon: 3.6, Beijing: 32, Chongqing: 32, HongKong: 39, Taipei: 125, KualaLumpur: 15.9, Jakarta: 55000, Shenzhen: 32, Tashkent: null, Astana: 1950, Almaty: 1950, Mumbai: 368, NewDelhi: 368, HoChiMinhCity: 87000, Hanoi: 87000, CapeTown: 55, Johannesburg: 55, BuenosAires: 8500, Santiago: 4990 },
     notes: {
       Moscow: 'Local successor peer: Stars Coffee Tall Classic Latte (former Starbucks Russia)',
       StPetersburg: 'Local successor peer: Stars Coffee Tall Classic Latte (former Starbucks Russia)',
@@ -1708,7 +1843,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'B',
     driver: '3 + 1. Lifestyle Café',
-    pricesLocal: { NYC: 6.99, London: 4.25, Tokyo: 680, Rio: 19, Dubai: 26, Shanghai: 34, Singapore: 7.79, Zurich: 6.5, Paris: 5.4, Seoul: 5800, Sydney: 6, Bangkok: 130, CDMX: 75, Moscow: 370, StPetersburg: 320, Kyiv: 80, Rome: 1.6, SanFrancisco: 5.97, Vancouver: 6.04, Toronto: 6.22, Melbourne: 5.5, Budapest: 1690, Bucharest: 19, Madrid: 3.5, Lisbon: 3.8, Beijing: 35, Chongqing: 30, HongKong: 45, Taipei: 170, KualaLumpur: 15.9, Jakarta: 55000, Shenzhen: 34, Tashkent: 38500, Astana: 1500, Almaty: 1550, Mumbai: 260, NewDelhi: 245, HoChiMinhCity: 82000, Hanoi: 75000 },
+    pricesLocal: { NYC: 6.99, London: 4.25, Tokyo: 680, Rio: 19, Dubai: 26, Shanghai: 34, Singapore: 7.79, Zurich: 6.5, Paris: 5.4, Seoul: 5800, Sydney: 6, Bangkok: 130, CDMX: 75, Moscow: 370, StPetersburg: 320, Kyiv: 80, Rome: 1.6, SanFrancisco: 5.97, Vancouver: 6.04, Toronto: 6.22, Melbourne: 5.5, Budapest: 1690, Bucharest: 19, Madrid: 3.5, Lisbon: 3.8, Beijing: 35, Chongqing: 30, HongKong: 45, Taipei: 170, KualaLumpur: 15.9, Jakarta: 55000, Shenzhen: 34, Tashkent: 38500, Astana: 1500, Almaty: 1550, Mumbai: 260, NewDelhi: 245, HoChiMinhCity: 82000, Hanoi: 75000, CapeTown: 46, Johannesburg: 44, BuenosAires: 6300, Santiago: 3800 },
     notes: {
       Shanghai: 'Seesaw/M Stand dine-in ¥33–¥34 (Luckin/Manner grab-and-go ¥10–¥20)',
       Singapore: 'Common Man Coffee Roasters S$6.50++ × 1.199 (hawker kopi S$1.40–S$1.80)',
@@ -1724,7 +1859,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '5. State Subsidy',
-    pricesLocal: { NYC: 3, London: 3.35, Tokyo: 178, Rio: 7.9, Dubai: 5, Shanghai: 4, Singapore: 1.49, Zurich: 4.7, Paris: 2.55, Seoul: 1550, Sydney: 3.68, Bangkok: 32, CDMX: 6, Moscow: 75, StPetersburg: 65, Kyiv: 30, Rome: 1.5, SanFrancisco: 2.85, Vancouver: 4.2, Toronto: 3.3, Melbourne: 5.7, Budapest: 500, Bucharest: 7, Madrid: 0.73, Lisbon: 1.72, Beijing: 3, Chongqing: 3, HongKong: 14.9, Taipei: 20, KualaLumpur: 2.2, Jakarta: 6000, Shenzhen: 2.85, Tashkent: 2500, Astana: 110, Almaty: 120, Mumbai: 20, NewDelhi: 21, HoChiMinhCity: 8000, Hanoi: 12000 },
+    pricesLocal: { NYC: 3, London: 3.35, Tokyo: 178, Rio: 7.9, Dubai: 5, Shanghai: 4, Singapore: 1.49, Zurich: 4.7, Paris: 2.55, Seoul: 1550, Sydney: 3.68, Bangkok: 32, CDMX: 6, Moscow: 75, StPetersburg: 65, Kyiv: 30, Rome: 1.5, SanFrancisco: 2.85, Vancouver: 4.2, Toronto: 3.3, Melbourne: 5.7, Budapest: 500, Bucharest: 7, Madrid: 0.73, Lisbon: 1.72, Beijing: 3, Chongqing: 3, HongKong: 14.9, Taipei: 20, KualaLumpur: 2.2, Jakarta: 6000, Shenzhen: 2.85, Tashkent: 2500, Astana: 110, Almaty: 120, Mumbai: 20, NewDelhi: 21, HoChiMinhCity: 8000, Hanoi: 12000, CapeTown: 19.5, Johannesburg: 11.5, BuenosAires: 1966, Santiago: 855 },
     notes: {
       NYC: 'OMNY $3.00 effective Jan 4, 2026',
       London: 'TfL Zone 1–2 midpoint of £3.60 Peak / £3.10 Off-Peak (Mar 2026)',
@@ -1742,7 +1877,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '5. State Subsidy',
-    pricesLocal: { NYC: 151.67, London: 171.7, Tokyo: 7230, Rio: 347.6, Dubai: 230, Shanghai: 187.2, Singapore: 122, Zurich: 88, Paris: 90.8, Seoul: 62000, Sydney: 216.67, Bangkok: 1496, CDMX: 264, Moscow: 3460, StPetersburg: 4938, Kyiv: 1088, Rome: 35, SanFrancisco: 86, Vancouver: 156.7, Toronto: 155.1, Melbourne: 207.94, Budapest: 8950, Bucharest: 196, Madrid: 32.7, Lisbon: 30, Beijing: 179.5, Chongqing: 145.6, HongKong: 506, Taipei: 1200, KualaLumpur: 50, Jakarta: 264000, Shenzhen: 209, Tashkent: 110000, Astana: 7500, Almaty: 9900, Mumbai: 1335, NewDelhi: 1703, HoChiMinhCity: 300000, Hanoi: 280000 },
+    pricesLocal: { NYC: 151.67, London: 171.7, Tokyo: 7230, Rio: 347.6, Dubai: 230, Shanghai: 187.2, Singapore: 122, Zurich: 88, Paris: 90.8, Seoul: 62000, Sydney: 216.67, Bangkok: 1496, CDMX: 264, Moscow: 3460, StPetersburg: 4938, Kyiv: 1088, Rome: 35, SanFrancisco: 86, Vancouver: 156.7, Toronto: 155.1, Melbourne: 207.94, Budapest: 8950, Bucharest: 196, Madrid: 32.7, Lisbon: 30, Beijing: 179.5, Chongqing: 145.6, HongKong: 506, Taipei: 1200, KualaLumpur: 50, Jakarta: 264000, Shenzhen: 209, Tashkent: 110000, Astana: 7500, Almaty: 9900, Mumbai: 1335, NewDelhi: 1703, HoChiMinhCity: 300000, Hanoi: 280000, CapeTown: 858, Johannesburg: 506, BuenosAires: 73528, Santiago: 42000 },
     notes: {
       NYC: 'OMNY $35/wk rolling cap × 4.333 wks/mo',
       Tokyo: 'Tokyo Metro 5–10 km Teikiken midpoint (All-Line Zensen = ¥17,670)',
@@ -1779,6 +1914,10 @@ export const ANCHORS: AnchorItem[] = [
       NewDelhi: 'DMRC 44-ride Zone B→CP (₹43 × 0.90 Smart Card × 44 = ₹1,703)',
       HoChiMinhCity: 'HURC1 official 30-day unlimited Metro Line 1 adult pass (₫300,000/mo)',
       Hanoi: 'Hanoi Metro official 30-day unlimited adult pass (raised +40% from ₫200k → ₫280,000 eff. Aug 2025)',
+      CapeTown: '44-ride MyCiTi 0–5 km Mover Peak (44 × R19.50 = R858; unlimited all-distance pass jumped to R1,500 Jul 2026)',
+      Johannesburg: '44-ride Rea Vaya BRT 0–5 km ABT card commute (44 × R11.50 = R506; no unlimited Rea Vaya pass)',
+      BuenosAires: 'Exact 44-ride Subte CABA Dec 2026 progressive SUBE discounts (20×1,966 + 10×-20% + 10×-30% + 4×-40%) = ARS 73,528',
+      Santiago: 'Official Red Movilidad DaleQR / Bip!QR Monto Máximo Mensual fare cap = CLP 42,000/mo (frozen thru Dec 31, 2026)',
     },
     sourceSummary: 'Official transit agency 2026 pass tariffs',
   },
@@ -1791,7 +1930,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'B',
     driver: '2A + 4. Gig Mobility',
-    pricesLocal: { NYC: 41.38, London: 19, Tokyo: 5200, Rio: 26, Dubai: 35, Shanghai: 36, Singapore: 17.75, Zurich: 27, Paris: 19.5, Seoul: 14200, Sydney: 29.22, Bangkok: 160, CDMX: 100, Moscow: 527, StPetersburg: 461, Kyiv: 240, Rome: 45, SanFrancisco: 26.87, Vancouver: 30.6, Toronto: 31.36, Melbourne: 29.28, Budapest: 7150, Bucharest: 32, Madrid: 15.9, Lisbon: 9.5, Beijing: 27.15, Chongqing: 25, HongKong: 145, Taipei: 366, KualaLumpur: 18, Jakarta: 65000, Shenzhen: 32, Tashkent: 22550, Astana: 1800, Almaty: 2100, Mumbai: 310, NewDelhi: 285, HoChiMinhCity: 122000, Hanoi: 120000 },
+    pricesLocal: { NYC: 41.38, London: 19, Tokyo: 5200, Rio: 26, Dubai: 35, Shanghai: 36, Singapore: 17.75, Zurich: 27, Paris: 19.5, Seoul: 14200, Sydney: 29.22, Bangkok: 160, CDMX: 100, Moscow: 527, StPetersburg: 461, Kyiv: 240, Rome: 45, SanFrancisco: 26.87, Vancouver: 30.6, Toronto: 31.36, Melbourne: 29.28, Budapest: 7150, Bucharest: 32, Madrid: 15.9, Lisbon: 9.5, Beijing: 27.15, Chongqing: 25, HongKong: 145, Taipei: 366, KualaLumpur: 18, Jakarta: 65000, Shenzhen: 32, Tashkent: 22550, Astana: 1800, Almaty: 2100, Mumbai: 310, NewDelhi: 285, HoChiMinhCity: 122000, Hanoi: 120000, CapeTown: 120, Johannesburg: 112, BuenosAires: 14500, Santiago: 7800 },
     notes: {
       NYC: 'TLC minimum pay + CRZ + BCF 2.25% + 8.875% tax + 15% tip',
       Tokyo: 'Uber/GO dispatches regulated taxis + ~¥500 pickup/app fee',
@@ -1808,7 +1947,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '5 + 2A. Regulated Taxi',
-    pricesLocal: { NYC: 35.48, London: 33, Tokyo: 4700, Rio: 48.5, Dubai: 31, Shanghai: 39, Singapore: 13.25, Zurich: 52.65, Paris: 18.5, Seoul: 12200, Sydney: 38.24, Bangkok: 109, CDMX: 74.2, Moscow: 650, StPetersburg: 550, Kyiv: 200, Rome: 21, SanFrancisco: 31.73, Vancouver: 33, Toronto: 27.7, Melbourne: 29.24, Budapest: 7150, Bucharest: 33.5, Madrid: 18.8, Lisbon: 16.1, Beijing: 32.4, Chongqing: 28, HongKong: 119.3, Taipei: 325, KualaLumpur: 16.5, Jakarta: 72500, Shenzhen: 34.8, Tashkent: 35600, Astana: 2050, Almaty: 2250, Mumbai: 230, NewDelhi: 220, HoChiMinhCity: 152000, Hanoi: 148000 },
+    pricesLocal: { NYC: 35.48, London: 33, Tokyo: 4700, Rio: 48.5, Dubai: 31, Shanghai: 39, Singapore: 13.25, Zurich: 52.65, Paris: 18.5, Seoul: 12200, Sydney: 38.24, Bangkok: 109, CDMX: 74.2, Moscow: 650, StPetersburg: 550, Kyiv: 200, Rome: 21, SanFrancisco: 31.73, Vancouver: 33, Toronto: 27.7, Melbourne: 29.24, Budapest: 7150, Bucharest: 33.5, Madrid: 18.8, Lisbon: 16.1, Beijing: 32.4, Chongqing: 28, HongKong: 119.3, Taipei: 325, KualaLumpur: 16.5, Jakarta: 72500, Shenzhen: 34.8, Tashkent: 35600, Astana: 2050, Almaty: 2250, Mumbai: 230, NewDelhi: 220, HoChiMinhCity: 152000, Hanoi: 148000, CapeTown: 180, Johannesburg: 175, BuenosAires: 16830, Santiago: 11000 },
     sourceSummary: 'Official municipal taxi tariff formulas (2026 revisions captured for London Apr 2026, Tokyo Apr 2026, Rio Jan 2026)',
   },
   {
@@ -1820,7 +1959,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'State/Utility',
     confidence: 'A',
     driver: '4 + 6. Fuel Tax',
-    pricesLocal: { NYC: 0.94, London: 1.58, Tokyo: 172.1, Rio: 6.5, Dubai: 3.16, Shanghai: 8.49, Singapore: 3.56, Zurich: 1.81, Paris: 1.97, Seoul: 1898, Sydney: 1.94, Bangkok: 38.19, CDMX: 23.81, Moscow: 76.5, StPetersburg: 75.5, Kyiv: 79.95, Rome: 1.89, SanFrancisco: 1.45, Vancouver: 1.72, Toronto: 1.45, Melbourne: 1.88, Budapest: 585, Bucharest: 8.93, Madrid: 1.47, Lisbon: 1.83, Beijing: 8.54, Chongqing: 8.53, HongKong: 34.72, Taipei: 32.7, KualaLumpur: 1.99, Jakarta: 15950, Shenzhen: 8.71, Tashkent: 19500, Astana: 317, Almaty: 324, Mumbai: 111.21, NewDelhi: 102.12, HoChiMinhCity: 18730, Hanoi: 18730 },
+    pricesLocal: { NYC: 0.94, London: 1.58, Tokyo: 172.1, Rio: 6.5, Dubai: 3.16, Shanghai: 8.49, Singapore: 3.56, Zurich: 1.81, Paris: 1.97, Seoul: 1898, Sydney: 1.94, Bangkok: 38.19, CDMX: 23.81, Moscow: 76.5, StPetersburg: 75.5, Kyiv: 79.95, Rome: 1.89, SanFrancisco: 1.45, Vancouver: 1.72, Toronto: 1.45, Melbourne: 1.88, Budapest: 585, Bucharest: 8.93, Madrid: 1.47, Lisbon: 1.83, Beijing: 8.54, Chongqing: 8.53, HongKong: 34.72, Taipei: 32.7, KualaLumpur: 1.99, Jakarta: 15950, Shenzhen: 8.71, Tashkent: 19500, Astana: 317, Almaty: 324, Mumbai: 111.21, NewDelhi: 102.12, HoChiMinhCity: 18730, Hanoi: 18730, CapeTown: 25.85, Johannesburg: 26.72, BuenosAires: 2049, Santiago: 1585 },
     notes: {
       Beijing: 'NDRC Dec 2026 Beijing 95# RON ceiling ¥8.54/L (92# RON = ¥8.02/L)',
       Chongqing: 'NDRC Dec 2026 Chongqing 95# RON ceiling ¥8.53/L (92# RON = ¥8.08/L)',
@@ -1831,6 +1970,8 @@ export const ANCHORS: AnchorItem[] = [
       Tashkent: 'Carvon/Uzbekneftegaz Dec 2026 AI-95 = 19,500 UZS/L amid winter CNG cuts (domestic AI-92 12k)',
       HoChiMinhCity: 'Petrolimex official Dec 10, 2026 (15:00) Zone 1 RON 95-III = ₫18,730/L',
       Hanoi: 'Petrolimex official Dec 10, 2026 (15:00) Zone 1 RON 95-III = ₫18,730/L',
+      CapeTown: 'DMRE official Dec 2, 2026 Coastal 95 ULP petrol = R25.85/L',
+      Johannesburg: 'DMRE official Dec 2, 2026 Inland/Gauteng 95 ULP petrol = R26.72/L (+R0.87/L Transnet pipeline zone)',
     },
     sourceSummary: 'US EIA Dec 7, RAC UK Dec, METI Japan Dec 7, ANP Rio Nov–Dec, UAE Fuel Comm. Dec 1, NDRC SH Dec 10, SG Big 4 Dec 2026',
   },
@@ -1843,7 +1984,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3 + 6. Vehicle Excise',
-    pricesLocal: { NYC: 26959, London: 30845, Tokyo: 2580000, Rio: 178302, Dubai: 77370, Shanghai: 189074, Singapore: 203888, Zurich: 32440, Paris: 35058.51, Seoul: 21957180, Sydney: 37197, Bangkok: 912147, CDMX: 428097, Moscow: 2554500, StPetersburg: 2594500, Kyiv: 1447618.5, Rome: 33632.45, SanFrancisco: 27009.93, Vancouver: 31053.2, Toronto: 31365.65, Melbourne: 37500, Budapest: 11105000, Bucharest: 136830, Madrid: 26000, Lisbon: 34150, Beijing: 94888, Chongqing: 94768, HongKong: 277332, Taipei: 749118, KualaLumpur: 144800, Jakarta: 581300000, Shenzhen: 107650, Tashkent: 304430000, Astana: 14708597, Almaty: 14708597, Mumbai: 1722000, NewDelhi: 1673000, HoChiMinhCity: 819880700, Hanoi: 834380700 },
+    pricesLocal: { NYC: 26959, London: 30845, Tokyo: 2580000, Rio: 178302, Dubai: 77370, Shanghai: 189074, Singapore: 203888, Zurich: 32440, Paris: 35058.51, Seoul: 21957180, Sydney: 37197, Bangkok: 912147, CDMX: 428097, Moscow: 2554500, StPetersburg: 2594500, Kyiv: 1447618.5, Rome: 33632.45, SanFrancisco: 27009.93, Vancouver: 31053.2, Toronto: 31365.65, Melbourne: 37500, Budapest: 11105000, Bucharest: 136830, Madrid: 26000, Lisbon: 34150, Beijing: 94888, Chongqing: 94768, HongKong: 277332, Taipei: 749118, KualaLumpur: 144800, Jakarta: 581300000, Shenzhen: 107650, Tashkent: 304430000, Astana: 14708597, Almaty: 14708597, Mumbai: 1722000, NewDelhi: 1673000, HoChiMinhCity: 819880700, Hanoi: 834380700, CapeTown: 435600, Johannesburg: 435600, BuenosAires: 46286100, Santiago: 25755000 },
     altPricesLocal: { Shanghai: 95295, Shenzhen: 94768 }, // Ex-plate dealer OTR (pure BEVs get free green plate in SH & SZ)
     notes: {
       Shanghai: '¥95,295 Corolla 1.2T dealer OTR + ¥93,779 Nov 2026 Hu-pai plate auction (BEVs get free green plate)',
@@ -1878,6 +2019,10 @@ export const ANCHORS: AnchorItem[] = [
       NewDelhi: 'Peer equivalent: Honda City 1.5 V CVT Delhi OTR incl. 40% GST 2.0 + Delhi RTO (Corolla discontinued)',
       HoChiMinhCity: 'Toyota Corolla Altis 1.8G MSRP ₫725M + 10% HCMC LPTB reg tax + ₫20M plate = ₫819.88M',
       Hanoi: 'Toyota Corolla Altis 1.8G MSRP ₫725M + 12% Hanoi LPTB reg tax + ₫20M plate = ₫834.38M (+₫14.5M vs. HCMC)',
+      CapeTown: 'Toyota SA entry Corolla Cross 1.8 Xi CVT R429,100 RRP (non-hybrid Corolla sedan discontinued) + R6,500 OTR',
+      Johannesburg: 'Toyota SA entry Corolla Cross 1.8 Xi CVT R429,100 RRP (non-hybrid Corolla sedan discontinued) + R6,500 OTR',
+      BuenosAires: 'Toyota AR Dec 2026 Corolla 2.0 XLI CVT ARS 44.08M + 5% CABA patentamiento/Sellos = ARS 46.29M',
+      Santiago: 'Toyota Chile Corolla 1.8 Hybrid XLI CLP 24.89M + Impuesto Verde + SOAP + Permiso de Circulación = CLP 25.76M',
     },
     sourceSummary: 'Official Toyota local configurators + LTA COE Dec 9, 2026 & Shanghai Plate Auction Nov 2026',
   },
@@ -1890,7 +2035,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '2A. Mass Labor',
-    pricesLocal: { NYC: 43.58, London: 28, Tokyo: 4500, Rio: 45, Dubai: 50, Shanghai: 45, Singapore: 20, Zurich: 35, Paris: 18, Seoul: 20000, Sydney: 45, Bangkok: 200, CDMX: 220, Moscow: 800, StPetersburg: 700, Kyiv: 400, Rome: 20, SanFrancisco: 48, Vancouver: 50.4, Toronto: 51.2, Melbourne: 45, Budapest: 4500, Bucharest: 60, Madrid: 15, Lisbon: 15, Beijing: 40, Chongqing: 28, HongKong: 80, Taipei: 350, KualaLumpur: 28, Jakarta: 70000, Shenzhen: 40, Tashkent: 80000, Astana: 4000, Almaty: 4500, Mumbai: 220, NewDelhi: 200, HoChiMinhCity: 110000, Hanoi: 100000 },
+    pricesLocal: { NYC: 43.58, London: 28, Tokyo: 4500, Rio: 45, Dubai: 50, Shanghai: 45, Singapore: 20, Zurich: 35, Paris: 18, Seoul: 20000, Sydney: 45, Bangkok: 200, CDMX: 220, Moscow: 800, StPetersburg: 700, Kyiv: 400, Rome: 20, SanFrancisco: 48, Vancouver: 50.4, Toronto: 51.2, Melbourne: 45, Budapest: 4500, Bucharest: 60, Madrid: 15, Lisbon: 15, Beijing: 40, Chongqing: 28, HongKong: 80, Taipei: 350, KualaLumpur: 28, Jakarta: 70000, Shenzhen: 40, Tashkent: 80000, Astana: 4000, Almaty: 4500, Mumbai: 220, NewDelhi: 200, HoChiMinhCity: 110000, Hanoi: 100000, CapeTown: 170, Johannesburg: 150, BuenosAires: 16000, Santiago: 13000 },
     notes: {
       NYC: 'Queens/Brooklyn walk-in $35 + 4.5% NYC barber tax + 20% tip',
       Tokyo: 'Standard neighborhood tokoya (wash + cut + shave); QB House dry-cut ¥1,400',
@@ -1914,7 +2059,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '2A. Mass Labor',
-    pricesLocal: { NYC: 65, London: 19, Tokyo: 3500, Rio: 30, Dubai: 42, Shanghai: 50, Singapore: 22.3, Zurich: 39.9, Paris: 28.9, Seoul: 16375, Sydney: 60, Bangkok: 300, CDMX: 140, Moscow: 900, StPetersburg: 750, Kyiv: 450, Rome: 15.5, SanFrancisco: 66, Vancouver: 50.72, Toronto: 51.98, Melbourne: 45, Budapest: 3500, Bucharest: 50, Madrid: 15.5, Lisbon: 12, Beijing: 55, Chongqing: 40, HongKong: 137, Taipei: 550, KualaLumpur: 36.45, Jakarta: 75000, Shenzhen: 55, Tashkent: 100000, Astana: 3500, Almaty: 4000, Mumbai: 199, NewDelhi: 189, HoChiMinhCity: 96000, Hanoi: 88000 },
+    pricesLocal: { NYC: 65, London: 19, Tokyo: 3500, Rio: 30, Dubai: 42, Shanghai: 50, Singapore: 22.3, Zurich: 39.9, Paris: 28.9, Seoul: 16375, Sydney: 60, Bangkok: 300, CDMX: 140, Moscow: 900, StPetersburg: 750, Kyiv: 450, Rome: 15.5, SanFrancisco: 66, Vancouver: 50.72, Toronto: 51.98, Melbourne: 45, Budapest: 3500, Bucharest: 50, Madrid: 15.5, Lisbon: 12, Beijing: 55, Chongqing: 40, HongKong: 137, Taipei: 550, KualaLumpur: 36.45, Jakarta: 75000, Shenzhen: 55, Tashkent: 100000, Astana: 3500, Almaty: 4000, Mumbai: 199, NewDelhi: 189, HoChiMinhCity: 96000, Hanoi: 88000, CapeTown: 95, Johannesburg: 88, BuenosAires: 8000, Santiago: 10000 },
     sourceSummary: 'TaskRabbit NYC, Housekeep LDN, CaSy/Bears TYO, Parafuzo RIO, Justlife DXB, Tian’e Daojia SH, Helpling/UC SG (2026)',
   },
   {
@@ -1926,7 +2071,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'B',
     driver: '2B. Skilled Labor',
-    pricesLocal: { NYC: 244.97, London: 110, Tokyo: 10000, Rio: 160, Dubai: 157.5, Shanghai: 150, Singapore: 119.9, Zurich: 205.4, Paris: 148.5, Seoul: 90000, Sydney: 215, Bangkok: 1000, CDMX: 750, Moscow: 2500, StPetersburg: 2000, Kyiv: 800, Rome: 90, SanFrancisco: 250, Vancouver: 220.5, Toronto: 226, Melbourne: 240, Budapest: 22000, Bucharest: 200, Madrid: 65, Lisbon: 55, Beijing: 150, Chongqing: 100, HongKong: 700, Taipei: 1200, KualaLumpur: 150, Jakarta: 150000, Shenzhen: 150, Tashkent: 180000, Astana: 6000, Almaty: 6500, Mumbai: 399, NewDelhi: 349, HoChiMinhCity: 250000, Hanoi: 220000 },
+    pricesLocal: { NYC: 244.97, London: 110, Tokyo: 10000, Rio: 160, Dubai: 157.5, Shanghai: 150, Singapore: 119.9, Zurich: 205.4, Paris: 148.5, Seoul: 90000, Sydney: 215, Bangkok: 1000, CDMX: 750, Moscow: 2500, StPetersburg: 2000, Kyiv: 800, Rome: 90, SanFrancisco: 250, Vancouver: 220.5, Toronto: 226, Melbourne: 240, Budapest: 22000, Bucharest: 200, Madrid: 65, Lisbon: 55, Beijing: 150, Chongqing: 100, HongKong: 700, Taipei: 1200, KualaLumpur: 150, Jakarta: 150000, Shenzhen: 150, Tashkent: 180000, Astana: 6000, Almaty: 6500, Mumbai: 399, NewDelhi: 349, HoChiMinhCity: 250000, Hanoi: 220000, CapeTown: 1200, Johannesburg: 1150, BuenosAires: 45000, Santiago: 35000 },
     sourceSummary: 'NYC licensed contractors, Checkatrade/Aspect LDN, Kurasian TYO, GetNinjas RJ, Urban Co/GeeM DXB, Zhuodaojia SH, Mr Plumber SG',
   },
   {
@@ -1938,7 +2083,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'B',
     driver: '2B + System',
-    pricesLocal: { NYC: 250, London: 89, Tokyo: 5500, Rio: 110, Dubai: 250, Shanghai: 350, Singapore: 41.42, Zurich: 69.9, Paris: 30, Seoul: 21210, Sydney: 105, Bangkok: 1200, CDMX: 650, Moscow: 3300, StPetersburg: 3100, Kyiv: 1100, Rome: 70, SanFrancisco: 225, Vancouver: 120, Toronto: 100, Melbourne: 105, Budapest: 36000, Bucharest: 350, Madrid: 55, Lisbon: 75, Beijing: 250, Chongqing: 200, HongKong: 400, Taipei: 1200, KualaLumpur: 50, Jakarta: 200000, Shenzhen: 280, Tashkent: 200000, Astana: 10000, Almaty: 11000, Mumbai: 750, NewDelhi: 650, HoChiMinhCity: 300000, Hanoi: 250000 },
+    pricesLocal: { NYC: 250, London: 89, Tokyo: 5500, Rio: 110, Dubai: 250, Shanghai: 350, Singapore: 41.42, Zurich: 69.9, Paris: 30, Seoul: 21210, Sydney: 105, Bangkok: 1200, CDMX: 650, Moscow: 3300, StPetersburg: 3100, Kyiv: 1100, Rome: 70, SanFrancisco: 225, Vancouver: 120, Toronto: 100, Melbourne: 105, Budapest: 36000, Bucharest: 350, Madrid: 55, Lisbon: 75, Beijing: 250, Chongqing: 200, HongKong: 400, Taipei: 1200, KualaLumpur: 50, Jakarta: 200000, Shenzhen: 280, Tashkent: 200000, Astana: 10000, Almaty: 11000, Mumbai: 750, NewDelhi: 650, HoChiMinhCity: 300000, Hanoi: 250000, CapeTown: 680, Johannesburg: 650, BuenosAires: 60000, Santiago: 41000 },
     notes: {
       Tokyo: 'Local Japanese clinic 100% uninsured ¥3.5k–¥8k (NHI 30% ~¥1,500; expat TMSC ¥17,050)',
       Shanghai: 'Unsubsidized public hospital Texu cash (regular Tier-3 public cash ¥25; expat Jiahui ¥900)',
@@ -1968,7 +2113,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'B',
     driver: '2B. Skilled Labor',
-    pricesLocal: { NYC: 325, London: 225, Tokyo: 10000, Rio: 180, Dubai: 350, Shanghai: 200, Singapore: 147.15, Zurich: 290, Paris: 51.92, Seoul: 60000, Sydney: 210, Bangkok: 1200, CDMX: 1200, Moscow: 9500, StPetersburg: 8500, Kyiv: 2000, Rome: 85, SanFrancisco: 280, Vancouver: 210, Toronto: 240, Melbourne: 250, Budapest: 50000, Bucharest: 500, Madrid: 55, Lisbon: 68, Beijing: 188, Chongqing: 128, HongKong: 650, Taipei: 1500, KualaLumpur: 150, Jakarta: 375000, Shenzhen: 180, Tashkent: 450000, Astana: 25000, Almaty: 28000, Mumbai: 2000, NewDelhi: 1800, HoChiMinhCity: 350000, Hanoi: 300000 },
+    pricesLocal: { NYC: 325, London: 225, Tokyo: 10000, Rio: 180, Dubai: 350, Shanghai: 200, Singapore: 147.15, Zurich: 290, Paris: 51.92, Seoul: 60000, Sydney: 210, Bangkok: 1200, CDMX: 1200, Moscow: 9500, StPetersburg: 8500, Kyiv: 2000, Rome: 85, SanFrancisco: 280, Vancouver: 210, Toronto: 240, Melbourne: 250, Budapest: 50000, Bucharest: 500, Madrid: 55, Lisbon: 68, Beijing: 188, Chongqing: 128, HongKong: 650, Taipei: 1500, KualaLumpur: 150, Jakarta: 375000, Shenzhen: 180, Tashkent: 450000, Astana: 25000, Almaty: 28000, Mumbai: 2000, NewDelhi: 1800, HoChiMinhCity: 350000, Hanoi: 300000, CapeTown: 1450, Johannesburg: 1380, BuenosAires: 90000, Santiago: 55000 },
     sourceSummary: '209 NYC Dental, Bupa Dental London, Tokyo PMTC clinics, Rio clinics, Dubai clinics, Taikang Bybo SH, Q&M/Raffles Dental SG',
   },
   {
@@ -1980,7 +2125,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3/5. Pharma Reg',
-    pricesLocal: { NYC: 3.74, London: 0.44, Tokyo: 1235, Rio: 8.9, Dubai: 7.1, Shanghai: 5, Singapore: 5.5, Zurich: 9.9, Paris: 2.5, Seoul: 5000, Sydney: 1.87, Bangkok: 50, CDMX: 40, Moscow: 115, StPetersburg: 105, Kyiv: 52, Rome: 6.25, SanFrancisco: 3.47, Vancouver: 3.21, Toronto: 3.46, Melbourne: 2.08, Budapest: 1500, Bucharest: 22, Madrid: 2, Lisbon: 1.21, Beijing: 9.8, Chongqing: 8.8, HongKong: 48, Taipei: 160, KualaLumpur: 10, Jakarta: 8000, Shenzhen: 9.5, Tashkent: 4000, Astana: 650, Almaty: 650, Mumbai: 15.12, NewDelhi: 15.12, HoChiMinhCity: 10000, Hanoi: 10000 },
+    pricesLocal: { NYC: 3.74, London: 0.44, Tokyo: 1235, Rio: 8.9, Dubai: 7.1, Shanghai: 5, Singapore: 5.5, Zurich: 9.9, Paris: 2.5, Seoul: 5000, Sydney: 1.87, Bangkok: 50, CDMX: 40, Moscow: 115, StPetersburg: 105, Kyiv: 52, Rome: 6.25, SanFrancisco: 3.47, Vancouver: 3.21, Toronto: 3.46, Melbourne: 2.08, Budapest: 1500, Bucharest: 22, Madrid: 2, Lisbon: 1.21, Beijing: 9.8, Chongqing: 8.8, HongKong: 48, Taipei: 160, KualaLumpur: 10, Jakarta: 8000, Shenzhen: 9.5, Tashkent: 4000, Astana: 650, Almaty: 650, Mumbai: 15.12, NewDelhi: 15.12, HoChiMinhCity: 10000, Hanoi: 10000, CapeTown: 42, Johannesburg: 42, BuenosAires: 3300, Santiago: 750 },
     sourceSummary: 'CVS NYC (0% OTC tax), Tesco UK (£0.35/16s), Matsumoto Kiyoshi (EVE Quick), Droga Raia, Life Pharmacy, JD Health, Guardian SG',
   },
   {
@@ -1992,7 +2137,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'State/Utility',
     confidence: 'A',
     driver: '6. Sin Excise',
-    pricesLocal: { NYC: 2.63, London: 1.29, Tokyo: 255, Rio: 5.8, Dubai: 11, Shanghai: 4.8, Singapore: 4.84, Zurich: 1.9, Paris: 1.54, Seoul: 2180, Sydney: 4.89, Bangkok: 55, CDMX: 27.93, Moscow: 98, StPetersburg: 93, Kyiv: 40, Rome: 1.35, SanFrancisco: 2.49, Vancouver: 3.74, Toronto: 3.17, Melbourne: 4.78, Budapest: 479, Bucharest: 5.09, Madrid: 1.2, Lisbon: 0.89, Beijing: 5.5, Chongqing: 4, HongKong: 10, Taipei: 42, KualaLumpur: 13.75, Jakarta: 38000, Shenzhen: 4.8, Tashkent: 12000, Astana: 520, Almaty: 510, Mumbai: 140, NewDelhi: 120, HoChiMinhCity: 24200, Hanoi: 21200 },
+    pricesLocal: { NYC: 2.63, London: 1.29, Tokyo: 255, Rio: 5.8, Dubai: 11, Shanghai: 4.8, Singapore: 4.84, Zurich: 1.9, Paris: 1.54, Seoul: 2180, Sydney: 4.89, Bangkok: 55, CDMX: 27.93, Moscow: 98, StPetersburg: 93, Kyiv: 40, Rome: 1.35, SanFrancisco: 2.49, Vancouver: 3.74, Toronto: 3.17, Melbourne: 4.78, Budapest: 479, Bucharest: 5.09, Madrid: 1.2, Lisbon: 0.89, Beijing: 5.5, Chongqing: 4, HongKong: 10, Taipei: 42, KualaLumpur: 13.75, Jakarta: 38000, Shenzhen: 4.8, Tashkent: 12000, Astana: 520, Almaty: 510, Mumbai: 140, NewDelhi: 120, HoChiMinhCity: 24200, Hanoi: 21200, CapeTown: 19.16, Johannesburg: 19.16, BuenosAires: 2643, Santiago: 1160 },
     notes: {
       Tokyo: 'Post-Oct 1, 2026 Japan beer liquor tax reduction!',
       Dubai: 'Post-Jan 1, 2025 30% Dubai municipality alcohol tax reinstatement (MMI/A+E)',
@@ -2008,7 +2153,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '6 + 2A. Local Social',
-    pricesLocal: { NYC: 10.71, London: 6.75, Tokyo: 650, Rio: 13.75, Dubai: 50, Shanghai: 14, Singapore: 6, Zurich: 6.8, Paris: 6.8, Seoul: 5500, Sydney: 10, Bangkok: 81, CDMX: 85.21, Moscow: 350, StPetersburg: 310, Kyiv: 126.5, Rome: 5.5, SanFrancisco: 9.05, Vancouver: 8.45, Toronto: 8.64, Melbourne: 10.09, Budapest: 1350, Bucharest: 17.6, Madrid: 4.75, Lisbon: 2.75, Beijing: 12, Chongqing: 9, HongKong: 39, Taipei: 116.7, KualaLumpur: 16.8, Jakarta: 55000, Shenzhen: 12, Tashkent: 33000, Astana: 1540, Almaty: 1650, Mumbai: 215, NewDelhi: 310, HoChiMinhCity: 33300, Hanoi: 26000 },
+    pricesLocal: { NYC: 10.71, London: 6.75, Tokyo: 650, Rio: 13.75, Dubai: 50, Shanghai: 14, Singapore: 6, Zurich: 6.8, Paris: 6.8, Seoul: 5500, Sydney: 10, Bangkok: 81, CDMX: 85.21, Moscow: 350, StPetersburg: 310, Kyiv: 126.5, Rome: 5.5, SanFrancisco: 9.05, Vancouver: 8.45, Toronto: 8.64, Melbourne: 10.09, Budapest: 1350, Bucharest: 17.6, Madrid: 4.75, Lisbon: 2.75, Beijing: 12, Chongqing: 9, HongKong: 39, Taipei: 116.7, KualaLumpur: 16.8, Jakarta: 55000, Shenzhen: 12, Tashkent: 33000, Astana: 1540, Almaty: 1650, Mumbai: 215, NewDelhi: 310, HoChiMinhCity: 33300, Hanoi: 26000, CapeTown: 46.2, Johannesburg: 41.8, BuenosAires: 6600, Santiago: 4730 },
     sourceSummary: 'Verified local resident drinking venues (Same-Person harmonized; Dubai reflects mandatory licensed-venue law)',
   },
   {
@@ -2020,7 +2165,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '6 + 1. Nightlife',
-    pricesLocal: { NYC: 10.71, London: 6.75, Tokyo: 940, Rio: 20.35, Dubai: 55, Shanghai: 58, Singapore: 19.78, Zurich: 10, Paris: 8.5, Seoul: 9000, Sydney: 11.84, Bangkok: 180, CDMX: 139.54, Moscow: 682, StPetersburg: 594, Kyiv: 407, Rome: 6.5, SanFrancisco: 12.44, Vancouver: 12.35, Toronto: 12.16, Melbourne: 12.72, Budapest: 3140, Bucharest: 36.3, Madrid: 6, Lisbon: 6.25, Beijing: 50, Chongqing: 38, HongKong: 88, Taipei: 250, KualaLumpur: 35.96, Jakarta: 106480, Shenzhen: 52, Tashkent: 77000, Astana: 2640, Almaty: 2860, Mumbai: 495, NewDelhi: 550, HoChiMinhCity: 120000, Hanoi: 105000 },
+    pricesLocal: { NYC: 10.71, London: 6.75, Tokyo: 940, Rio: 20.35, Dubai: 55, Shanghai: 58, Singapore: 19.78, Zurich: 10, Paris: 8.5, Seoul: 9000, Sydney: 11.84, Bangkok: 180, CDMX: 139.54, Moscow: 682, StPetersburg: 594, Kyiv: 407, Rome: 6.5, SanFrancisco: 12.44, Vancouver: 12.35, Toronto: 12.16, Melbourne: 12.72, Budapest: 3140, Bucharest: 36.3, Madrid: 6, Lisbon: 6.25, Beijing: 50, Chongqing: 38, HongKong: 88, Taipei: 250, KualaLumpur: 35.96, Jakarta: 106480, Shenzhen: 52, Tashkent: 77000, Astana: 2640, Almaty: 2860, Mumbai: 495, NewDelhi: 550, HoChiMinhCity: 120000, Hanoi: 105000, CapeTown: 68.2, Johannesburg: 63.8, BuenosAires: 9350, Santiago: 6270 },
     sourceSummary: 'NYC pubs, London pubs, HUB Tokyo, Rio chopp botecos, Irish Village/McGettigan’s, The Shed/Boxing Cat SH, Molly Malone’s SG',
   },
   {
@@ -2032,7 +2177,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '1. Commercial Rent',
-    pricesLocal: { NYC: 36.58, London: 34.99, Tokyo: 8800, Rio: 168.23, Dubai: 219, Shanghai: 189, Singapore: 105, Zurich: 49, Paris: 27.07, Seoul: 44000, Sydney: 95.12, Bangkok: 1650, CDMX: 657.25, Moscow: 2700, StPetersburg: 2400, Kyiv: 1606.07, Rome: 39.9, SanFrancisco: 44.99, Vancouver: 36.2, Toronto: 38.96, Melbourne: 95.12, Budapest: 26500, Bucharest: 240, Madrid: 27.99, Lisbon: 29.9, Beijing: 239, Chongqing: 179, HongKong: 550, Taipei: 1288, KualaLumpur: 210.6, Jakarta: 388500, Shenzhen: 239, Tashkent: 600000, Astana: 21500, Almaty: 21500, Mumbai: 2200, NewDelhi: 2000, HoChiMinhCity: 399000, Hanoi: 379000 },
+    pricesLocal: { NYC: 36.58, London: 34.99, Tokyo: 8800, Rio: 168.23, Dubai: 219, Shanghai: 189, Singapore: 105, Zurich: 49, Paris: 27.07, Seoul: 44000, Sydney: 95.12, Bangkok: 1650, CDMX: 657.25, Moscow: 2700, StPetersburg: 2400, Kyiv: 1606.07, Rome: 39.9, SanFrancisco: 44.99, Vancouver: 36.2, Toronto: 38.96, Melbourne: 95.12, Budapest: 26500, Bucharest: 240, Madrid: 27.99, Lisbon: 29.9, Beijing: 239, Chongqing: 179, HongKong: 550, Taipei: 1288, KualaLumpur: 210.6, Jakarta: 388500, Shenzhen: 239, Tashkent: 600000, Astana: 21500, Almaty: 21500, Mumbai: 2200, NewDelhi: 2000, HoChiMinhCity: 399000, Hanoi: 379000, CapeTown: 890, Johannesburg: 850, BuenosAires: 73500, Santiago: 28130 },
     sourceSummary: 'Blink Blue NYC, PureGym Z1–2 LDN, Anytime Fitness TYO, Smart Fit Black RJ, GymNation DXB, LeFit 24h SH, Anytime/24-7 SG',
   },
   {
@@ -2044,7 +2189,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'City',
     confidence: 'A',
     driver: '1 + 3. Entertainment',
-    pricesLocal: { NYC: 20.99, London: 13.5, Tokyo: 2200, Rio: 44, Dubai: 45, Shanghai: 52, Singapore: 15.75, Zurich: 21.9, Paris: 15, Seoul: 15000, Sydney: 25, Bangkok: 260, CDMX: 95, Moscow: 650, StPetersburg: 520, Kyiv: 240, Rome: 10.9, SanFrancisco: 19.99, Vancouver: 18.38, Toronto: 19.78, Melbourne: 27, Budapest: 3550, Bucharest: 32, Madrid: 9.9, Lisbon: 8.75, Beijing: 58, Chongqing: 45, HongKong: 115, Taipei: 360, KualaLumpur: 22, Jakarta: 55000, Shenzhen: 55, Tashkent: 60000, Astana: 2800, Almaty: 2900, Mumbai: 400, NewDelhi: 380, HoChiMinhCity: 115000, Hanoi: 115000 },
+    pricesLocal: { NYC: 20.99, London: 13.5, Tokyo: 2200, Rio: 44, Dubai: 45, Shanghai: 52, Singapore: 15.75, Zurich: 21.9, Paris: 15, Seoul: 15000, Sydney: 25, Bangkok: 260, CDMX: 95, Moscow: 650, StPetersburg: 520, Kyiv: 240, Rome: 10.9, SanFrancisco: 19.99, Vancouver: 18.38, Toronto: 19.78, Melbourne: 27, Budapest: 3550, Bucharest: 32, Madrid: 9.9, Lisbon: 8.75, Beijing: 58, Chongqing: 45, HongKong: 115, Taipei: 360, KualaLumpur: 22, Jakarta: 55000, Shenzhen: 55, Tashkent: 60000, Astana: 2800, Almaty: 2900, Mumbai: 400, NewDelhi: 380, HoChiMinhCity: 115000, Hanoi: 115000, CapeTown: 100, Johannesburg: 100, BuenosAires: 19800, Santiago: 6900 },
     notes: {
       Tokyo: 'TOHO Cinemas central flagships revised to ¥2,200 on Jul 1, 2026 (suburban ¥2,000)',
       Singapore: 'Fri–Sun evening S$15.75 (Mon–Thu S$11.50)',
@@ -2060,7 +2205,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3. Digital PPP',
-    pricesLocal: { NYC: 19.99, London: 13.99, Tokyo: 1790, Rio: 51.9, Dubai: 49, Shanghai: null, Singapore: 22.98, Zurich: 22.9, Paris: 14.99, Seoul: 13500, Sydney: 20.99, Bangkok: 349, CDMX: 269, Moscow: null, StPetersburg: null, Kyiv: 367.56, Rome: 14.99, SanFrancisco: 19.99, Vancouver: 21.27, Toronto: 21.46, Melbourne: 20.99, Budapest: 4500, Bucharest: 58.79, Madrid: 14.99, Lisbon: 12.99, Beijing: null, Chongqing: null, HongKong: 98, Taipei: 380, KualaLumpur: 55.9, Jakarta: 133200, Shenzhen: null, Tashkent: 131276, Astana: 5021, Almaty: 5021, Mumbai: 499, NewDelhi: 499, HoChiMinhCity: 231000, Hanoi: 231000 },
+    pricesLocal: { NYC: 19.99, London: 13.99, Tokyo: 1790, Rio: 51.9, Dubai: 49, Shanghai: null, Singapore: 22.98, Zurich: 22.9, Paris: 14.99, Seoul: 13500, Sydney: 20.99, Bangkok: 349, CDMX: 269, Moscow: null, StPetersburg: null, Kyiv: 367.56, Rome: 14.99, SanFrancisco: 19.99, Vancouver: 21.27, Toronto: 21.46, Melbourne: 20.99, Budapest: 4500, Bucharest: 58.79, Madrid: 14.99, Lisbon: 12.99, Beijing: null, Chongqing: null, HongKong: 98, Taipei: 380, KualaLumpur: 55.9, Jakarta: 133200, Shenzhen: null, Tashkent: 131276, Astana: 5021, Almaty: 5021, Mumbai: 499, NewDelhi: 499, HoChiMinhCity: 231000, Hanoi: 231000, CapeTown: 179, Johannesburg: 179, BuenosAires: 22948, Santiago: 9990 },
     notes: {
       Rio: 'Updated to R$51.90 in Oct 2026',
       Tokyo: 'Updated to ¥1,790 in late 2026',
@@ -2071,6 +2216,7 @@ export const ANCHORS: AnchorItem[] = [
       Beijing: 'Unavailable (null): Netflix does not operate in Mainland China (exact parity with Shanghai)',
       Chongqing: 'Unavailable (null): Netflix does not operate in Mainland China (exact parity with Shanghai)',
       Shenzhen: 'Unavailable (null): Netflix does not operate in Mainland China (SH/BJ/CQ parity)',
+      BuenosAires: 'Netflix AR base ARS 14,999 × 1.53 (21% IVA + 30% ARCA Ganancias + 2% CABA IIBB; PAIS ended Dec 2024)',
     },
     sourceSummary: 'Official Netflix regional pricing tables (Dec 2026)',
   },
@@ -2083,7 +2229,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3. Digital PPP',
-    pricesLocal: { NYC: 12.99, London: 12.99, Tokyo: 1080, Rio: 23.9, Dubai: 23.99, Shanghai: null, Singapore: 11.98, Zurich: 15.95, Paris: 12.14, Seoul: 11990, Sydney: 15.99, Bangkok: 149, CDMX: 139, Moscow: null, StPetersburg: null, Kyiv: 225.31, Rome: 11.99, SanFrancisco: 12.99, Vancouver: 15.67, Toronto: 15.81, Melbourne: 15.99, Budapest: 2190, Bucharest: 26, Madrid: 11.99, Lisbon: 8.99, Beijing: null, Chongqing: null, HongKong: 78, Taipei: 168, KualaLumpur: 17.5, Jakarta: 59900, Shenzhen: null, Tashkent: 66544, Astana: 2311, Almaty: 2311, Mumbai: 139, NewDelhi: 139, HoChiMinhCity: 65000, Hanoi: 65000 },
+    pricesLocal: { NYC: 12.99, London: 12.99, Tokyo: 1080, Rio: 23.9, Dubai: 23.99, Shanghai: null, Singapore: 11.98, Zurich: 15.95, Paris: 12.14, Seoul: 11990, Sydney: 15.99, Bangkok: 149, CDMX: 139, Moscow: null, StPetersburg: null, Kyiv: 225.31, Rome: 11.99, SanFrancisco: 12.99, Vancouver: 15.67, Toronto: 15.81, Melbourne: 15.99, Budapest: 2190, Bucharest: 26, Madrid: 11.99, Lisbon: 8.99, Beijing: null, Chongqing: null, HongKong: 78, Taipei: 168, KualaLumpur: 17.5, Jakarta: 59900, Shenzhen: null, Tashkent: 66544, Astana: 2311, Almaty: 2311, Mumbai: 139, NewDelhi: 139, HoChiMinhCity: 65000, Hanoi: 65000, CapeTown: 69.99, Johannesburg: 69.99, BuenosAires: 6883, Santiago: 4950 },
     notes: {
       Shanghai: 'Unavailable in Mainland China (local QQ Music VIP ~¥15/mo)',
       Moscow: 'Unavailable (null): Spotify officially exited Russia',
@@ -2092,6 +2238,7 @@ export const ANCHORS: AnchorItem[] = [
       Beijing: 'Unavailable (null): Spotify does not operate in Mainland China (exact parity with Shanghai)',
       Chongqing: 'Unavailable (null): Spotify does not operate in Mainland China (exact parity with Shanghai)',
       Shenzhen: 'Unavailable (null): Spotify does not operate in Mainland China (SH/BJ/CQ parity)',
+      BuenosAires: 'Spotify AR base ARS 4,499 × 1.53 (21% IVA + 30% ARCA Ganancias + 2% CABA IIBB)',
     },
     sourceSummary: 'Official Spotify regional pricing tables (Dec 2026)',
   },
@@ -2104,10 +2251,11 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3 + 6. Tariffs/VAT',
-    pricesLocal: { NYC: 1305.41, London: 1199, Tokyo: 219800, Rio: 11999, Dubai: 5099, Shanghai: 9999, Singapore: 1899, Zurich: 1199, Paris: 1479, Seoul: 1990000, Sydney: 2099, Bangkok: 48900, CDMX: 29999, Moscow: 164990, StPetersburg: 164990, Kyiv: 74999, Rome: 1489, SanFrancisco: 1302.41, Vancouver: 1958.88, Toronto: 1976.37, Melbourne: 2099, Budapest: 549990, Bucharest: 7700, Madrid: 1469, Lisbon: 1499, Beijing: 9999, Chongqing: 9999, HongKong: 10499, Taipei: 44900, KualaLumpur: 5499, Jakarta: 27499000, Shenzhen: 9999, Tashkent: 19999000, Astana: 849990, Almaty: 849990, Mumbai: 164900, NewDelhi: 164900, HoChiMinhCity: 38999000, Hanoi: 38999000 },
+    pricesLocal: { NYC: 1305.41, London: 1199, Tokyo: 219800, Rio: 11999, Dubai: 5099, Shanghai: 9999, Singapore: 1899, Zurich: 1199, Paris: 1479, Seoul: 1990000, Sydney: 2099, Bangkok: 48900, CDMX: 29999, Moscow: 164990, StPetersburg: 164990, Kyiv: 74999, Rome: 1489, SanFrancisco: 1302.41, Vancouver: 1958.88, Toronto: 1976.37, Melbourne: 2099, Budapest: 549990, Bucharest: 7700, Madrid: 1469, Lisbon: 1499, Beijing: 9999, Chongqing: 9999, HongKong: 10499, Taipei: 44900, KualaLumpur: 5499, Jakarta: 27499000, Shenzhen: 9999, Tashkent: 19999000, Astana: 849990, Almaty: 849990, Mumbai: 164900, NewDelhi: 164900, HoChiMinhCity: 38999000, Hanoi: 38999000, CapeTown: 28799, Johannesburg: 28799, BuenosAires: 3199990, Santiago: 1549990 },
     notes: {
       NYC: '$1,199 US MSRP + 8.875% NYC sales tax = $1,305.41',
       Rio: 'R$11,999 ($2,113 USD) — steep Custo Brasil electronics import tariff wall',
+      BuenosAires: 'MacStation AR Dec 2026 official 1-pago cash price ARS 3,199,990 ($1,963 USD; financed 12-cuotas list ARS 4.0M)',
     },
     sourceSummary: 'Official Apple Online Stores across US, UK, JP, BR, UAE, CN, SG (Dec 2026)',
   },
@@ -2120,7 +2268,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3. Global Retail',
-    pricesLocal: { NYC: 125.21, London: 109.99, Tokyo: 16500, Rio: 799.99, Dubai: 649, Shanghai: 799, Singapore: 165, Zurich: 135, Paris: 119.99, Seoul: 149000, Sydney: 180, Bangkok: 3900, CDMX: 2599, Moscow: 16990, StPetersburg: 16990, Kyiv: 6100, Rome: 119.99, SanFrancisco: 124.92, Vancouver: 168, Toronto: 169.5, Melbourne: 180, Budapest: 44180, Bucharest: 630, Madrid: 119.99, Lisbon: 119.99, Beijing: 799, Chongqing: 799, HongKong: 799, Taipei: 3600, KualaLumpur: 489, Jakarta: 1629000, Shenzhen: 799, Tashkent: 2399000, Astana: 89900, Almaty: 89900, Mumbai: 9695, NewDelhi: 9695, HoChiMinhCity: 2929000, Hanoi: 2929000 },
+    pricesLocal: { NYC: 125.21, London: 109.99, Tokyo: 16500, Rio: 799.99, Dubai: 649, Shanghai: 799, Singapore: 165, Zurich: 135, Paris: 119.99, Seoul: 149000, Sydney: 180, Bangkok: 3900, CDMX: 2599, Moscow: 16990, StPetersburg: 16990, Kyiv: 6100, Rome: 119.99, SanFrancisco: 124.92, Vancouver: 168, Toronto: 169.5, Melbourne: 180, Budapest: 44180, Bucharest: 630, Madrid: 119.99, Lisbon: 119.99, Beijing: 799, Chongqing: 799, HongKong: 799, Taipei: 3600, KualaLumpur: 489, Jakarta: 1629000, Shenzhen: 799, Tashkent: 2399000, Astana: 89900, Almaty: 89900, Mumbai: 9695, NewDelhi: 9695, HoChiMinhCity: 2929000, Hanoi: 2929000, CapeTown: 2399.95, Johannesburg: 2399.95, BuenosAires: 259999, Santiago: 119990 },
     notes: { NYC: '$115 MSRP + 8.875% NYC tax (exceeds $110 NY clothing exemption threshold)' },
     sourceSummary: 'Official Nike regional web stores (Dec 2026)',
   },
@@ -2133,7 +2281,7 @@ export const ANCHORS: AnchorItem[] = [
     spatialTier: 'Country',
     confidence: 'A',
     driver: '3. Global Durable',
-    pricesLocal: { NYC: 86.01, London: 55, Tokyo: 8999, Rio: null, Dubai: 295, Shanghai: 399, Singapore: 89, Zurich: 59.95, Paris: 59.99, Seoul: 89900, Sydney: 129, Bangkok: 1990, CDMX: 1999, Moscow: null, StPetersburg: null, Kyiv: null, Rome: 59.95, SanFrancisco: 85.81, Vancouver: 100.8, Toronto: 101.7, Melbourne: 129, Budapest: 22990, Bucharest: 279, Madrid: 59.99, Lisbon: 55, Beijing: 399, Chongqing: 399, HongKong: 529, Taipei: 2290, KualaLumpur: 249, Jakarta: 1299000, Shenzhen: 399, Tashkent: null, Astana: null, Almaty: null, Mumbai: 8990, NewDelhi: 8990, HoChiMinhCity: null, Hanoi: null },
+    pricesLocal: { NYC: 86.01, London: 55, Tokyo: 8999, Rio: null, Dubai: 295, Shanghai: 399, Singapore: 89, Zurich: 59.95, Paris: 59.99, Seoul: 89900, Sydney: 129, Bangkok: 1990, CDMX: 1999, Moscow: null, StPetersburg: null, Kyiv: null, Rome: 59.95, SanFrancisco: 85.81, Vancouver: 100.8, Toronto: 101.7, Melbourne: 129, Budapest: 22990, Bucharest: 279, Madrid: 59.99, Lisbon: 55, Beijing: 399, Chongqing: 399, HongKong: 529, Taipei: 2290, KualaLumpur: 249, Jakarta: 1299000, Shenzhen: 399, Tashkent: null, Astana: null, Almaty: null, Mumbai: 8990, NewDelhi: 8990, HoChiMinhCity: null, Hanoi: null, CapeTown: null, Johannesburg: null, BuenosAires: null, Santiago: 59990 },
     notes: {
       Rio: 'Unavailable — IKEA does not operate in Brazil (handled without bias via CPD regression)',
       Moscow: 'Unavailable (null): IKEA officially exited Russia in 2022',
@@ -2144,6 +2292,10 @@ export const ANCHORS: AnchorItem[] = [
       Almaty: 'Unavailable (null): IKEA does not operate official stores in Kazakhstan in Dec 2026',
       HoChiMinhCity: 'Unavailable (null): IKEA does not operate retail stores in Vietnam in Dec 2026',
       Hanoi: 'Unavailable (null): IKEA does not operate retail stores in Vietnam in Dec 2026',
+      CapeTown: 'Unavailable (null): IKEA operates no official stores or direct e-commerce in South Africa in Dec 2026',
+      Johannesburg: 'Unavailable (null): IKEA operates no official stores or direct e-commerce in South Africa in Dec 2026',
+      BuenosAires: 'Unavailable (null): IKEA operates no retail stores in Argentina in Dec 2026',
+      Santiago: 'IKEA Chile active (Open Kennedy & Plaza Oeste, ikea.com/cl): BILLY White 80×28×202 = CLP 59,990',
     },
     sourceSummary: 'Official IKEA regional stores (Dec 2026)',
   },
@@ -2544,7 +2696,7 @@ export const SCATTER_PRESETS: ScatterPreset[] = [
     label: 'Public Transit vs. Rideshare',
     xMetric: 'C09',
     yMetric: 'C10',
-    insight: 'Mobility regime split across 39 cities: Tokyo, Zurich & Hong Kong pair high-reliability rail with pricey taxis, while Tashkent ($0.21 metro / $1.86 Yandex Go) leads lowest in both.',
+    insight: 'Mobility regime split across 43 cities: Tokyo, Zurich & Hong Kong pair high-reliability rail with pricey taxis, while Tashkent ($0.21 metro / $1.86 Yandex Go) leads lowest in both.',
   },
   {
     id: 'shelter_vs_meals',
@@ -2572,19 +2724,20 @@ export const SCATTER_PRESETS: ScatterPreset[] = [
     label: 'Monthly Cost vs. % of Net Pay',
     xMetric: 'TOTAL_TRANSIT_USD',
     yMetric: 'TRANSIT_PCT_PAY',
-    insight: 'Nominal USD vs. local reality across 39 cities: New Delhi ($545) & Chongqing ($606, 83% of pay) lead lowest USD cost, Zurich ($4,258, 61%) leads purchasing power, and Mumbai (295%) / Jakarta (304%) / Rio (319%) squeeze pay.',
+    insight: 'Nominal USD vs. local reality across 43 cities: New Delhi ($545) & Chongqing ($606, 83% of pay) lead lowest USD cost, Zurich ($4,258, 61%) leads purchasing power, while Johannesburg (106%) beats Cape Town (140%) & Buenos Aires Ex-Rent ($709) overtakes Santiago ($566).',
   },
 ];
 
-export type RegionFilterId = 'ALL' | 'EUROPE' | 'NORTH_AMERICA' | 'APAC' | 'SOUTH_CENTRAL_ASIA' | 'LATAM_MENA';
+export type RegionFilterId = 'ALL' | 'EUROPE' | 'NORTH_AMERICA' | 'APAC' | 'SOUTH_CENTRAL_ASIA' | 'LATAM' | 'AFRICA_MENA';
 
 export const REGION_FILTERS: Array<{ id: RegionFilterId; label: string }> = [
-  { id: 'ALL', label: 'All 39 Cities' },
+  { id: 'ALL', label: 'All 43 Cities' },
   { id: 'EUROPE', label: 'Europe (11)' },
   { id: 'NORTH_AMERICA', label: 'North America (4)' },
   { id: 'APAC', label: 'East/SE Asia & Oceania (16)' },
   { id: 'SOUTH_CENTRAL_ASIA', label: 'South & Central Asia (5)' },
-  { id: 'LATAM_MENA', label: 'LATAM & MENA (3)' },
+  { id: 'LATAM', label: 'Latin America (4)' },
+  { id: 'AFRICA_MENA', label: 'Africa & MENA (3)' },
 ];
 
 export function matchesRegionFilter(region: string, filter: RegionFilterId): boolean {
@@ -2593,6 +2746,7 @@ export function matchesRegionFilter(region: string, filter: RegionFilterId): boo
   if (filter === 'NORTH_AMERICA') return region === 'North America';
   if (filter === 'APAC') return region === 'East Asia' || region === 'Southeast Asia' || region === 'Oceania';
   if (filter === 'SOUTH_CENTRAL_ASIA') return region === 'South Asia' || region === 'Central Asia';
-  if (filter === 'LATAM_MENA') return region === 'Latin America' || region === 'Middle East';
+  if (filter === 'LATAM') return region === 'Latin America';
+  if (filter === 'AFRICA_MENA') return region === 'Africa' || region === 'Middle East';
   return true;
 }

@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 39, 'Expected at least 39 benchmark cities (Waves 1–5)');
+    assert.ok(data.CITIES.length >= 43, 'Expected at least 43 benchmark cities (Waves 1–6)');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
@@ -136,6 +136,8 @@ try {
     assert.ok(baseBudgets.Chongqing.totalTransitUsd < 650, 'Chongqing total monthly living cost must sit below $650/mo');
     assert.ok(baseBudgets.Mumbai.totalTransitUsd > baseBudgets.NewDelhi.totalTransitUsd * 1.45, 'Mumbai must exceed New Delhi by >45% on shelter/power gap');
     assert.ok(baseBudgets.HongKong.totalTransitUsd > baseBudgets.Shenzhen.totalTransitUsd * 3.0, 'Hong Kong must exceed cross-border Shenzhen by >3x');
+    assert.ok(baseBudgets.CapeTown.totalTransitUsd > baseBudgets.Johannesburg.totalTransitUsd * 1.15, 'Cape Town must exceed Johannesburg by >15% on semigration rent & power');
+    assert.ok(baseBudgets.BuenosAires.exRentTransitUsd > baseBudgets.Santiago.exRentTransitUsd * 1.15, 'Buenos Aires post-convergence Ex-Rent must exceed Santiago by >15%');
     assert.ok(baseBudgets.Taipei.transitPctOfPay < 92, 'Taipei must sit below 92% of local median net pay');
     assert.ok(baseBudgets.HongKong.totalTransitUsd > 3800 && baseBudgets.HongKong.exRentTransitUsd < 800, 'Hong Kong shelter-vs-ex-rent wedge sanity check');
 

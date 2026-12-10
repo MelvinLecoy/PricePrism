@@ -1010,6 +1010,126 @@
           "reason": "IKEA does not operate physical retail stores or consumer e-commerce in Vietnam in Dec 2026; left null."
         }
       ]
+    },
+    "CapeTown": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Stats SA QES Q2 2026, PayInc Net Salary Index Oct 2026 & SARS Tax Stats WC formal urban median less SARS 2026/27 PAYE & 1% UIF cap (182h/mo)",
+      "primarySources": [
+        "City of Cape Town MyCiTi FY 2026/27 Mover Peak tariffs (R19.50 single / R858 44-ride)",
+        "City of Cape Town FY 2026/27 Home User power tariff (R5.26/kWh @ 250 kWh incl. R424.30 fixed charge)",
+        "Checkers Sixty60, Pick n Pay, Checkers LiquorShop & DMRE Dec 2, 2026 Coastal 95 ULP petrol (R25.85/L)",
+        "Property24 Dec 2026 Cape Town listings & PayProp Q3 2026 WC Rental Index",
+        "Toyota SA Corolla Cross 1.8 Xi OTR, Vodacom/Afrihost Vumatel, SweepSouth, Medicross, iStore/Nike SA"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Cape Town Int’l Airport (CPT) has no operational rail link in Dec 2026; left null."
+        },
+        {
+          "anchor": "8D",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Non-hybrid Corolla Sedan & Quest discontinued in SA; uses entry Corolla-lineup Toyota Corolla Cross 1.8 Xi CVT OTR."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA operates no official retail stores or direct e-commerce in South Africa in Dec 2026; left null."
+        }
+      ]
+    },
+    "Johannesburg": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Stats SA QES Q2 2026, PayInc Net Salary Index Oct 2026 & SARS Gauteng tax stats formal urban median less SARS 2026/27 PAYE & 1% UIF cap (182h/mo)",
+      "primarySources": [
+        "Gautrain Airport Express (R228 eff. Sep 1, 2026) & City of Johannesburg Rea Vaya BRT FY 2026/27 (R11.50 / R506)",
+        "City Power Johannesburg FY 2026/27 Residential Prepaid High tariff (R4.31/kWh @ 250 kWh incl. fixed fee)",
+        "Checkers Sixty60, Pick n Pay, Checkers LiquorShop & DMRE Dec 2, 2026 Inland 95 ULP petrol (R26.72/L)",
+        "Property24 Dec 2026 Joburg listings, PayProp Q3 2026 GP Index & CoJ domestic effluent recovery",
+        "Toyota SA Corolla Cross 1.8 Xi OTR, Vodacom/Afrihost Vumatel, SweepSouth, Medicross, iStore/Nike SA"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "8D",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Non-hybrid Corolla Sedan & Quest discontinued in SA; uses entry Corolla-lineup Toyota Corolla Cross 1.8 Xi CVT OTR."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA operates no official retail stores or direct e-commerce in South Africa in Dec 2026; left null."
+        }
+      ]
+    },
+    "BuenosAires": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "SIPA/OEDE CABA Q4 2026 formal private median (triangulated w/ RIPTE Sep 2026 & IDECBA ETOI Q2 2026) less 17% SS & 0% Ganancias (176h/mo)",
+      "primarySources": [
+        "Emova / SBASE / GCBA Dec 1, 2026 Subte tariff (ARS 1,966 single / ARS 73,528 44-ride progressive SUBE)",
+        "ENReGE Res. 1035/1036 Dec 2026 Edenor/Edesur N1 unsubsidized CABA tariff (ARS 211/kWh @ 250 kWh)",
+        "Coto Digital, Carrefour AR, INDEC IPC GBA & YPF CABA Dec 2026 Nafta Súper 95 (ARS 2,049/L)",
+        "Zonaprop Index CABA & Roomix Nov 2026 rents + expensas; GCBA Dec. 373/26 BA Taxi & Uber AR",
+        "Toyota AR / ACARA Dec 2026 Corolla OTR, Claro/Movistar ENACOM lists, Farmacity, MacStation & Nike AR"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Neither Ezeiza (EZE) nor Aeroparque (AEP) has an airport rail/Subte link in Dec 2026; left null."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA operates no retail stores in Argentina in Dec 2026; left null for missing-safe CPD."
+        }
+      ]
+    },
+    "Santiago": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "INE Chile ESI 2025 RM median líquido (already net of ~19% AFP/Fonasa/AFC & 0% tax) indexed to Dec 2026 via INE Nominal IR (182h/mo @ 42h/wk)",
+      "primarySources": [
+        "Metro de Santiago / Red Movilidad DS 157 Dec 2026 freeze (CLP 855 avg ride; CLP 42,000 DaleQR monthly cap)",
+        "Enel Distribución Chile & CNE Dec. 8T H2 2026 BT1 residential tariff (CLP 247/kWh @ 250 kWh)",
+        "Jumbo (jumbo.cl), Lider (lider.cl) & CNE Bencina en Línea Dec 2026 RM 95 Octanos (CLP 1,585/L)",
+        "Portal Inmobiliario / TOCTOC Dec 2026 rents + ComunidadFeliz gastos comunes; MTT Res. 4076 taxi & Uber CL",
+        "Toyota Chile Corolla 1.8 Hybrid OTR, Movistar/WOM, IntegraMédica, Uno Salud, Apple/Nike/IKEA Chile"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Santiago Airport (SCL) has no active rail/metro connection in Dec 2026 (Line A branch projected 2032); left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
