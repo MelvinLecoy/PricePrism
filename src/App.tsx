@@ -190,11 +190,11 @@ export function App() {
               <button
                 onClick={() => setCarMode((m) => (m === 'urban_otr' ? 'ex_plate' : 'urban_otr'))}
                 className="cursor-pointer rounded-lg border border-[#E5E7EB] bg-[#FAF9F6] px-2.5 py-1 font-medium text-[#374151] transition hover:border-[#0F766E]"
-                title="Toggle Shanghai Corolla between legal urban OTR (+¥93.8k Hu-pai plate) and ex-plate dealer OTR (¥95.3k)"
+                title="Toggle Shanghai & Shenzhen Corolla between legal urban ICE OTR (+¥93.8k Hu-pai / +¥12.9k Yue-B auction) and ex-plate dealer OTR (BEVs get free green plate)"
               >
-                SH Car Plate:{' '}
+                CN Car Plate:{' '}
                 <strong className="text-[#0F766E]">
-                  {carMode === 'urban_otr' ? 'Incl. Hu-pai' : 'Ex-Plate / BEV'}
+                  {carMode === 'urban_otr' ? 'Incl. Auction' : 'Ex-Plate / BEV'}
                 </strong>
               </button>
             </div>

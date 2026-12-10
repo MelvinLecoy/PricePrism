@@ -750,6 +750,266 @@
         "Toyota-Astra Motor Corolla Altis OTR, Biznet Home, Sejasa, RS Hermina/Audy Dental, iBox/Nike/IKEA ID"
       ],
       "documentedExceptions": []
+    },
+    "Shenzhen": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Shenzhen MBS (Jul 24, 2026) & Shenzhen MedSec (2025 full-caliber avg ¥11,980/mo × 0.78 median less 10.2% SS + 8% HF + 3% IIT; 174h/mo)",
+      "primarySources": [
+        "Shenzhen Metro 2026 distance fare & Shenzhen Tong 95折 schedule (Line 11 SZX→Futian ¥6.65)",
+        "China Southern Power Grid Shenzhen 2026 summer/non-summer weighted tariff (¥0.6679/kWh)",
+        "Shenzhen DRC Oct 2026 food monitor, Hema/Sam’s/JD & Guangdong DRC Dec 10, 2026 95# fuel ceiling (¥8.71/L)",
+        "Shenzhen Zhujianju Rental Reference, Leyoujia/Beike 2026 rents (incl. wuyefei) & sz.gov.cn electric taxi tariffs",
+        "FAW Toyota 4S dealer OTR + Nov 25, 2026 Yue-B auction (¥12,882), SZ People’s Hospital Texu, Apple/Nike/IKEA Nanshan"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "12C_nflx",
+          "type": "APPROVED_NULL",
+          "reason": "Netflix does not operate in Mainland China; left null (SH/BJ/CQ parity)."
+        },
+        {
+          "anchor": "12C_spot",
+          "type": "APPROVED_NULL",
+          "reason": "Spotify does not operate in Mainland China; left null (SH/BJ/CQ parity)."
+        }
+      ]
+    },
+    "Tashkent": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "National Statistics Committee of Uzbekistan (stat.uz) Oct 2026 first official Tashkent median (Jan–Aug 2026) less flat 12% PIT (170.67h/mo)",
+      "primarySources": [
+        "Tashkent City Council / ATTO Oct 1, 2026 official transit tariffs (2,500 UZS single; 44-ride 110k UZS)",
+        "Cabinet of Ministers Res. No. 243 (eff. Jun 1, 2026) residential power tiers (700 UZS/kWh @ 250 kWh)",
+        "Korzinka (korzinka.uz), Uzum Market, stat.uz retail & Carvon/Autostrada.uz Dec 2026 AI-95 monitor",
+        "CERR & IMRI 2026 Tashkent district rental reports + OLX.uz / Uybor.uz listings",
+        "UZTELECOM, TPS, Yandex Go, MyTaxi, Besh Qozon, Burger King UZ, Hyundai UZ, Med24.uz, Texnomart, DI Sport"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Tashkent Int’l Airport (TAS) has no rail/metro link in Dec 2026; left null."
+        },
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "McDonald’s absent in Uzbekistan; uses Burger King Uzbekistan (opened Dec 2025) Whopper Standard Combo."
+        },
+        {
+          "anchor": "6D_sbux",
+          "type": "APPROVED_NULL",
+          "reason": "Starbucks does not operate official stores in Uzbekistan in Dec 2026; left null for missing-safe CPD."
+        },
+        {
+          "anchor": "8D",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Toyota Corolla not officially distributed by Toyota UZ; uses official 2026 Hyundai UZ Elantra 1.6 Active OTR."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate official stores in Uzbekistan in Dec 2026; left null for missing-safe CPD."
+        }
+      ]
+    },
+    "Astana": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Bureau of National Statistics of Kazakhstan (stat.gov.kz) Astana regional median indexed to Q3 2026 less 10% OPV, 2% VOSMS & 10% IPN after 30 MRP (164h/mo)",
+      "primarySources": [
+        "CTS Astana Dec 2026 bus (₸110 / ₸7,500 pass) & Tarlan Astana LRT (launched May 16, 2026, NQZ→Left Bank ₸200)",
+        "AstanaEnergoSbyt (eff. Oct 15, 2026, incl. 16% VAT) residential tiered tariff (₸35.77/kWh @ 250 kWh)",
+        "Magnum (magnum.kz), stat.gov.kz / QazAtlas Dec 2026 food monitor & oilclub.kz AI-95 fuel monitor",
+        "Krisha.kz 2026 Astana district rental reports & Yandex Go / Aparu Taxi tariffs",
+        "Toyota Kazakhstan official 2026 Corolla OTR, I’m (im.kz), Qaganat, Dostarmed, iSpace KZ & Lamoda KZ"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "McDonald’s exited Kazakhstan in 2023; uses direct local successor I’m (im.kz) Beef Tasty Combo."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate official retail stores in Kazakhstan in Dec 2026; left null for missing-safe CPD."
+        }
+      ]
+    },
+    "Almaty": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Bureau of National Statistics of Kazakhstan (stat.gov.kz) Almaty regional median indexed to Q3 2026 less 10% OPV, 2% VOSMS & 10% IPN after 30 MRP (164h/mo)",
+      "primarySources": [
+        "ONAY! & Almaty Metro 2026 uniform ₸120 fare & ₸9,900 monthly pass",
+        "AlmatyEnergoSbyt (eff. Sep 12, 2026, incl. 16% VAT) residential tiered tariff (₸45.56/kWh @ 250 kWh)",
+        "Magnum (magnum.kz), Arbuz.kz, stat.gov.kz / QazAtlas Dec 2026 food monitor & oilclub.kz AI-95 monitor",
+        "Krisha.kz 2026 Almaty district rental reports & Yandex Go / Aparu Taxi tariffs",
+        "Toyota Kazakhstan official 2026 Corolla OTR, I’m (im.kz), Qaganat, Dostarmed, iSpace KZ & Lamoda KZ"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Almaty Int’l Airport (ALA) has no rail or metro terminal link in Dec 2026; left null."
+        },
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "McDonald’s exited Kazakhstan in 2023; uses direct local successor I’m (im.kz) Beef Tasty Combo."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate official retail stores in Kazakhstan in Dec 2026; left null for missing-safe CPD."
+        }
+      ]
+    },
+    "Mumbai": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "MoSPI PLFS Maharashtra Urban regular salaried projected to Dec 2026 w/ MMR premium less 12% EPF (50% basic) & MH Prof. Tax; ₹0 PIT under FY26/27 New Regime (190h/mo)",
+      "primarySources": [
+        "Mumbai Metro Line 1 & Line 3 Aqua Line (₹20 / ₹50 airport) + Western/Central AC Local Season Ticket (₹1,335)",
+        "Adani Electricity Mumbai (AEML-D) MERC MYT FY 2026–27 residential tariff (₹9.66/kWh @ 250 kWh)",
+        "BigBasket Fresho, Blinkit, DMart Ready, Amul/D’lecta & IOCL Dec 2026 Mumbai petrol (₹111.21/L)",
+        "Magicbricks/NoBroker Dec 2026 Mumbai rents & MMRTA Sep 1, 2026 Kaali-Peeli / Uber Go tariffs",
+        "Honda City V CVT Mumbai OTR, Reliance Jio/JioFiber, Urban Company, Apollo/Clove, Apple BKC/Nike/IKEA Mumbai"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Beef Big Mac not sold in India; uses McDonald’s India flagship Chicken Maharaja Mac Medium Meal incl. 5% GST."
+        },
+        {
+          "anchor": "8D",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Toyota Corolla Altis discontinued in India; uses C-segment peer Honda City 1.5 V CVT Mumbai OTR incl. 40% GST 2.0 & MH RTO."
+        }
+      ]
+    },
+    "NewDelhi": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "MoSPI PLFS Delhi NCT Urban regular salaried projected to Dec 2026 less 12% EPF (50% basic); ₹0 PIT & ₹0 Prof. Tax under FY26/27 New Regime (190h/mo)",
+      "primarySources": [
+        "DMRC Delhi Metro post-Aug 25, 2025 fares (₹21 5 km, ₹64 Airport Express, ₹1,703 44-ride Smart Card)",
+        "BSES Rajdhani (BRPL) DERC 250 kWh/mo net of Delhi Govt 201–400 slab 50% subsidy (₹3.62/kWh)",
+        "BigBasket Fresho, Blinkit, Mother Dairy & IOCL Dec 2026 Delhi petrol (₹102.12/L)",
+        "Magicbricks/NoBroker Dec 2026 Delhi NCR rents & Delhi Transport Dept / Uber Go tariffs",
+        "Honda City V CVT Delhi OTR, Reliance Jio/JioFiber, Urban Company, Apollo/Clove, Apple Saket/Nike/IKEA NCR"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Beef Big Mac not sold in India; uses McDonald’s India flagship Chicken Maharaja Mac Medium Meal incl. 5% GST."
+        },
+        {
+          "anchor": "8D",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Toyota Corolla Altis discontinued in India; uses C-segment peer Honda City 1.5 V CVT Delhi OTR incl. 40% GST 2.0 & Delhi RTO."
+        }
+      ]
+    },
+    "HoChiMinhCity": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "HCMC Federation of Labor & GSO 2026 worker mean × 0.82 median less 10.5% SI & ₫0 PIT (<₫15.5M 2026 deduction; 190.67h/mo)",
+      "primarySources": [
+        "HURC1 HCMC Metro Line 1 official fares (₫8,000 5 km cashless; ₫300,000 30-day unlimited pass)",
+        "EVN 5-tier residential reform eff. Nov 1, 2026 (Dec. 2892/QĐ-BCT) incl. 8% VAT (₫2,435/kWh @ 250 kWh)",
+        "Bach Hoa Xanh, Co.opmart, WinMart, Annam Gourmet & Petrolimex Dec 10, 2026 RON 95-III (₫18,730/L)",
+        "Batdongsan.com.vn 2026 HCMC rents & GrabCar / Vinasun metered taxi tariffs",
+        "Toyota VN Corolla Altis 1.8G (10% HCMC LPTB), Viettel, bTaskee, Hoàn Mỹ, The New Gym, Apple/Nike VN"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Tan Son Nhat Int’l Airport (SGN) has no active airport rail link in Dec 2026; left null."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate physical retail stores or consumer e-commerce in Vietnam in Dec 2026; left null."
+        }
+      ]
+    },
+    "Hanoi": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "GSO & Hanoi Labor Market 2025–26 worker mean × 0.82 median less 10.5% SI & ₫0 PIT (<₫15.5M 2026 deduction; 190.67h/mo)",
+      "primarySources": [
+        "Hanoi Metro Lines 2A/3 post-Aug 1, 2025 fares (₫12,000 5 km cashless; ₫280,000 30-day unlimited pass)",
+        "EVN 5-tier residential reform eff. Nov 1, 2026 (Dec. 2892/QĐ-BCT) incl. 8% VAT (₫2,435/kWh @ 250 kWh)",
+        "WinMart, Tops Market, MM Mega Market, Annam Gourmet & Petrolimex Dec 10, 2026 RON 95-III (₫18,730/L)",
+        "Batdongsan.com.vn 2026 Hanoi rents & GrabCar / Mai Linh metered taxi tariffs",
+        "Toyota VN Corolla Altis 1.8G (12% Hanoi LPTB), Viettel, bTaskee, Thu Cúc TCI, The New Gym, Apple/Nike VN"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Noi Bai Int’l Airport (HAN) has no active airport rail link in Dec 2026; left null."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate physical retail stores or consumer e-commerce in Vietnam in Dec 2026; left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
