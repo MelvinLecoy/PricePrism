@@ -2,9 +2,10 @@
 
 **PricePrism** separates global city price levels into **18 economically homogeneous price regimes**, **44 standardized anchor items (SPDs)**, **8 FX-invariant structural ratios**, real physical monthly cash baskets, and live interactive lifestyle personas—eliminating the distortions of single-number cost-of-living indices.
 
-## Benchmark Cities (Wave 1 · Dec 2026 Verified)
+## Benchmark Cities (13 Global Metros · Dec 2026 Verified)
 
-- **New York City** (`USD`) · **London** (`GBP`) · **Tokyo** (`JPY`) · **Rio de Janeiro** (`BRL`) · **Dubai** (`AED`) · **Shanghai** (`CNY`) · **Singapore** (`SGD`)
+- **Wave 1 (7 Cities):** **New York City** (`USD`) · **London** (`GBP`) · **Tokyo** (`JPY`) · **Rio de Janeiro** (`BRL`) · **Dubai** (`AED`) · **Shanghai** (`CNY`) · **Singapore** (`SGD`)
+- **Wave 2 (6 Cities):** **Zurich** (`CHF`) · **Paris** (`EUR`) · **Seoul** (`KRW`) · **Sydney** (`AUD`) · **Bangkok** (`THB`) · **Mexico City** (`MXN`)
 
 Every price is normalized **All-In Out-of-Door** (base + VAT/GST/sales tax + mandatory housing/utility fees + customary tipping) and audited for **Horizontal** (exact cross-city item equivalence) and **Vertical ("Same-Person")** intra-city spender consistency.
 

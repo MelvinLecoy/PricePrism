@@ -55,7 +55,7 @@ export const CityFingerprintView: React.FC<CityFingerprintViewProps> = ({
   const city = CITY_MAP[selectedCity];
   const cityRatios = ratios[selectedCity];
   const baselineName =
-    settings.baseline === 'MEDIAN' ? '7-City Median' : CITY_MAP[settings.baseline].name;
+    settings.baseline === 'MEDIAN' ? `${CITIES.length}-City Median` : CITY_MAP[settings.baseline].name;
 
   // Diverging bar scale: clamp visually around 0 to 350 with 100 centered at 38% width
   const renderDivergingBar = (idx: number | null) => {
@@ -362,7 +362,7 @@ export const CityFingerprintView: React.FC<CityFingerprintViewProps> = ({
                                   </span>
                                 )}
                                 <span className="rounded-full bg-white px-2.5 py-0.5 font-mono-num text-[11px] text-[#374151] ring-1 ring-[#E5E7EB]">
-                                  7-City Median: {formatMoney(usdToCurrency(comp.medianUsd, settings.displayCurrency), settings.displayCurrency)}
+                                  {CITIES.length}-City Median: {formatMoney(usdToCurrency(comp.medianUsd, settings.displayCurrency), settings.displayCurrency)}
                                 </span>
                               </div>
                             </div>

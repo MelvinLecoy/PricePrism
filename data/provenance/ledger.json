@@ -173,6 +173,132 @@
           "reason": "Includes mandatory 10-year Category A COE (~S$98k) + ARF/OMV/GST required for legal urban car ownership."
         }
       ]
+    },
+    "Zurich": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Swiss FSO (BfS LSE 2024 Grossregion Zürich + SLI 2025/26) + 2026 Canton/City ZH 214% tax & AHV/BVG",
+      "primarySources": [
+        "ZVV & SBB 2026 official transit tariff schedules",
+        "ewz.natur 2026 residential electricity tariff + ElCom",
+        "Migros Online & Coop Switzerland retail shelves",
+        "Homegate / ImmoScout24 / Statistik Stadt Zürich rents",
+        "TARDOC 2026 ZH TPW CHF 0.91 & Zahnarztzentrum.ch",
+        "Digital Republic / Salt Fiber / Apple CH / Nike CH / IKEA CH"
+      ],
+      "documentedExceptions": []
+    },
+    "Paris": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "INSEE Base Tous Salariés Paris (Dept 75) EQTP median + 2026 progressive IR barème",
+      "primarySources": [
+        "Île-de-France Mobilités (IDFM) Jan 2026 official tariffs & Préfecture de Police fixed airport taxi",
+        "EDF Tarif Bleu Aug 2026 residential schedule",
+        "Carrefour.fr & E.Leclerc France online supermarkets",
+        "OLAP / MeilleursAgents / SeLoger Paris & DRIHL Jul 2026 encadrement des loyers",
+        "Ameli.fr Secteur 1 GP/dental schedules & MisterGoodBeer Paris bar index",
+        "Sosh / Free / Basic-Fit / Apple FR / Nike FR / IKEA FR"
+      ],
+      "documentedExceptions": []
+    },
+    "Seoul": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "MOEL Apr 2026 Regional Wage Survey & KOSTAT/NTS + 2026 4-major-insurance (9.5% pension, 7.19% NHIS)",
+      "primarySources": [
+        "Seoul Metro Jun 2025 hike & Sep 2026 MOLIT Modu-ui Card (₩62k cap)",
+        "KEPCO Q4 2026 residential tariff + 2.7% Electric Power Fund",
+        "Emart / SSG.com, Korea Consumer Agency T-price & aT KAMIS",
+        "KAB Q3-Q4 2026 Seoul wolse/officetel survey & MOLIT transactions",
+        "MOHW/NHIS 2026 statutory clinic & HIRA dental fee schedules",
+        "Hyundai Motor KR (Avante 1.6) / KT M Mobile / SpoAny / Apple KR / IKEA KR"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "8D",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Toyota Corolla Sedan is not sold in South Korea; domestic C-segment peer Hyundai Avante 1.6 Smart OTR is used."
+        }
+      ]
+    },
+    "Sydney": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "ABS Employee Earnings Aug 2025 NSW FT median updated via Sep 2026 WPI (+3.5%) + FY2026-27 ATO & Medicare Levy",
+      "primarySources": [
+        "Transport for NSW Opal fares (FY26-27 freeze) & NSW SYD-CBD A$60 flat taxi trial",
+        "AER DMO 8 (2026-27) Ausgrid NSW electricity determination",
+        "Woolworths Australia & Coles NSW online shelf prices",
+        "NSW DCJ/Fair Trading rental bonds & PropTrack/realestate.com.au",
+        "Cleanbill 2026 GP fee survey, ADA NSW dental & Dan Murphy/Pintr beer trackers",
+        "felix mobile / Superloop NBN / Toyota AU / Apple AU / Nike AU / IKEA AU"
+      ],
+      "documentedExceptions": []
+    },
+    "Bangkok": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Thailand NSO Labor Force Survey Bangkok Metropolis private-employee mean less Jan 2026 SSO cap (฿875) & ฿0 PIT",
+      "primarySources": [
+        "BTS Skytrain, BEM MRT Blue Line, ARL & DLT metered taxi schedules",
+        "ERC/NEPC & MEA Type 1.2 Sep-Dec 2026 restructured electricity tariff",
+        "Lotus's, Big C & Tops Online Bangkok retail prices",
+        "DDproperty / Hipflat Bangkok Zone A & B condo rental indices",
+        "Saint Louis / Bangkok Christian / Paolo OPD & MK / Somtam Nua / Baan Ying menus",
+        "FINN Mobile / AIS Fibre / PTT Fuel / Toyota TH / Jetts / Apple TH / IKEA TH"
+      ],
+      "documentedExceptions": []
+    },
+    "CDMX": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "INEGI ENOE 2025-2026 CDMX full-time employed median net (converging w/ 2026 SAT Art. 96 ISR + IMSS Cuota Obrera)",
+      "primarySources": [
+        "SEMOVI / Metrobús CDMX & AICM authorized Sitio 300 taxi schedules",
+        "CFE Official Tarifa 1 Nov-Dec 2026 schedule (+16% IVA)",
+        "Walmart México, Chedraui & PROFECO CDMX retail tracking",
+        "Inmuebles24 CDMX Index (Cuauhtémoc Zone A vs Benito Juárez/Coyoacán Zone B)",
+        "Doctoralia CDMX private GPs, dentalia CDMX & PETROIntelligence fuel data",
+        "AT&T/Bait / Telmex Infinitum / Toyota MX (0% Tenencia) / Smart Fit / Apple MX / IKEA MX"
+      ],
+      "documentedExceptions": []
     }
   }
 }

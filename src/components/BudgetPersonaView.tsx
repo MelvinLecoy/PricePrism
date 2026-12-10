@@ -89,7 +89,7 @@ export const BudgetPersonaView: React.FC<BudgetPersonaViewProps> = ({
               Identical Physical Monthly Living Cost vs. Local Median Net Pay
             </h2>
             <p className="mt-1 max-w-3xl text-sm text-[#4B5563]">
-              Real monthly cash required to live the exact same lifestyle across all 7 cities (50 m² Zone A apartment +
+              Real monthly cash required to live the exact same lifestyle across all {CITIES.length} cities (50 m² Zone A apartment +
               250 kWh + digital SIM &amp; fiber + groceries + 16 dining-out meals + 8 lattes + mobility + 1 haircut + 2h
               cleaning + routine healthcare + local alcohol + 24h gym + cinema + streaming + amortized tech).
             </p>
@@ -173,7 +173,7 @@ export const BudgetPersonaView: React.FC<BudgetPersonaViewProps> = ({
                         +{formatMoney(usdToCurrency(b.mobilityCarUsd - b.mobilityTransitUsd, settings.displayCurrency), settings.displayCurrency)}/mo COE car shock
                       </span>
                     )}
-                    {!includeRent && city.id === 'Shanghai' && (
+                    {!includeRent && city.id === sortedBudgets[sortedBudgets.length - 1]?.city.id && (
                       <span className="rounded-full bg-[#ECFDF5] px-2 py-0.5 text-[10px] font-semibold text-[#047857]">
                         Lowest Ex-Rent ({formatMoney(usdToCurrency(total, settings.displayCurrency), settings.displayCurrency)}/mo)
                       </span>
@@ -284,7 +284,7 @@ export const BudgetPersonaView: React.FC<BudgetPersonaViewProps> = ({
                 Live Persona Composite Ranking
               </span>
               <span className="font-mono-num text-xs text-[#6B7280]">
-                Base: {settings.baseline === 'MEDIAN' ? '7-City Median = 100' : `${CITY_MAP[settings.baseline].shortName} = 100`}
+                Base: {settings.baseline === 'MEDIAN' ? `${CITIES.length}-City Median = 100` : `${CITY_MAP[settings.baseline].shortName} = 100`}
               </span>
             </div>
 

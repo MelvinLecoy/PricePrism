@@ -31,6 +31,12 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   AED: { symbol: 'AED ', perUsd: 3.6725, decimals: 2 },
   CNY: { symbol: '¥', perUsd: 6.67, decimals: 2 },
   SGD: { symbol: 'S$', perUsd: 1.292, decimals: 2 },
+  CHF: { symbol: 'CHF ', perUsd: 0.8583, decimals: 2 },
+  EUR: { symbol: '€', perUsd: 0.9224, decimals: 2 },
+  KRW: { symbol: '₩', perUsd: 1321.9, decimals: 0 },
+  AUD: { symbol: 'A$', perUsd: 1.5156, decimals: 2 },
+  THB: { symbol: '฿', perUsd: 33.87, decimals: 2 },
+  MXN: { symbol: 'MX$', perUsd: 19.84, decimals: 2 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);

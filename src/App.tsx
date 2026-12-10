@@ -28,7 +28,7 @@ import { RawDataAuditView } from './components/RawDataAuditView';
 
 type TabId = 'explorer' | 'fingerprint' | 'compare' | 'budget' | 'raw';
 
-const CURRENCIES: CurrencyCode[] = ['USD', 'GBP', 'JPY', 'BRL', 'AED', 'CNY', 'SGD'];
+const CURRENCIES: CurrencyCode[] = Array.from(new Set(CITIES.map((c) => c.currency)));
 
 export function App() {
   const [activeTab, setActiveTab] = useState<TabId>('explorer');
@@ -79,7 +79,7 @@ export function App() {
                     PricePrism
                   </h1>
                   <span className="rounded-full bg-[#0F766E]/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#0F766E]">
-                    7-City Live Prototype
+                    {CITIES.length}-City Global Atlas
                   </span>
                 </div>
                 <p className="mt-0.5 text-[11px] text-[#6B7280]">
@@ -121,7 +121,7 @@ export function App() {
                   onChange={(e) => setBaseline(e.target.value as BaselineMode)}
                   className="rounded-lg border border-[#D1D5DB] bg-[#FAF9F6] px-2.5 py-1 font-semibold text-[#111827] focus:border-[#0F766E] focus:outline-none"
                 >
-                  <option value="MEDIAN">7-City Median</option>
+                  <option value="MEDIAN">{CITIES.length}-City Median</option>
                   {CITIES.map((c) => (
                     <option key={c.id} value={c.id}>
                       {c.name}

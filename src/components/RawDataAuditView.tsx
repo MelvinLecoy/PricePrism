@@ -87,7 +87,11 @@ export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) 
           <div className="flex flex-wrap gap-2">
             <button
               onClick={() =>
-                downloadFile(buildCsvExport(settings), 'priceprism_7city_dec2026.csv', 'text/csv;charset=utf-8')
+                downloadFile(
+                  buildCsvExport(settings),
+                  `priceprism_${CITIES.length}city_dec2026.csv`,
+                  'text/csv;charset=utf-8'
+                )
               }
               className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#111827] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#0F766E]"
             >
@@ -97,7 +101,7 @@ export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) 
               onClick={() =>
                 downloadFile(
                   JSON.stringify({ vintage: '2026-12-10', cities: CITIES, anchors: ANCHORS }, null, 2),
-                  'priceprism_7city_dec2026.json',
+                  `priceprism_${CITIES.length}city_dec2026.json`,
                   'application/json'
                 )
               }
@@ -153,10 +157,12 @@ export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) 
         </div>
 
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[980px] border-collapse text-left text-xs">
+          <table className="w-full min-w-[1460px] border-collapse text-left text-xs">
             <thead>
               <tr className="border-b border-[#E5E7EB] bg-[#FAF9F6] text-[10px] font-bold uppercase tracking-wider text-[#6B7280]">
-                <th className="py-2.5 px-2.5">Code &amp; Anchor (SPD)</th>
+                <th className="sticky left-0 z-10 bg-[#FAF9F6] py-2.5 px-2.5 shadow-[2px_0_4px_-2px_rgba(0,0,0,0.06)]">
+                  Code &amp; Anchor (SPD)
+                </th>
                 {CITIES.map((c) => (
                   <th key={c.id} className="py-2.5 px-2 text-right">
                     <span className="inline-flex items-center gap-1">
@@ -183,7 +189,7 @@ export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) 
 
                 return (
                   <tr key={a.code} className="align-top hover:bg-[#FAF9F6]/80">
-                    <td className="max-w-[260px] py-2.5 px-2.5">
+                    <td className="sticky left-0 z-10 max-w-[260px] bg-white py-2.5 px-2.5 shadow-[2px_0_4px_-2px_rgba(0,0,0,0.06)]">
                       <div className="flex items-center gap-1.5">
                         <span className="font-mono-num rounded bg-[#F3F4F6] px-1.5 py-0.5 text-[10px] font-semibold text-[#374151]">
                           {a.code}

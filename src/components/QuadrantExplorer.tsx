@@ -46,7 +46,7 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
   const [hoveredCity, setHoveredCity] = useState<CityId | null>(null);
 
   const baselineLabel =
-    settings.baseline === 'MEDIAN' ? '7-City Median = 100' : `${CITY_MAP[settings.baseline].name} = 100`;
+    settings.baseline === 'MEDIAN' ? `${CITIES.length}-City Median = 100` : `${CITY_MAP[settings.baseline].name} = 100`;
 
   const metricOptions: MetricOption[] = useMemo(() => {
     const catOpts: MetricOption[] = CATEGORIES.map((c) => ({
@@ -190,6 +190,10 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
         { dx: 11, dy: 19, anchor: 'start' },
         { dx: -11, dy: -12, anchor: 'end' },
         { dx: -11, dy: 19, anchor: 'end' },
+        { dx: 18, dy: -18, anchor: 'start' },
+        { dx: 18, dy: 26, anchor: 'start' },
+        { dx: -18, dy: -18, anchor: 'end' },
+        { dx: -18, dy: 26, anchor: 'end' },
       ];
 
       let best = candidates[0];
@@ -271,9 +275,9 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
               Why no single number captures a city&apos;s true price level
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-[#4B5563]">
-              Plot any two orthogonal price categories or structural ratios against each other. Every one of our
-              seven audited global cities ranks <strong>#1 most expensive</strong> in at least one regime and near
-              the bottom in another. Click any city bubble to open its full 18-category Price Fingerprint.
+              Plot any two orthogonal price categories or structural ratios against each other across all{' '}
+              <strong>{CITIES.length} audited global cities</strong>. Cities that rank near the top in one price regime
+              regularly sit near the bottom in another. Click any city bubble to open its full 18-category Price Fingerprint.
             </p>
           </div>
           <div className="flex flex-wrap gap-2 text-xs text-[#6B7280]">
@@ -595,7 +599,7 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
       <section>
         <div className="mb-3 flex items-baseline justify-between">
           <h3 className="font-editorial text-2xl text-[#111827]">
-            7-City Regime Paradoxes at a Glance
+            {CITIES.length}-City Regime Paradoxes at a Glance
           </h3>
           <span className="text-xs text-[#6B7280]">
             Click any city card to inspect all 44 verified raw anchors

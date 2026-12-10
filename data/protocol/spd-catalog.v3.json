@@ -122,10 +122,11 @@
     "driftErrorPct": 35,
     "structuralPolicyCategories": {
       "C04": "Mobile SIM competition vs. fixed fiber monopoly regimes legitimately diverge (e.g., Dubai duopoly).",
-      "C09": "Airport rail surcharges (e.g., Heathrow Express / Narita) can diverge from subsidized metro fares.",
+      "C05": "Agricultural tariff walls & climate comparative advantage cause real item divergence (Zurich $39/kg poultry vs $1.57/kg rice; Tokyo $4.35/kg rice; Sydney $3.23/kg biosecurity bananas); audited with hard ceiling sigma<=0.48 & cash-weighted basket.",
+      "C09": "Airport rail surcharges (e.g., Heathrow Express / Narita / SYD SAF) can diverge from subsidized metro fares.",
       "C11": "Car quota/COE/Hu-pai regimes diverge sharply from fuel taxation across cities.",
       "C14": "Cash basket combines clinical labor (10A+10B, 97% cash weight, audited separately as clinical pair) with regulated OTC generic pharma (10C, 3% cash weight).",
-      "C16": "Middle-class gym & cinema cluster tightly ($78-$84 across 4 rich cities), compressing rank correlation despite low log-dispersion (sigma=0.305).",
+      "C16": "Middle-class gym & cinema cluster tightly across high-income cities, compressing rank correlation despite low log-dispersion (sigma=0.33).",
       "C18": "Global flat-USD retail pricing compresses cross-city rank variance (low rho despite ultra-tight sigma)."
     }
   },

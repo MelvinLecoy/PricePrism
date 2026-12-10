@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 7, 'Expected at least 7 benchmark cities');
+    assert.ok(data.CITIES.length >= 13, 'Expected at least 13 benchmark cities (Wave 1 + Wave 2)');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
@@ -105,13 +105,17 @@ try {
     const baseCats = engine.computeAllCategories(defaultSettings);
     const baseBudgets = engine.computeMonthlyBudgets(defaultSettings);
 
+    assert.equal(baseCats.C05.highestCity, 'Zurich', 'Zurich must rank #1 in Local Groceries (C05)');
     assert.equal(baseCats.C06.highestCity, 'Shanghai', 'Shanghai must rank #1 in Western Dairy (C06)');
     assert.equal(baseCats.C09.highestCity, 'London', 'London must rank #1 in Public Transit (C09)');
-    assert.equal(baseCats.C09.lowestCity, 'Shanghai', 'Shanghai must rank lowest in Public Transit (C09)');
+    assert.equal(baseCats.C09.lowestCity, 'CDMX', 'Mexico City must rank lowest in Public Transit (C09)');
     assert.equal(baseCats.C11.highestCity, 'Singapore', 'Singapore must rank #1 in Car & Fuel (C11)');
     assert.equal(baseCats.C18.highestCity, 'Rio', 'Rio must rank #1 in Global Tradables via missing-safe CPD (C18)');
     assert.ok(Math.abs(baseBudgets.NYC.totalTransitUsd - 5333) < 5, 'NYC monthly transit budget mismatch');
     assert.ok(Math.abs(baseBudgets.Shanghai.exRentTransitUsd - 436) < 5, 'Shanghai Ex-Rent budget mismatch');
+    assert.ok(baseBudgets.Zurich.transitPctOfPay < 65, 'Zurich must rank #1 most affordable vs local median net pay');
+    assert.ok(baseBudgets.Sydney.transitPctOfPay < 80, 'Sydney must sit below 80% of local median net pay');
+    assert.ok(baseBudgets.Seoul.transitPctOfPay < 85, 'Seoul must sit below 85% of local median net pay');
     assert.ok(
       baseBudgets.Singapore.totalCarUsd - baseBudgets.Singapore.totalTransitUsd > 1400,
       'Singapore COE car jump must exceed $1,400/mo'

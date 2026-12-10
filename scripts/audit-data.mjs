@@ -344,6 +344,13 @@ export async function runAudit(options = {}) {
     }
   }
 
+  // Dedicated hard ceiling on C05 (agricultural tariff basket) so real unit typos still fail hard
+  if (categoryStats.C05?.sigma !== null && categoryStats.C05.sigma > 0.48) {
+    errors.push(
+      `[STAT-CONSISTENCY] C05 (Local Groceries) sigma=${categoryStats.C05.sigma} exceeds agricultural ceiling 0.48 — check for pack-size or unit normalization bug!`
+    );
+  }
+
   // Dedicated strict clinical-labor consistency sub-check (10A GP vs 10B Dental excluding 3%-weight OTC pills)
   const clinicalPairDiag = computeCategoryDiagnostics(['10A', '10B'], data.CITIES, anchorMap);
   categoryStats.C14_CLINICAL_PAIR = {
