@@ -1,6 +1,15 @@
 import React, { useMemo, useState } from 'react';
 import { CheckCircle2, Download, FileJson, Search } from 'lucide-react';
-import { ANCHORS, CATEGORIES, CITIES, CITY_MAP, type CityId } from '../data/benchmarkData';
+import {
+  ANCHORS,
+  CATEGORIES,
+  CITIES,
+  CITY_MAP,
+  REGION_FILTERS,
+  matchesRegionFilter,
+  type CityId,
+  type RegionFilterId,
+} from '../data/benchmarkData';
 import {
   buildCsvExport,
   formatMoney,
@@ -44,6 +53,12 @@ const AUDIT_HIGHLIGHTS = [
 export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) => {
   const [query, setQuery] = useState('');
   const [catFilter, setCatFilter] = useState('ALL');
+  const [regionFilter, setRegionFilter] = useState<RegionFilterId>('ALL');
+
+  const visibleCities = useMemo(
+    () => CITIES.filter((c) => matchesRegionFilter(c.region, regionFilter)),
+    [regionFilter]
+  );
 
   const filteredAnchors = useMemo(() => {
     return ANCHORS.filter((a) => {
@@ -140,7 +155,18 @@ export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) 
               className="w-full rounded-xl border border-[#D1D5DB] bg-[#FAF9F6] py-2 pr-3 pl-9 text-sm text-[#111827] focus:border-[#0F766E] focus:bg-white focus:outline-none"
             />
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <select
+              value={regionFilter}
+              onChange={(e) => setRegionFilter(e.target.value as RegionFilterId)}
+              className="rounded-xl border border-[#D1D5DB] bg-[#FAF9F6] px-3 py-2 text-xs font-semibold text-[#111827] focus:border-[#0F766E] focus:outline-none"
+            >
+              {REGION_FILTERS.map((rf) => (
+                <option key={rf.id} value={rf.id}>
+                  {rf.label}
+                </option>
+              ))}
+            </select>
             <select
               value={catFilter}
               onChange={(e) => setCatFilter(e.target.value)}
@@ -157,13 +183,16 @@ export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) 
         </div>
 
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[1460px] border-collapse text-left text-xs">
+          <table
+            className="w-full border-collapse text-left text-xs"
+            style={{ minWidth: `${260 + visibleCities.length * 92}px` }}
+          >
             <thead>
               <tr className="border-b border-[#E5E7EB] bg-[#FAF9F6] text-[10px] font-bold uppercase tracking-wider text-[#6B7280]">
                 <th className="sticky left-0 z-10 bg-[#FAF9F6] py-2.5 px-2.5 shadow-[2px_0_4px_-2px_rgba(0,0,0,0.06)]">
                   Code &amp; Anchor (SPD)
                 </th>
-                {CITIES.map((c) => (
+                {visibleCities.map((c) => (
                   <th key={c.id} className="py-2.5 px-2 text-right">
                     <span className="inline-flex items-center gap-1">
                       <span className="h-2 w-2 rounded-full" style={{ backgroundColor: c.color }} />
@@ -175,7 +204,7 @@ export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) 
             </thead>
             <tbody className="divide-y divide-[#F3F4F6]">
               {filteredAnchors.map((a) => {
-                const cmpVals = CITIES.map((c) => {
+                const cmpVals = visibleCities.map((c) => {
                   const loc = getAnchorLocalPrice(a.code, c.id, settings);
                   if (loc === null) return null;
                   const metric =
@@ -200,7 +229,7 @@ export const RawDataAuditView: React.FC<RawDataAuditViewProps> = ({ settings }) 
                         {a.driver} · {a.spatialTier} · Grade {a.confidence}
                       </div>
                     </td>
-                    {CITIES.map((c) => {
+                    {visibleCities.map((c) => {
                       const loc = getAnchorLocalPrice(a.code, c.id, settings);
                       const isHi = c.id === maxId;
                       const isLo = c.id === minId;

@@ -145,22 +145,22 @@ export const CityFingerprintView: React.FC<CityFingerprintViewProps> = ({
 
   return (
     <div className="space-y-6">
-      {/* City Selector Strip */}
-      <div className="flex flex-wrap items-center gap-2">
+      {/* City Selector Strip (Compact 25-City Grid) */}
+      <div className="flex flex-wrap items-center gap-1.5">
         {CITIES.map((c) => {
           const active = c.id === selectedCity;
           return (
             <button
               key={c.id}
               onClick={() => onSelectCity(c.id)}
-              className={`inline-flex cursor-pointer items-center gap-2 rounded-full px-3.5 py-2 text-sm font-semibold transition ${
+              className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition ${
                 active
                   ? 'bg-[#111827] text-white shadow-sm'
                   : 'border border-[#E5E7EB] bg-white text-[#374151] hover:border-[#9CA3AF]'
               }`}
             >
-              <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: c.color }} />
-              {c.name}
+              <span className="h-2 w-2 rounded-full" style={{ backgroundColor: c.color }} />
+              {c.shortName}
             </button>
           );
         })}

@@ -4,8 +4,11 @@ import {
   CATEGORIES,
   CITIES,
   CITY_MAP,
+  REGION_FILTERS,
   SCATTER_PRESETS,
+  matchesRegionFilter,
   type CityId,
+  type RegionFilterId,
 } from '../data/benchmarkData';
 import {
   formatMoney,
@@ -43,7 +46,13 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
   const [xMetric, setXMetric] = useState<string>('C09');
   const [yMetric, setYMetric] = useState<string>('C10');
   const [activePreset, setActivePreset] = useState<string>('mobility_split');
+  const [regionFilter, setRegionFilter] = useState<RegionFilterId>('ALL');
   const [hoveredCity, setHoveredCity] = useState<CityId | null>(null);
+
+  const visibleCities = useMemo(
+    () => CITIES.filter((c) => matchesRegionFilter(c.region, regionFilter)),
+    [regionFilter]
+  );
 
   const baselineLabel =
     settings.baseline === 'MEDIAN' ? `${CITIES.length}-City Median = 100` : `${CITY_MAP[settings.baseline].name} = 100`;
@@ -120,16 +129,16 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
   const yOpt = metricMap[yMetric] ?? metricOptions[1];
 
   const points = useMemo(() => {
-    return CITIES.map((city) => {
+    return visibleCities.map((city) => {
       const x = xOpt.getVal(city.id);
       const y = yOpt.getVal(city.id);
       return { city, x, y };
     }).filter((p): p is { city: (typeof CITIES)[number]; x: number; y: number } => p.x !== null && p.y !== null);
-  }, [xOpt, yOpt]);
+  }, [visibleCities, xOpt, yOpt]);
 
-  // SVG Layout
-  const W = 760;
-  const H = 430;
+  // SVG Layout (spacious 820x470 canvas for up to 25 cities)
+  const W = 820;
+  const H = 470;
   const padL = 72;
   const padR = 36;
   const padT = 30;
@@ -246,7 +255,7 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
 
   // Per-city quick stats: find each city's #1 priciest & #1 cheapest category (vs median)
   const cityHighlights = useMemo(() => {
-    return CITIES.map((city) => {
+    return visibleCities.map((city) => {
       const scored = CATEGORIES.map((cat) => ({
         cat,
         idx: computedCats[cat.id]?.index[city.id] ?? null,
@@ -259,7 +268,7 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
         budget: budgets[city.id],
       };
     });
-  }, [computedCats, budgets]);
+  }, [visibleCities, computedCats, budgets]);
 
   return (
     <div className="space-y-8">
@@ -313,6 +322,29 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
                 }`}
               >
                 {preset.label}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Region Filter Strip */}
+        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+          <span className="mr-1 text-[11px] font-semibold uppercase tracking-wider text-[#6B7280]">
+            Region:
+          </span>
+          {REGION_FILTERS.map((rf) => {
+            const active = regionFilter === rf.id;
+            return (
+              <button
+                key={rf.id}
+                onClick={() => setRegionFilter(rf.id)}
+                className={`cursor-pointer rounded-full px-2.5 py-1 text-[11px] font-semibold transition ${
+                  active
+                    ? 'bg-[#0F766E] text-white'
+                    : 'border border-[#E5E7EB] bg-white text-[#4B5563] hover:border-[#0F766E]'
+                }`}
+              >
+                {rf.label}
               </button>
             );
           })}
@@ -539,10 +571,10 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
                   <circle
                     cx={cx}
                     cy={cy}
-                    r={isHover ? 10 : 8}
+                    r={isHover ? 9.5 : 6.5}
                     fill={city.color}
                     stroke="#FFFFFF"
-                    strokeWidth={2.5}
+                    strokeWidth={2}
                   />
                   <text
                     x={lx}
@@ -552,7 +584,7 @@ export const QuadrantExplorer: React.FC<QuadrantExplorerProps> = ({
                     stroke="#FFFFFF"
                     strokeWidth={3.5}
                     strokeLinejoin="round"
-                    className={`text-[12px] font-semibold transition-all ${
+                    className={`text-[11px] font-semibold transition-all ${
                       isHover ? 'fill-[#111827]' : 'fill-[#374151]'
                     }`}
                   >

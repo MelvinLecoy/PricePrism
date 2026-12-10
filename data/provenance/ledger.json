@@ -299,6 +299,315 @@
         "AT&T/Bait / Telmex Infinitum / Toyota MX (0% Tenencia) / Smart Fit / Apple MX / IKEA MX"
       ],
       "documentedExceptions": []
+    },
+    "Moscow": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Rosstat Apr 2025 regional median gross (corroborated by 2026 SberIndex) less 13% NDFL (164.33h/mo)",
+      "primarySources": [
+        "Moscow Metro / Troika 2026 & Aeroexpress official tariffs",
+        "Mosenergosbyt Oct–Dec 2026 residential tariff (incl. 22% VAT)",
+        "Perekrestok, Pyaterochka & Lenta Moscow shelves",
+        "CIAN / Domclick Moscow rents & Yandex Go Economy tariffs",
+        "re:Store / M.Video / Street Beat legalized parallel-import retail",
+        "Medsi / SM-Clinic / Vkusno–i tochka / Stars Coffee"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "12C_nflx",
+          "type": "APPROVED_NULL",
+          "reason": "Netflix officially suspended operations in Russia; left null."
+        },
+        {
+          "anchor": "12C_spot",
+          "type": "APPROVED_NULL",
+          "reason": "Spotify officially exited Russia; left null."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA exited Russia in 2022; left null for missing-safe CPD."
+        },
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Vkusno–i tochka Big Hit Medium Combo (direct successor chain to McDonald’s Russia)."
+        },
+        {
+          "anchor": "6D_sbux",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Stars Coffee Tall Classic Latte (direct successor chain to Starbucks Russia)."
+        }
+      ]
+    },
+    "StPetersburg": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Rosstat Apr 2025 SPb regional median gross (corroborated by 2026 SberIndex) less 13% NDFL (164.33h/mo)",
+      "primarySources": [
+        "St. Petersburg Metro / Podorozhnik 2026 official tariffs",
+        "Petroelektrosbyt Oct–Dec 2026 Tier 1 tariff (incl. 22% VAT)",
+        "Perekrestok, Pyaterochka & Lenta SPb shelves",
+        "CIAN SPb rents (+ tenant-paid KU) & Yandex Go Economy tariffs",
+        "re:Store / M.Video / Street Beat legalized parallel-import retail",
+        "SM-Clinic SPb / STOMA / Vkusno–i tochka / Stars Coffee"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "12C_nflx",
+          "type": "APPROVED_NULL",
+          "reason": "Netflix officially suspended operations in Russia; left null."
+        },
+        {
+          "anchor": "12C_spot",
+          "type": "APPROVED_NULL",
+          "reason": "Spotify officially exited Russia; left null."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA exited Russia in 2022; left null for missing-safe CPD."
+        },
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Vkusno–i tochka Big Hit Medium Combo (direct successor chain to McDonald’s Russia)."
+        },
+        {
+          "anchor": "6D_sbux",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Stars Coffee Tall Classic Latte (direct successor chain to Starbucks Russia)."
+        }
+      ]
+    },
+    "Kyiv": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Work.ua Kyiv 2026 FT median (77% of Derzhstat/PFU Kyiv mean) less 18% PIT + 5% wartime military levy",
+      "primarySources": [
+        "KMDA / Kyiv Digital Jul 15, 2026 transit tariffs (₴30 single, ₴1,088 46-trip pass)",
+        "Yasno / DTEK Cabinet PSO fixed electricity tariff (₴4.32/kWh thru Apr 2027)",
+        "Silpo, Novus & ATB Kyiv retail shelves & Minfin UA fuel index",
+        "LUN.ua Q4 2026 Kyiv rental medians + OSBB common fees",
+        "Dobrobut / Oxford Medical / Puzata Hata / Toyota UA / Rozetka / Comfy"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Civil airports (KBP/IEV) and Ukrainian airspace remain closed under martial law in Dec 2026."
+        },
+        {
+          "anchor": "2B_taxi",
+          "type": "APPROVED_NULL",
+          "reason": "Civil airports (KBP/IEV) and Ukrainian airspace remain closed under martial law in Dec 2026."
+        },
+        {
+          "anchor": "6D_sbux",
+          "type": "APPROVED_NULL",
+          "reason": "Starbucks has never opened stores in Ukraine; C08 uses 6D_indie via missing-safe CPD."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA Ukraine physical store and e-commerce remain closed in Dec 2026."
+        }
+      ]
+    },
+    "Rome": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "ISTAT / INPS Lazio–Rome FT private median (€33,000 RAL) less INPS & 2026 IRPEF (23%/33%) + Lazio/Rome surtaxes",
+      "primarySources": [
+        "ATAC Metrebus Roma & Trenitalia Leonardo Express 2026 tariffs + Roma Capitale €55 FCO taxi",
+        "ARERA Q4 2026 residential electricity reference tariff (€0.4343/kWh)",
+        "Esselunga, Carrefour Italia & Conad Rome online shelves",
+        "Immobiliare.it Q4 2026 Rome rents + spese condominiali",
+        "Iliad Italia / McFIT / UCI Cinemas / Toyota IT / Apple IT / IKEA IT"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "8A",
+          "type": "POLICY_REGIME",
+          "reason": "Italy bans UberX; 8A reflects licensed NCC Uber Black (€45; FreeNow app taxi is €22.50)."
+        }
+      ]
+    },
+    "SanFrancisco": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) SF–Oakland–Fremont MSA median less 2026 Fed + CA FTB + 1.3% SDI + FICA",
+      "primarySources": [
+        "SFMTA Muni & BART Jan 2026 official tariffs + SFMTA taxi meter",
+        "PG&E E-TOU-C Mar 2026 AB 205 Territory T electricity schedule",
+        "Safeway SF & Trader Joe’s shelf prices + AAA Dec 2026 SF gas",
+        "Zumper / Apartment List / RentCafe 2026 SF Bay Area rents",
+        "Carbon Health SF / Visible / Sonic Fiber / Toyota US / Apple US / IKEA US"
+      ],
+      "documentedExceptions": []
+    },
+    "Vancouver": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "StatCan LFS 2025–2026 BC FT median less 2026 Fed 14% cut + BC Budget 2026 (5.60%/7.70%) + CPP/EI",
+      "primarySources": [
+        "TransLink Jul 2026 Compass fares (+ C$6.50 YVR AddFare) & BC PTB taxi tariffs",
+        "BC Hydro RS 1101 Apr 2026 residential tariff + 5% GST",
+        "Walmart BC, No Frills BC, Save-On-Foods & BC Liquor Stores",
+        "Rentals.ca / Urbanation late-2026 Metro Vancouver rents",
+        "BCDA 2026 Fee Guide / Public Mobile / Novus / Toyota CA / Apple CA / IKEA CA"
+      ],
+      "documentedExceptions": []
+    },
+    "Toronto": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "StatCan LFS 2025–2026 ON FT median less 2026 Fed 14% cut + ON tax + C$600 OHP + CPP/EI",
+      "primarySources": [
+        "TTC Sep 2026 47-trip Monthly Fare Cap, UP Express & GTAA flat airport taxi",
+        "Toronto Hydro / OEB Nov 2026 Tier 1 + 15.7% OER + 13% HST",
+        "No Frills ON, Walmart Canada ON, LCBO & Shoppers Drug Mart",
+        "Rentals.ca / Urbanation late-2026 GTA rents",
+        "ODA 2026 Fee Guide / Public Mobile / Beanfield / Toyota CA / Apple CA / IKEA CA"
+      ],
+      "documentedExceptions": []
+    },
+    "Melbourne": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "ABS Aug 2025 FT median scaled by May 2026 VIC AWOTE × Sep 2026 VIC WPI less FY26–27 ATO (15%) + 2% Medicare",
+      "primarySources": [
+        "PTV Myki statutory 2026 fares, SkyBus MEL & Safe Transport Victoria taxi rates",
+        "ESC Victorian Default Offer (VDO FY26–27) CitiPower Melbourne tariff",
+        "Woolworths VIC, Coles VIC, Chemist Warehouse & Dan Murphy’s",
+        "DFFH Homes Victoria Rental Report Jun Q 2026 RTBA new bonds",
+        "AIP/RACV Dec 2026 fuel / Felix / Superloop NBN / Toyota AU / Apple AU / IKEA AU"
+      ],
+      "documentedExceptions": []
+    },
+    "Budapest": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "KSH H1 2026 Budapest FT gross mean × 0.80 median/mean ratio less 33.5% flat wedge (15% SZJA + 18.5% TB)",
+      "primarySources": [
+        "BKK 2026 official tariffs (Ft 8,950 pass, 100E) & Főtaxi municipal fixed decree",
+        "MVM Next 2026 A1 rezsicsökkentés regulated electricity schedule",
+        "GVH Árfigyelő, Tesco HU, Auchan HU & Kifli.hu (incl. REpont DRS)",
+        "Ingatlan.com & KSH 2026 Budapest rents (+ közös költség)",
+        "Affidea / Medicare HU / Magyar Telekom / Toyota HU / Apple HU / IKEA HU"
+      ],
+      "documentedExceptions": []
+    },
+    "Bucharest": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "INSSE 2026 Bucharest YTD net mean × 0.79 Eurostat/INSSE median/mean ratio (41.5% total employee wedge)",
+      "primarySources": [
+        "Metrorex May 2026 fares (RON 7 / RON 196 integrated) & CFR Henri Coandă Express",
+        "Hidroelectrica & PPC Energie post-cap market electricity tariffs (incl. 21% TVA)",
+        "Mega Image, Carrefour RO & Farmacia Tei (incl. Law 141/2025 TVA & RetuRO SGR)",
+        "Imobiliare.ro & Storia 2026 Bucharest rents (+ întreținere)",
+        "MedLife / Regina Maria / Digi Romania / Yoxo / Toyota RO / eMAG-iSTYLE / IKEA RO"
+      ],
+      "documentedExceptions": []
+    },
+    "Madrid": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "INE EAES 2024 Madrid median indexed +6% via ETCL to Dec 2026 less 6.50% SS & 2026 Madrid IRPF",
+      "primarySources": [
+        "CRTM Madrid 2026 subsidized Abono Zona A (€32.70) & Ayuntamiento €33 flat airport taxi",
+        "PVPC / Endesa / Iberdrola 2026 residential electricity + 21% IVA",
+        "Mercadona & Carrefour España online shelves + MITECO Geoportal fuel",
+        "Idealista España Q3–Q4 2026 Madrid rents",
+        "Lowi / Digi Spain / Sanitas / Toyota ES / Apple ES / IKEA ES"
+      ],
+      "documentedExceptions": []
+    },
+    "Lisbon": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "GEP/MTSSS & INE Quadros de Pessoal Grande Lisboa median indexed +8.5% to Dec 2026 less 11% SS & 2026 IRS (14-mo ÷ 12)",
+      "primarySources": [
+        "Navegante 2026 frozen passes (€30/€40), Metro Lisboa & Oct 2026 AMT taxi reform",
+        "ERSE 2026 regulated & EDP Comercial electricity (+ €3.02 CAV)",
+        "Continente & Pingo Doce online shelves + DGEG Dec 2026 fuel",
+        "Idealista Portugal late-2026 Lisbon rents",
+        "CUF / Lusíadas / WOO / Digi PT / Toyota PT / Apple PT / IKEA PT"
+      ],
+      "documentedExceptions": []
     }
   }
 }

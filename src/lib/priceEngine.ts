@@ -37,6 +37,11 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   AUD: { symbol: 'A$', perUsd: 1.5156, decimals: 2 },
   THB: { symbol: '฿', perUsd: 33.87, decimals: 2 },
   MXN: { symbol: 'MX$', perUsd: 19.84, decimals: 2 },
+  RUB: { symbol: '₽', perUsd: 82.25, decimals: 0 },
+  UAH: { symbol: '₴', perUsd: 45.13, decimals: 2 },
+  CAD: { symbol: 'C$', perUsd: 1.431, decimals: 2 },
+  HUF: { symbol: 'Ft ', perUsd: 338.24, decimals: 0 },
+  RON: { symbol: 'RON ', perUsd: 4.9235, decimals: 2 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);
@@ -252,13 +257,23 @@ export function computeAllCategories(settings: EngineSettings): Record<string, C
     for (const c of CITY_IDS) {
       let sum = 0;
       let missing = false;
-      for (const item of recipe) {
-        const p = getAnchorLocalPrice(item.code, c, settings);
-        if (p === null) {
+      // Missing-safe display fallback for C08 when Starbucks does not operate (e.g., Kyiv -> 1x indie latte)
+      if (cat.id === 'C08' && getAnchorLocalPrice('6D_sbux', c, settings) === null) {
+        const indie = getAnchorLocalPrice('6D_indie', c, settings);
+        if (indie === null) {
           missing = true;
-          break;
+        } else {
+          sum = indie;
         }
-        sum += item.qty * p;
+      } else {
+        for (const item of recipe) {
+          const p = getAnchorLocalPrice(item.code, c, settings);
+          if (p === null) {
+            missing = true;
+            break;
+          }
+          sum += item.qty * p;
+        }
       }
       basketLocal[c] = missing ? null : sum;
       basketUsd[c] = missing ? null : sum / CITY_MAP[c].fxPerUsd;
@@ -390,7 +405,10 @@ export function computeMonthlyBudgets(
     const alcCode = settings.alcoholMode === 'pub' ? '11B_pub' : '11B_local';
     const streamUsd = getAnchorLocalPrice('12C_nflx', c, settings) !== null
       ? u('12C_nflx') + u('12C_spot')
-      : 6.0; // Shanghai domestic streaming eq. (iQIYI + QQ Music)
+      : 6.0; // Domestic streaming eq. where Netflix/Spotify unavailable (Shanghai iQIYI+QQ / Russia Yandex Plus)
+    const latteUsd = getAnchorLocalPrice('6D_sbux', c, settings) !== null
+      ? 0.5 * (u('6D_sbux') + u('6D_indie'))
+      : u('6D_indie');
 
     const shelterUsd = 50 * u('1A_sqm');
     const utilitiesTelecomUsd = 250 * u('3A') + u('3B') + u('3C');
@@ -400,7 +418,7 @@ export function computeMonthlyBudgets(
       10 * u('6A') +
       2 * u('6B') +
       4 * u('6C') +
-      8 * 0.5 * (u('6D_sbux') + u('6D_indie'));
+      8 * latteUsd;
     const mobilityTransitUsd = u('7B') + 2 * 0.5 * (u('8A') + u('8B'));
     const mobilityCarUsd = u('8D') / 120 + 80 * u('8C');
     const servicesHealthUsd = u('9A') + 2 * u('9B') + (u('10A') + u('10B')) / 12;

@@ -1,6 +1,15 @@
 import React, { useMemo, useState } from 'react';
 import { Car, RotateCcw, SlidersHorizontal, Train } from 'lucide-react';
-import { CATEGORIES, CITIES, CITY_MAP, PERSONAS, type CityId } from '../data/benchmarkData';
+import {
+  CATEGORIES,
+  CITIES,
+  CITY_MAP,
+  PERSONAS,
+  REGION_FILTERS,
+  matchesRegionFilter,
+  type CityId,
+  type RegionFilterId,
+} from '../data/benchmarkData';
 import {
   computeAllCategories,
   computePersonaComposites,
@@ -25,9 +34,15 @@ export const BudgetPersonaView: React.FC<BudgetPersonaViewProps> = ({
 }) => {
   const [mobilityMode, setMobilityMode] = useState<'transit' | 'car'>('transit');
   const [includeRent, setIncludeRent] = useState<boolean>(true);
+  const [regionFilter, setRegionFilter] = useState<RegionFilterId>('ALL');
   const [activePersonaId, setActivePersonaId] = useState<string>('transit_single');
   const [customWeights, setCustomWeights] = useState<Record<string, number>>(
     () => ({ ...PERSONAS[0].weights })
+  );
+
+  const visibleCities = useMemo(
+    () => CITIES.filter((c) => matchesRegionFilter(c.region, regionFilter)),
+    [regionFilter]
   );
 
   const activePersona = PERSONAS.find((p) => p.id === activePersonaId) ?? PERSONAS[0];
@@ -44,16 +59,16 @@ export const BudgetPersonaView: React.FC<BudgetPersonaViewProps> = ({
   }, [customWeights, personaCats, settings.baseline]);
 
   const sortedComposites = useMemo(() => {
-    return [...CITIES]
+    return [...visibleCities]
       .map((city) => ({ city, score: compositeScores[city.id] }))
       .sort((a, b) => b.score - a.score);
-  }, [compositeScores]);
+  }, [visibleCities, compositeScores]);
 
   const totalWeight = Object.values(customWeights).reduce((a, b) => a + b, 0);
 
   // Stacked monthly budget sorting
   const sortedBudgets = useMemo(() => {
-    return [...CITIES]
+    return [...visibleCities]
       .map((city) => {
         const b = budgets[city.id];
         const total = includeRent
@@ -66,7 +81,7 @@ export const BudgetPersonaView: React.FC<BudgetPersonaViewProps> = ({
         return { city, b, total };
       })
       .sort((a, b) => b.total - a.total);
-  }, [budgets, mobilityMode, includeRent]);
+  }, [visibleCities, budgets, mobilityMode, includeRent]);
 
   const maxBudgetVal = Math.max(
     ...sortedBudgets.map((x) => Math.max(x.total, x.b.netMonthlyPayUsd))
@@ -126,6 +141,29 @@ export const BudgetPersonaView: React.FC<BudgetPersonaViewProps> = ({
               {includeRent ? 'Including 50 m² Core Rent' : 'Ex-Rent Only'}
             </button>
           </div>
+        </div>
+
+        {/* Region Filter Strip */}
+        <div className="mt-4 flex flex-wrap items-center gap-1.5">
+          <span className="mr-1 text-[11px] font-semibold uppercase tracking-wider text-[#6B7280]">
+            Region:
+          </span>
+          {REGION_FILTERS.map((rf) => {
+            const active = regionFilter === rf.id;
+            return (
+              <button
+                key={rf.id}
+                onClick={() => setRegionFilter(rf.id)}
+                className={`cursor-pointer rounded-full px-2.5 py-1 text-[11px] font-semibold transition ${
+                  active
+                    ? 'bg-[#0F766E] text-white'
+                    : 'border border-[#E5E7EB] bg-white text-[#4B5563] hover:border-[#0F766E]'
+                }`}
+              >
+                {rf.label}
+              </button>
+            );
+          })}
         </div>
 
         {/* Stacked Legend */}

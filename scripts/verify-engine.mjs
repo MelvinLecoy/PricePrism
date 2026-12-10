@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 13, 'Expected at least 13 benchmark cities (Wave 1 + Wave 2)');
+    assert.ok(data.CITIES.length >= 25, 'Expected at least 25 benchmark cities (Wave 1 + Wave 2 + Wave 3)');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
@@ -68,10 +68,11 @@ try {
         assert.ok(comp, `Missing computed category ${cat.id}`);
         assert.ok(Number.isFinite(comp.hiLoRatio) && comp.hiLoRatio >= 1, `Invalid hiLoRatio for ${cat.id}`);
 
+        const noGlobalStreamingCities = new Set(['Shanghai', 'Moscow', 'StPetersburg']);
         for (const city of data.CITIES) {
           const idx = comp.index[city.id];
-          if (cat.id === 'C17' && city.id === 'Shanghai') {
-            assert.equal(idx, null, 'Expected C17 Global Streaming to be null in Shanghai');
+          if (cat.id === 'C17' && noGlobalStreamingCities.has(city.id)) {
+            assert.equal(idx, null, `Expected C17 Global Streaming to be null in ${city.id}`);
           } else {
             assert.ok(idx !== null && Number.isFinite(idx) && idx > 0, `Invalid index for ${cat.id} in ${city.id}`);
           }
@@ -105,17 +106,25 @@ try {
     const baseCats = engine.computeAllCategories(defaultSettings);
     const baseBudgets = engine.computeMonthlyBudgets(defaultSettings);
 
+    assert.equal(baseCats.C03.highestCity, 'Rome', 'Rome must rank #1 in Electricity (C03) after Q4 2026 ARERA surge');
+    assert.equal(baseCats.C04.lowestCity, 'Bucharest', 'Bucharest must rank lowest in Telecom (C04) via Digi/Yoxo');
     assert.equal(baseCats.C05.highestCity, 'Zurich', 'Zurich must rank #1 in Local Groceries (C05)');
     assert.equal(baseCats.C06.highestCity, 'Shanghai', 'Shanghai must rank #1 in Western Dairy (C06)');
+    assert.equal(baseCats.C07.highestCity, 'SanFrancisco', 'San Francisco must rank #1 in Eating Out (C07)');
     assert.equal(baseCats.C09.highestCity, 'London', 'London must rank #1 in Public Transit (C09)');
     assert.equal(baseCats.C09.lowestCity, 'CDMX', 'Mexico City must rank lowest in Public Transit (C09)');
     assert.equal(baseCats.C11.highestCity, 'Singapore', 'Singapore must rank #1 in Car & Fuel (C11)');
-    assert.equal(baseCats.C18.highestCity, 'Rio', 'Rio must rank #1 in Global Tradables via missing-safe CPD (C18)');
+    assert.ok(
+      ['Moscow', 'StPetersburg', 'Rio'].includes(baseCats.C18.highestCity),
+      'Russia parallel-import / Brazil tariff wall must lead Global Tradables (C18)'
+    );
     assert.ok(Math.abs(baseBudgets.NYC.totalTransitUsd - 5333) < 5, 'NYC monthly transit budget mismatch');
     assert.ok(Math.abs(baseBudgets.Shanghai.exRentTransitUsd - 436) < 5, 'Shanghai Ex-Rent budget mismatch');
     assert.ok(baseBudgets.Zurich.transitPctOfPay < 65, 'Zurich must rank #1 most affordable vs local median net pay');
+    assert.ok(baseBudgets.Melbourne.transitPctOfPay < 72, 'Melbourne must sit below 72% of local median net pay');
     assert.ok(baseBudgets.Sydney.transitPctOfPay < 80, 'Sydney must sit below 80% of local median net pay');
     assert.ok(baseBudgets.Seoul.transitPctOfPay < 85, 'Seoul must sit below 85% of local median net pay');
+    assert.ok(baseBudgets.Kyiv.totalTransitUsd < 1050, 'Kyiv total monthly living cost must sit below $1,050/mo');
     assert.ok(
       baseBudgets.Singapore.totalCarUsd - baseBudgets.Singapore.totalTransitUsd > 1400,
       'Singapore COE car jump must exceed $1,400/mo'
