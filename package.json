@@ -6,8 +6,10 @@
   "scripts": {
     "dev": "vite --port 5173 --host 127.0.0.1",
     "test": "node scripts/verify-engine.mjs",
+    "audit:data": "node scripts/audit-data.mjs",
+    "data:record-run": "node scripts/record-run.mjs",
     "build": "tsc -b && vite build",
-    "check": "npm test && npm run build",
+    "check": "npm test && npm run audit:data && npm run build",
     "preview": "vite preview --port 5173 --host 127.0.0.1"
   },
   "dependencies": {

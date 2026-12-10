@@ -1,0 +1,178 @@
+{
+  "protocolVersion": "3.0.0",
+  "name": "PricePrism Canonical SPD & Consistency Protocol",
+  "description": "Machine-readable specification governing all 44 Standardized Product Descriptions (SPDs), 18 perfected categories, refresh SLAs, Same-Person diagnostic bands, and empirical statistical consistency gates.",
+  "volatilityTiers": {
+    "T1_HIGH": {
+      "label": "High Volatility (FX, Fuel, Fresh Food, Dynamic Travel)",
+      "maxStalenessDays": 90,
+      "warnAtDays": 75
+    },
+    "T2_MEDIUM": {
+      "label": "Regulated Tariffs, Retail Chains, Commercial Services",
+      "maxStalenessDays": 180,
+      "warnAtDays": 150
+    },
+    "T3_STRUCTURAL": {
+      "label": "Structural Housing, Vehicles & Official Labor Statistics",
+      "maxStalenessDays": 270,
+      "warnAtDays": 210
+    }
+  },
+  "samePersonChecks": {
+    "monthlyHoursPerNetWage": {
+      "formula": "netMonthlyWageLocal / netHourlyWageLocal",
+      "min": 145,
+      "max": 205,
+      "severity": "error",
+      "rationale": "Catches gross-vs-net, weekly-vs-monthly, or annual-vs-monthly wage transcription errors."
+    },
+    "barberToCleaningRatio": {
+      "formula": "9A / 9B",
+      "min": 0.45,
+      "max": 2.2,
+      "severity": "warn",
+      "hardMin": 0.25,
+      "hardMax": 3.5,
+      "rationale": "Detects luxury mall salons vs. community neighborhood barbers (Vertical Same-Person check)."
+    },
+    "barberToQuickLunchRatio": {
+      "formula": "9A / 6A",
+      "min": 1.0,
+      "max": 5.5,
+      "severity": "warn",
+      "hardMin": 0.6,
+      "hardMax": 8.0,
+      "rationale": "Ensures haircut tier aligns with everyday local worker lunch tier."
+    },
+    "sitDownToQuickLunchRatio": {
+      "formula": "6C / 6A",
+      "min": 1.5,
+      "max": 5.0,
+      "severity": "warn",
+      "hardMin": 1.15,
+      "hardMax": 7.5,
+      "rationale": "Prevents mixing fine-dining tasting menus with street-food quick lunches."
+    },
+    "gpToBarberRatio": {
+      "formula": "10A / 9A",
+      "min": 0.6,
+      "max": 8.5,
+      "severity": "warn",
+      "hardMin": 0.2,
+      "hardMax": 15.0,
+      "rationale": "Catches accidental international expat-hospital pricing instead of standard local urban clinics."
+    },
+    "localBeerToRetailBeerRatio": {
+      "formula": "11B_local / 11A",
+      "min": 1.1,
+      "max": 6.5,
+      "severity": "warn",
+      "hardMin": 0.9,
+      "hardMax": 10.0,
+      "rationale": "Prevents mixing 5-star hotel lounges into everyday local-venue alcohol (11B_local)."
+    },
+    "pubBeerVsLocalBeer": {
+      "formula": "11B_pub / 11B_local",
+      "min": 0.95,
+      "max": 4.5,
+      "severity": "error",
+      "rationale": "Western-style pub pints must be at least parity with (or pricier than) everyday local-venue beer."
+    },
+    "centralityGradient": {
+      "formula": "1A_sqm / 1B_sqm",
+      "min": 1.15,
+      "max": 3.0,
+      "severity": "error",
+      "rationale": "Zone A (<=20 min CBD) rent/m2 must meaningfully exceed Zone B (35-45 min commuter) rent/m2."
+    },
+    "core1BrImpliedAreaRatio": {
+      "formula": "1A_unit / (50 * 1A_sqm)",
+      "min": 0.6,
+      "max": 1.6,
+      "severity": "error",
+      "rationale": "Catches unit-vs-per-sqm rent transcription errors (implied 1BR floor area must lie in 30-80 m2)."
+    },
+    "transitPassBreakeven": {
+      "formula": "7B / 7A",
+      "min": 15,
+      "max": 95,
+      "severity": "error",
+      "rationale": "Catches weekly-pass or daily-pass transcription mistakes inside monthly transit pass (7B)."
+    },
+    "iphoneUsdSanity": {
+      "formula": "13A / fxPerUsd",
+      "min": 900,
+      "max": 2800,
+      "severity": "error",
+      "rationale": "Catches FX decimal errors, wrong storage capacity, or missing-zero currency typos."
+    },
+    "nikeUsdSanity": {
+      "formula": "13B / fxPerUsd",
+      "min": 65,
+      "max": 260,
+      "severity": "error",
+      "rationale": "Global tradable sanity check against currency or FX transcription errors."
+    }
+  },
+  "statisticalConsistencyGates": {
+    "defaultMaxSigma": 0.36,
+    "defaultMinRho": 0.4,
+    "driftWarnPct": 15,
+    "driftErrorPct": 35,
+    "structuralPolicyCategories": {
+      "C04": "Mobile SIM competition vs. fixed fiber monopoly regimes legitimately diverge (e.g., Dubai duopoly).",
+      "C09": "Airport rail surcharges (e.g., Heathrow Express / Narita) can diverge from subsidized metro fares.",
+      "C11": "Car quota/COE/Hu-pai regimes diverge sharply from fuel taxation across cities.",
+      "C14": "Cash basket combines clinical labor (10A+10B, 97% cash weight, audited separately as clinical pair) with regulated OTC generic pharma (10C, 3% cash weight).",
+      "C16": "Middle-class gym & cinema cluster tightly ($78-$84 across 4 rich cities), compressing rank correlation despite low log-dispersion (sigma=0.305).",
+      "C18": "Global flat-USD retail pricing compresses cross-city rank variance (low rho despite ultra-tight sigma)."
+    }
+  },
+  "anchors": {
+    "1A_unit": { "categoryId": "C01", "volatilityTier": "T3_STRUCTURAL", "minConfidence": "B", "allowNull": false },
+    "1A_sqm": { "categoryId": "C01", "volatilityTier": "T3_STRUCTURAL", "minConfidence": "B", "allowNull": false },
+    "1B_unit": { "categoryId": "C01", "volatilityTier": "T3_STRUCTURAL", "minConfidence": "B", "allowNull": false },
+    "1B_sqm": { "categoryId": "C01", "volatilityTier": "T3_STRUCTURAL", "minConfidence": "B", "allowNull": false },
+    "2A": { "categoryId": "C02", "volatilityTier": "T1_HIGH", "minConfidence": "B", "allowNull": false },
+    "2B_rail": { "categoryId": "C09", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "2B_taxi": { "categoryId": "C10", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "3A": { "categoryId": "C03", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "3B": { "categoryId": "C04", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "3C": { "categoryId": "C04", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "4A": { "categoryId": "C05", "volatilityTier": "T1_HIGH", "minConfidence": "B", "allowNull": false },
+    "4B": { "categoryId": "C05", "volatilityTier": "T1_HIGH", "minConfidence": "B", "allowNull": false },
+    "4C": { "categoryId": "C05", "volatilityTier": "T1_HIGH", "minConfidence": "B", "allowNull": false },
+    "4D": { "categoryId": "C05", "volatilityTier": "T1_HIGH", "minConfidence": "B", "allowNull": false },
+    "5A": { "categoryId": "C06", "volatilityTier": "T1_HIGH", "minConfidence": "B", "allowNull": false },
+    "5B": { "categoryId": "C06", "volatilityTier": "T1_HIGH", "minConfidence": "B", "allowNull": false },
+    "5C": { "categoryId": "C05", "volatilityTier": "T1_HIGH", "minConfidence": "A", "allowNull": false },
+    "6A": { "categoryId": "C07", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "6B": { "categoryId": "C07", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "6C": { "categoryId": "C07", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "6D_sbux": { "categoryId": "C08", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "6D_indie": { "categoryId": "C08", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "7A": { "categoryId": "C09", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "7B": { "categoryId": "C09", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "8A": { "categoryId": "C10", "volatilityTier": "T1_HIGH", "minConfidence": "B", "allowNull": false },
+    "8B": { "categoryId": "C10", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "8C": { "categoryId": "C11", "volatilityTier": "T1_HIGH", "minConfidence": "A", "allowNull": false },
+    "8D": { "categoryId": "C11", "volatilityTier": "T3_STRUCTURAL", "minConfidence": "B", "allowNull": false },
+    "9A": { "categoryId": "C12", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "9B": { "categoryId": "C12", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "9C": { "categoryId": "C13", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "10A": { "categoryId": "C14", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "10B": { "categoryId": "C14", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "10C": { "categoryId": "C14", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "11A": { "categoryId": "C15", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "11B_local": { "categoryId": "C15", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "11B_pub": { "categoryId": "C15", "volatilityTier": "T2_MEDIUM", "minConfidence": "B", "allowNull": false },
+    "12A": { "categoryId": "C16", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "12B": { "categoryId": "C16", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "12C_nflx": { "categoryId": "C17", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": true },
+    "12C_spot": { "categoryId": "C17", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": true },
+    "13A": { "categoryId": "C18", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "13B": { "categoryId": "C18", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": false },
+    "13C": { "categoryId": "C18", "volatilityTier": "T2_MEDIUM", "minConfidence": "A", "allowNull": true }
+  }
+}

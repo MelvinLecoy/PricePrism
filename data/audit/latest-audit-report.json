@@ -1,0 +1,445 @@
+{
+  "auditedAt": "2026-12-10T15:21:13.956Z",
+  "asOfDate": "2026-12-10",
+  "vintageDate": "2026-12-10",
+  "protocolVersion": "3.0.0",
+  "previousRunFile": null,
+  "summary": {
+    "status": "PASS",
+    "citiesAudited": 7,
+    "anchorsAudited": 44,
+    "categoriesAudited": 18,
+    "errors": 0,
+    "warnings": 0,
+    "diffsDetected": 0,
+    "staleTiers": 0,
+    "dueSoonTiers": 0
+  },
+  "errors": [],
+  "warnings": [],
+  "samePersonMatrix": {
+    "NYC": {
+      "monthlyHoursPerNetWage": 173.37,
+      "barberToCleaningRatio": 0.67,
+      "barberToQuickLunchRatio": 3.64,
+      "sitDownToQuickLunchRatio": 2.88,
+      "gpToBarberRatio": 5.74,
+      "localBeerToRetailBeerRatio": 4.07,
+      "pubBeerVsLocalBeer": 1,
+      "centralityGradient": 1.94,
+      "core1BrImpliedAreaRatio": 1.08,
+      "transitPassBreakeven": 50.56,
+      "iphoneUsdSanity": 1305.41,
+      "nikeUsdSanity": 125.21
+    },
+    "London": {
+      "monthlyHoursPerNetWage": 162.49,
+      "barberToCleaningRatio": 1.47,
+      "barberToQuickLunchRatio": 2.95,
+      "sitDownToQuickLunchRatio": 2.31,
+      "gpToBarberRatio": 3.18,
+      "localBeerToRetailBeerRatio": 5.23,
+      "pubBeerVsLocalBeer": 1,
+      "centralityGradient": 1.67,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 51.25,
+      "iphoneUsdSanity": 1570.69,
+      "nikeUsdSanity": 144.09
+    },
+    "Tokyo": {
+      "monthlyHoursPerNetWage": 162.49,
+      "barberToCleaningRatio": 1.29,
+      "barberToQuickLunchRatio": 4.74,
+      "sitDownToQuickLunchRatio": 2.63,
+      "gpToBarberRatio": 1.22,
+      "localBeerToRetailBeerRatio": 2.55,
+      "pubBeerVsLocalBeer": 1.45,
+      "centralityGradient": 1.73,
+      "core1BrImpliedAreaRatio": 0.9,
+      "transitPassBreakeven": 40.62,
+      "iphoneUsdSanity": 1369.47,
+      "nikeUsdSanity": 102.8
+    },
+    "Rio": {
+      "monthlyHoursPerNetWage": 172.02,
+      "barberToCleaningRatio": 1.5,
+      "barberToQuickLunchRatio": 1.32,
+      "sitDownToQuickLunchRatio": 2.65,
+      "gpToBarberRatio": 2.44,
+      "localBeerToRetailBeerRatio": 2.37,
+      "pubBeerVsLocalBeer": 1.48,
+      "centralityGradient": 1.77,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 44,
+      "iphoneUsdSanity": 2112.5,
+      "nikeUsdSanity": 140.84
+    },
+    "Dubai": {
+      "monthlyHoursPerNetWage": 192.01,
+      "barberToCleaningRatio": 1.19,
+      "barberToQuickLunchRatio": 2.17,
+      "sitDownToQuickLunchRatio": 3.63,
+      "gpToBarberRatio": 5,
+      "localBeerToRetailBeerRatio": 4.55,
+      "pubBeerVsLocalBeer": 1.1,
+      "centralityGradient": 1.96,
+      "core1BrImpliedAreaRatio": 1.4,
+      "transitPassBreakeven": 46,
+      "iphoneUsdSanity": 1388.43,
+      "nikeUsdSanity": 176.72
+    },
+    "Shanghai": {
+      "monthlyHoursPerNetWage": 174.01,
+      "barberToCleaningRatio": 0.9,
+      "barberToQuickLunchRatio": 1.55,
+      "sitDownToQuickLunchRatio": 2.93,
+      "gpToBarberRatio": 7.78,
+      "localBeerToRetailBeerRatio": 2.92,
+      "pubBeerVsLocalBeer": 4.14,
+      "centralityGradient": 1.88,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 46.8,
+      "iphoneUsdSanity": 1499.1,
+      "nikeUsdSanity": 119.79
+    },
+    "Singapore": {
+      "monthlyHoursPerNetWage": 189.77,
+      "barberToCleaningRatio": 0.9,
+      "barberToQuickLunchRatio": 3.64,
+      "sitDownToQuickLunchRatio": 4.47,
+      "gpToBarberRatio": 2.07,
+      "localBeerToRetailBeerRatio": 1.24,
+      "pubBeerVsLocalBeer": 3.3,
+      "centralityGradient": 1.82,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 81.88,
+      "iphoneUsdSanity": 1469.81,
+      "nikeUsdSanity": 127.71
+    }
+  },
+  "categoryStats": {
+    "C01": {
+      "shortName": "Shelter (Space)",
+      "method": "BASKET",
+      "sigma": 0.043,
+      "rho": 1,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C02": {
+      "shortName": "Midscale Hotels",
+      "method": "BASKET",
+      "sigma": null,
+      "rho": null,
+      "obsCount": 7,
+      "policyExempt": false
+    },
+    "C03": {
+      "shortName": "Electricity",
+      "method": "BASKET",
+      "sigma": null,
+      "rho": null,
+      "obsCount": 7,
+      "policyExempt": false
+    },
+    "C04": {
+      "shortName": "Telecom Bundle",
+      "method": "BASKET",
+      "sigma": 0.332,
+      "rho": 0.679,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C05": {
+      "shortName": "Local Groceries",
+      "method": "BASKET",
+      "sigma": 0.345,
+      "rho": 0.446,
+      "obsCount": 28,
+      "policyExempt": false
+    },
+    "C06": {
+      "shortName": "Western Dairy",
+      "method": "BASKET",
+      "sigma": 0.166,
+      "rho": 0.857,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C07": {
+      "shortName": "Eating Out (Meals)",
+      "method": "BASKET",
+      "sigma": 0.137,
+      "rho": 0.833,
+      "obsCount": 21,
+      "policyExempt": false
+    },
+    "C08": {
+      "shortName": "Café Lattes",
+      "method": "BASKET",
+      "sigma": 0.127,
+      "rho": 0.643,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C09": {
+      "shortName": "Public Transit",
+      "method": "CPD",
+      "sigma": 0.162,
+      "rho": 0.857,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C10": {
+      "shortName": "Rideshare & Taxi",
+      "method": "BASKET",
+      "sigma": 0.256,
+      "rho": 0.786,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C11": {
+      "shortName": "Car & Fuel",
+      "method": "BASKET",
+      "sigma": 0.295,
+      "rho": 0.857,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C12": {
+      "shortName": "Mass Services (2A)",
+      "method": "CPD",
+      "sigma": 0.212,
+      "rho": 0.964,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C13": {
+      "shortName": "Skilled Trades (2B)",
+      "method": "BASKET",
+      "sigma": null,
+      "rho": null,
+      "obsCount": 7,
+      "policyExempt": false
+    },
+    "C14": {
+      "shortName": "Private Clinical",
+      "method": "BASKET",
+      "sigma": 0.407,
+      "rho": 0.643,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C15": {
+      "shortName": "Alcohol & Bars",
+      "method": "BASKET",
+      "sigma": 0.346,
+      "rho": 0.786,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C16": {
+      "shortName": "Gym & Cinema",
+      "method": "BASKET",
+      "sigma": 0.305,
+      "rho": 0.25,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C17": {
+      "shortName": "Streaming Media",
+      "method": "BASKET",
+      "sigma": 0.181,
+      "rho": 0.886,
+      "obsCount": 12,
+      "policyExempt": false
+    },
+    "C18": {
+      "shortName": "Global Tradables",
+      "method": "CPD",
+      "sigma": 0.134,
+      "rho": 0.264,
+      "obsCount": 20,
+      "policyExempt": true
+    },
+    "C14_CLINICAL_PAIR": {
+      "shortName": "Clinical Labor Pair (10A+10B)",
+      "method": "AUDIT_PAIR",
+      "sigma": 0.407,
+      "rho": 0.643,
+      "obsCount": 14,
+      "policyExempt": false
+    }
+  },
+  "diffsVsPreviousRun": [],
+  "freshnessReport": [
+    {
+      "city": "NYC",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "NYC",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "NYC",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "London",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "London",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "London",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Tokyo",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Tokyo",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Tokyo",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Rio",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Rio",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Rio",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Dubai",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Dubai",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Dubai",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Shanghai",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Shanghai",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Shanghai",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Singapore",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Singapore",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Singapore",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 0,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    }
+  ]
+}

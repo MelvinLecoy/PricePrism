@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "1.0.0",
+  "protocolVersion": "3.0.0",
+  "datasetVintageDate": "2026-12-10",
+  "fxSnapshot": {
+    "date": "2026-12-10",
+    "source": "Mid-market close (ECB / Fed H.10 / Xe composite)",
+    "baseCurrency": "USD"
+  },
+  "cities": {
+    "NYC": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) + 2026 Fed/NYS/NYC/FICA net tax model",
+      "primarySources": [
+        "MTA 2026 OMNY tariff schedule",
+        "Con Edison NYC electric tariff",
+        "ShopRite NYC online grocery shelf",
+        "Visible by Verizon / Verizon Fios",
+        "CityMD / NYC walk-in urgent care & Zocdoc self-pay",
+        "Google Maps NYC menus & TaskRabbit NYC"
+      ],
+      "documentedExceptions": []
+    },
+    "London": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "UK ONS ASHE Oct 2026 Provisional (Workplace median) + FY2026/27 HMRC PAYE/NI",
+      "primarySources": [
+        "TfL March 2026 fares & Zones 1-2 Travelcard",
+        "Ofgem Q4 2026 electricity cap (0% VAT)",
+        "Tesco UK online supermarket",
+        "Giffgaff / Hyperoptic broadband",
+        "Rightmove / ONS PIPR + Band C/D Council Tax",
+        "Google Maps London menus & PureGym"
+      ],
+      "documentedExceptions": []
+    },
+    "Tokyo": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "MHLW Basic Survey on Wage Structure 2025 (pub. Mar 2026) + FY2026 Japan income/resident/SI",
+      "primarySources": [
+        "Tokyo Metro & JR East Mar 2026 tariff schedules",
+        "TEPCO residential electricity tariff",
+        "MIC Retail Price Survey (Tokyo) / Aeon / Seiyu / Seijo Ishii",
+        "ahamo (Docomo) & NURO / SoftBank Hikari",
+        "Tokyo local clinic 100% self-pay JMA schedule (10A)",
+        "Google Maps Tokyo menus & Anytime Fitness Japan"
+      ],
+      "documentedExceptions": []
+    },
+    "Rio": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "IBGE PNAD Contínua 2026 RJ Metro formal/total worker earnings + 2026 INSS/IRPF",
+      "primarySources": [
+        "MetrôRio & SuperVia 2026 official tariffs",
+        "Light RJ residential electricity tariff + ICMS/PIS/COFINS",
+        "Zona Sul / Guanabara / Carrefour RJ fresh chilled retail",
+        "QuintoAndar / FipeZAP Rio + condomínio + IPTU",
+        "Smart Fit / Cinemark RJ / Uber BR / Dr. Consulta RJ"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate official retail stores in Brazil; left null for missing-safe CPD."
+        }
+      ]
+    },
+    "Dubai": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Dubai Statistics Center / UAE Ministry of Human Resources private-sector median (0% personal income tax)",
+      "primarySources": [
+        "RTA Dubai Metro Nol & Dubai Taxi official 2026 fares",
+        "DEWA slab tariff + fuel surcharge + 5% VAT & 5% housing fee",
+        "Carrefour UAE / Spinneys / Lulu online grocery",
+        "UAE Fuel Price Committee Dec 2026 Special 95 tariff",
+        "Virgin Mobile UAE / e& fiber / GymNation / Aster Clinic"
+      ],
+      "documentedExceptions": []
+    },
+    "Shanghai": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Shanghai Municipal Bureau of Statistics 2025-26 urban median wage + statutory Five Insurances + Housing Fund + IIT",
+      "primarySources": [
+        "Shanghai Metro official fare table & Maglev/Line 2 airport rail",
+        "State Grid Shanghai Tier-1/2 residential tariff",
+        "Dingdong Maicai / Hema / RT-Mart Shanghai fresh retail",
+        "Lianjia / Beike Shanghai inner-ring vs. outer-ring listings",
+        "Shanghai public Grade-A hospital self-pay clinic fee (10A) & Dianping community barbers (9A)",
+        "Shanghai Hu-pai license plate monthly auction average (8D)"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "12C_nflx",
+          "type": "APPROVED_NULL",
+          "reason": "Netflix does not officially operate in Mainland China; left null."
+        },
+        {
+          "anchor": "12C_spot",
+          "type": "APPROVED_NULL",
+          "reason": "Spotify does not officially operate in Mainland China; left null."
+        },
+        {
+          "anchor": "8D",
+          "type": "DUAL_REGIME",
+          "reason": "Primary pricesLocal includes Shanghai Hu-pai quota plate (~¥92,600); altPricesLocal stores ex-plate ICE/EV parity."
+        }
+      ]
+    },
+    "Singapore": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Singapore MOM Labour Force Advance Release 2025/26 resident full-time median less 20% employee CPF + IRAS income tax",
+      "primarySources": [
+        "PTC / SimplyGo Dec 2026 MRT/bus distance fare table & Adult Monthly Travel Pass",
+        "SP Group Q4 2026 regulated electricity tariff + 9% GST",
+        "NTUC FairPrice online supermarket (incl. 9% GST)",
+        "Simba Telecom 5G & MyRepublic / WhizComms fiber",
+        "URA / PropertyGuru condo & HDB rentals; LTA Dec 2026 Cat A COE (8D)",
+        "Hawker centres, kopitiam beers, neighborhood barbers, Polyclinic/CHAS private GP (10A)"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "8D",
+          "type": "POLICY_REGIME",
+          "reason": "Includes mandatory 10-year Category A COE (~S$98k) + ARF/OMV/GST required for legal urban car ownership."
+        }
+      ]
+    }
+  }
+}

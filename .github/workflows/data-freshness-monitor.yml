@@ -1,0 +1,50 @@
+name: Data Freshness & Consistency Monitor
+
+on:
+  schedule:
+    # Run on the 1st of every month at 08:00 UTC to monitor price staleness SLAs
+    - cron: '0 8 1 * *'
+  workflow_dispatch:
+
+jobs:
+  freshness-monitor:
+    name: Check City Price SLAs & Consistency Health
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Freshness SLA & Consistency Monitor
+        id: audit
+        run: |
+          npm run audit:data -- --check-freshness --verbose --write-report
+          node -e '
+            const fs = require("fs");
+            const r = JSON.parse(fs.readFileSync("data/audit/latest-audit-report.json", "utf8"));
+            const lines = [
+              "## PricePrism Monthly Data Health Report",
+              `- **Audit Date:** ${r.asOfDate}`,
+              `- **Dataset Vintage:** ${r.vintageDate}`,
+              `- **Status:** ${r.summary.status} (${r.summary.errors} errors, ${r.summary.warnings} warnings)`,
+              `- **Freshness:** ${r.summary.staleTiers} overdue tier buckets, ${r.summary.dueSoonTiers} due soon`,
+              "",
+              "| City | Tier | Last Refreshed | Age (days) | SLA (days) | Status |",
+              "|---|---|---|---:|---:|---|",
+              ...r.freshnessReport.map(f => `| ${f.city} | ${f.tier} | ${f.lastRefreshed} | ${f.ageDays} | ${f.maxStalenessDays} | ${f.status} |`)
+            ];
+            if (process.env.GITHUB_STEP_SUMMARY) {
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+            }
+            if (r.summary.staleTiers > 0) {
+              console.log("::warning::" + r.summary.staleTiers + " PricePrism city-tier buckets are overdue for periodic price refresh. Run the priceprism-data-pull skill.");
+            }
+          '

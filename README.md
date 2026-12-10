@@ -16,20 +16,31 @@ Every price is normalized **All-In Out-of-Door** (base + VAT/GST/sales tax + man
 - **Monthly Budget & Persona Weight Studio:** Compare identical physical monthly living costs against local median net pay (*Transit-First vs. Car-Owning*, *Rent vs. Ex-Rent*) and adjust 18 category sliders to re-rank cities live.
 - **Raw Data Ledger & Export:** Searchable/filterable 44-anchor table with one-click **CSV** and **JSON** export.
 
-## Local Development
+## Local Development & Data Governance
 
 ```bash
 npm ci
-npm run dev      # Start Vite dev server at http://127.0.0.1:5173
-npm test         # Run automated dataset & Multilateral CPD engine verification
-npm run build    # Type-check (tsc -b) and build production bundle to dist/
-npm run check    # Run full CI pipeline locally (npm test && npm run build)
+npm run dev            # Start Vite dev server at http://127.0.0.1:5173
+npm test               # Run automated dataset & Multilateral CPD engine verification
+npm run audit:data     # Run full consistency, provenance, Same-Person, sigma/rho & drift audit
+npm run data:record-run -- --label "2027-03-refresh" --notes "Summary of refresh"
+npm run build          # Type-check (tsc -b) and build production bundle to dist/
+npm run check          # Full CI gate: npm test && npm run audit:data && npm run build
 ```
+
+## Data Consistency, Provenance & Refresh Governance
+
+Every city addition and periodic price refresh is governed by a 4-pillar system built directly into the repository:
+
+1. **Agent Rules & Collection SOP:** Always-on governance constitution in `AGENTS.md` + reusable 7-stage collection & refresh skill in `.agents/skills/priceprism-data-pull/SKILL.md` and `references/spd-protocol.md`.
+2. **Canonical Protocol & Provenance Ledger:** Machine-readable 44-SPD rules, volatility SLAs, and diagnostic bands in `data/protocol/spd-catalog.v3.json`, paired with city-level primary source provenance and approved exceptions in `data/provenance/ledger.json`.
+3. **Immutable Run History & Drift Tracking:** Every verified pull is permanently recorded under `data/runs/YYYY-MM-DD_<label>.json` with exact before/after diffs, live `σ`/`ρ` category consistency scores, and Same-Person behavioral ratios via `npm run data:record-run`.
+4. **Automated CI & Freshness Monitoring:** `.github/workflows/ci.yml` + `vercel.json` enforce `npm run check` before any merge or production deploy, and `.github/workflows/data-freshness-monitor.yml` checks volatility SLAs (90d high-volatility / 180d tariffs & services / 270d structural) every month.
 
 ## Automated CI/CD & Vercel Deployment
 
-- **GitHub Actions CI** (`.github/workflows/ci.yml`): Runs `npm ci`, `npm test` (validating all city schemas, CPD regressions, structural ratios, persona weights, and benchmark locks), and `npm run build` on every push and pull request to `main`.
-- **Vercel Zero-Config Deployment** (`vercel.json`): Configured for Vite (`npm run check` -> `dist/`) with immutable asset caching, SPA rewrites, and security headers. Connect this GitHub repository in Vercel to automatically build preview URLs for PRs and deploy `main` to production on every push.
+- **GitHub Actions CI** (`.github/workflows/ci.yml`): Runs `npm ci`, `npm test`, `npm run audit:data`, and `npm run build` on every push and pull request to `main`.
+- **Vercel Zero-Config Deployment** (`vercel.json`): Live at https://priceprism.vercel.app — executes `npm run check` before publishing `dist/` with immutable asset caching, SPA rewrites, and security headers.
 
 ## Architecture
 

@@ -1,0 +1,23 @@
+{
+  "runId": "YYYY-MM-DD_descriptive-slug",
+  "recordedAt": "YYYY-MM-DDTHH:MM:SSZ",
+  "vintageDate": "YYYY-MM-DD",
+  "protocolVersion": "3.0.0",
+  "runType": "periodic_refresh | city_onboarding | methodology_audit",
+  "citiesTouched": [],
+  "notes": "Describe which cities/tiers were collected or refreshed, key policy shifts observed, and justification for any >15% local-currency price moves.",
+  "auditSummary": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0
+  },
+  "diffsVsPreviousRun": [],
+  "categoryStats": {},
+  "samePersonMatrix": {},
+  "snapshot": {
+    "fxPerUsd": {},
+    "netHourlyWageLocal": {},
+    "netMonthlyWageLocal": {},
+    "pricesLocal": {}
+  }
+}

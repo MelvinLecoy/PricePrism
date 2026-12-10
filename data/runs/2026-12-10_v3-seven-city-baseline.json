@@ -1,0 +1,712 @@
+{
+  "runId": "2026-12-10_v3-seven-city-baseline",
+  "recordedAt": "2026-12-10T15:21:13.956Z",
+  "vintageDate": "2026-12-10",
+  "protocolVersion": "3.0.0",
+  "runType": "city_onboarding",
+  "previousRunFile": null,
+  "citiesTouched": [
+    "NYC",
+    "London",
+    "Tokyo",
+    "Rio",
+    "Dubai",
+    "Shanghai",
+    "Singapore"
+  ],
+  "notes": "Initial v3.0 7-city verified Dec 2026 baseline (NYC, London, Tokyo, Rio, Dubai, Shanghai, Singapore) after Same-Person vertical audit and empirical sigma/rho category perfection.",
+  "auditSummary": {
+    "status": "PASS",
+    "citiesAudited": 7,
+    "anchorsAudited": 44,
+    "categoriesAudited": 18,
+    "errors": 0,
+    "warnings": 0,
+    "diffsDetected": 0,
+    "staleTiers": 0,
+    "dueSoonTiers": 0
+  },
+  "warnings": [],
+  "diffsVsPreviousRun": [],
+  "categoryStats": {
+    "C01": {
+      "shortName": "Shelter (Space)",
+      "method": "BASKET",
+      "sigma": 0.043,
+      "rho": 1,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C02": {
+      "shortName": "Midscale Hotels",
+      "method": "BASKET",
+      "sigma": null,
+      "rho": null,
+      "obsCount": 7,
+      "policyExempt": false
+    },
+    "C03": {
+      "shortName": "Electricity",
+      "method": "BASKET",
+      "sigma": null,
+      "rho": null,
+      "obsCount": 7,
+      "policyExempt": false
+    },
+    "C04": {
+      "shortName": "Telecom Bundle",
+      "method": "BASKET",
+      "sigma": 0.332,
+      "rho": 0.679,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C05": {
+      "shortName": "Local Groceries",
+      "method": "BASKET",
+      "sigma": 0.345,
+      "rho": 0.446,
+      "obsCount": 28,
+      "policyExempt": false
+    },
+    "C06": {
+      "shortName": "Western Dairy",
+      "method": "BASKET",
+      "sigma": 0.166,
+      "rho": 0.857,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C07": {
+      "shortName": "Eating Out (Meals)",
+      "method": "BASKET",
+      "sigma": 0.137,
+      "rho": 0.833,
+      "obsCount": 21,
+      "policyExempt": false
+    },
+    "C08": {
+      "shortName": "Café Lattes",
+      "method": "BASKET",
+      "sigma": 0.127,
+      "rho": 0.643,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C09": {
+      "shortName": "Public Transit",
+      "method": "CPD",
+      "sigma": 0.162,
+      "rho": 0.857,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C10": {
+      "shortName": "Rideshare & Taxi",
+      "method": "BASKET",
+      "sigma": 0.256,
+      "rho": 0.786,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C11": {
+      "shortName": "Car & Fuel",
+      "method": "BASKET",
+      "sigma": 0.295,
+      "rho": 0.857,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C12": {
+      "shortName": "Mass Services (2A)",
+      "method": "CPD",
+      "sigma": 0.212,
+      "rho": 0.964,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C13": {
+      "shortName": "Skilled Trades (2B)",
+      "method": "BASKET",
+      "sigma": null,
+      "rho": null,
+      "obsCount": 7,
+      "policyExempt": false
+    },
+    "C14": {
+      "shortName": "Private Clinical",
+      "method": "BASKET",
+      "sigma": 0.407,
+      "rho": 0.643,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C15": {
+      "shortName": "Alcohol & Bars",
+      "method": "BASKET",
+      "sigma": 0.346,
+      "rho": 0.786,
+      "obsCount": 14,
+      "policyExempt": false
+    },
+    "C16": {
+      "shortName": "Gym & Cinema",
+      "method": "BASKET",
+      "sigma": 0.305,
+      "rho": 0.25,
+      "obsCount": 14,
+      "policyExempt": true
+    },
+    "C17": {
+      "shortName": "Streaming Media",
+      "method": "BASKET",
+      "sigma": 0.181,
+      "rho": 0.886,
+      "obsCount": 12,
+      "policyExempt": false
+    },
+    "C18": {
+      "shortName": "Global Tradables",
+      "method": "CPD",
+      "sigma": 0.134,
+      "rho": 0.264,
+      "obsCount": 20,
+      "policyExempt": true
+    },
+    "C14_CLINICAL_PAIR": {
+      "shortName": "Clinical Labor Pair (10A+10B)",
+      "method": "AUDIT_PAIR",
+      "sigma": 0.407,
+      "rho": 0.643,
+      "obsCount": 14,
+      "policyExempt": false
+    }
+  },
+  "samePersonMatrix": {
+    "NYC": {
+      "monthlyHoursPerNetWage": 173.37,
+      "barberToCleaningRatio": 0.67,
+      "barberToQuickLunchRatio": 3.64,
+      "sitDownToQuickLunchRatio": 2.88,
+      "gpToBarberRatio": 5.74,
+      "localBeerToRetailBeerRatio": 4.07,
+      "pubBeerVsLocalBeer": 1,
+      "centralityGradient": 1.94,
+      "core1BrImpliedAreaRatio": 1.08,
+      "transitPassBreakeven": 50.56,
+      "iphoneUsdSanity": 1305.41,
+      "nikeUsdSanity": 125.21
+    },
+    "London": {
+      "monthlyHoursPerNetWage": 162.49,
+      "barberToCleaningRatio": 1.47,
+      "barberToQuickLunchRatio": 2.95,
+      "sitDownToQuickLunchRatio": 2.31,
+      "gpToBarberRatio": 3.18,
+      "localBeerToRetailBeerRatio": 5.23,
+      "pubBeerVsLocalBeer": 1,
+      "centralityGradient": 1.67,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 51.25,
+      "iphoneUsdSanity": 1570.69,
+      "nikeUsdSanity": 144.09
+    },
+    "Tokyo": {
+      "monthlyHoursPerNetWage": 162.49,
+      "barberToCleaningRatio": 1.29,
+      "barberToQuickLunchRatio": 4.74,
+      "sitDownToQuickLunchRatio": 2.63,
+      "gpToBarberRatio": 1.22,
+      "localBeerToRetailBeerRatio": 2.55,
+      "pubBeerVsLocalBeer": 1.45,
+      "centralityGradient": 1.73,
+      "core1BrImpliedAreaRatio": 0.9,
+      "transitPassBreakeven": 40.62,
+      "iphoneUsdSanity": 1369.47,
+      "nikeUsdSanity": 102.8
+    },
+    "Rio": {
+      "monthlyHoursPerNetWage": 172.02,
+      "barberToCleaningRatio": 1.5,
+      "barberToQuickLunchRatio": 1.32,
+      "sitDownToQuickLunchRatio": 2.65,
+      "gpToBarberRatio": 2.44,
+      "localBeerToRetailBeerRatio": 2.37,
+      "pubBeerVsLocalBeer": 1.48,
+      "centralityGradient": 1.77,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 44,
+      "iphoneUsdSanity": 2112.5,
+      "nikeUsdSanity": 140.84
+    },
+    "Dubai": {
+      "monthlyHoursPerNetWage": 192.01,
+      "barberToCleaningRatio": 1.19,
+      "barberToQuickLunchRatio": 2.17,
+      "sitDownToQuickLunchRatio": 3.63,
+      "gpToBarberRatio": 5,
+      "localBeerToRetailBeerRatio": 4.55,
+      "pubBeerVsLocalBeer": 1.1,
+      "centralityGradient": 1.96,
+      "core1BrImpliedAreaRatio": 1.4,
+      "transitPassBreakeven": 46,
+      "iphoneUsdSanity": 1388.43,
+      "nikeUsdSanity": 176.72
+    },
+    "Shanghai": {
+      "monthlyHoursPerNetWage": 174.01,
+      "barberToCleaningRatio": 0.9,
+      "barberToQuickLunchRatio": 1.55,
+      "sitDownToQuickLunchRatio": 2.93,
+      "gpToBarberRatio": 7.78,
+      "localBeerToRetailBeerRatio": 2.92,
+      "pubBeerVsLocalBeer": 4.14,
+      "centralityGradient": 1.88,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 46.8,
+      "iphoneUsdSanity": 1499.1,
+      "nikeUsdSanity": 119.79
+    },
+    "Singapore": {
+      "monthlyHoursPerNetWage": 189.77,
+      "barberToCleaningRatio": 0.9,
+      "barberToQuickLunchRatio": 3.64,
+      "sitDownToQuickLunchRatio": 4.47,
+      "gpToBarberRatio": 2.07,
+      "localBeerToRetailBeerRatio": 1.24,
+      "pubBeerVsLocalBeer": 3.3,
+      "centralityGradient": 1.82,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 81.88,
+      "iphoneUsdSanity": 1469.81,
+      "nikeUsdSanity": 127.71
+    }
+  },
+  "snapshot": {
+    "fxPerUsd": {
+      "NYC": 1,
+      "London": 0.7633587786259541,
+      "Tokyo": 160.5,
+      "Rio": 5.68,
+      "Dubai": 3.6725,
+      "Shanghai": 6.67,
+      "Singapore": 1.292
+    },
+    "netHourlyWageLocal": {
+      "NYC": 22.53,
+      "London": 21.22,
+      "Tokyo": 2202,
+      "Rio": 14.19,
+      "Dubai": 52.08,
+      "Shanghai": 45.9,
+      "Singapore": 21.6
+    },
+    "netMonthlyWageLocal": {
+      "NYC": 3906,
+      "London": 3448,
+      "Tokyo": 357800,
+      "Rio": 2441,
+      "Dubai": 10000,
+      "Shanghai": 7987,
+      "Singapore": 4099
+    },
+    "pricesLocal": {
+      "1A_unit": {
+        "NYC": 4400,
+        "London": 2303,
+        "Tokyo": 225000,
+        "Rio": 4780,
+        "Dubai": 9625,
+        "Shanghai": 6500,
+        "Singapore": 3800
+      },
+      "1A_sqm": {
+        "NYC": 81.66,
+        "London": 46.06,
+        "Tokyo": 5000,
+        "Rio": 95.6,
+        "Dubai": 137.5,
+        "Shanghai": 130,
+        "Singapore": 76
+      },
+      "1B_unit": {
+        "NYC": 3450,
+        "London": 2072,
+        "Tokyo": 195000,
+        "Rio": 4060,
+        "Dubai": 7700,
+        "Shanghai": 5400,
+        "Singapore": 2800
+      },
+      "1B_sqm": {
+        "NYC": 42.2,
+        "London": 27.63,
+        "Tokyo": 2889,
+        "Rio": 54.13,
+        "Dubai": 70,
+        "Shanghai": 69.23,
+        "Singapore": 41.79
+      },
+      "2A": {
+        "NYC": 273.16,
+        "London": 145,
+        "Tokyo": 24200,
+        "Rio": 480,
+        "Dubai": 531,
+        "Shanghai": 600,
+        "Singapore": 245.8
+      },
+      "2B_rail": {
+        "NYC": 11.75,
+        "London": 5.9,
+        "Tokyo": 536,
+        "Rio": 12.9,
+        "Dubai": 5,
+        "Shanghai": 10,
+        "Singapore": 2.24
+      },
+      "2B_taxi": {
+        "NYC": 94.54,
+        "London": 95,
+        "Tokyo": 9400,
+        "Rio": 123,
+        "Dubai": 70,
+        "Shanghai": 175,
+        "Singapore": 27.34
+      },
+      "3A": {
+        "NYC": 0.397,
+        "London": 0.318,
+        "Tokyo": 37.39,
+        "Rio": 1.24,
+        "Dubai": 0.3045,
+        "Shanghai": 0.524,
+        "Singapore": 0.3116
+      },
+      "3B": {
+        "NYC": 35,
+        "London": 12,
+        "Tokyo": 2970,
+        "Rio": 59.9,
+        "Dubai": 195,
+        "Shanghai": 99,
+        "Singapore": 10.8
+      },
+      "3C": {
+        "NYC": 49.99,
+        "London": 27,
+        "Tokyo": 4400,
+        "Rio": 99.9,
+        "Dubai": 408.45,
+        "Shanghai": 80,
+        "Singapore": 39.9
+      },
+      "4A": {
+        "NYC": 2.49,
+        "London": 3.15,
+        "Tokyo": 389,
+        "Rio": 12.99,
+        "Dubai": 9.25,
+        "Shanghai": 15.12,
+        "Singapore": 3.42
+      },
+      "4B": {
+        "NYC": 7.69,
+        "London": 7,
+        "Tokyo": 1190,
+        "Rio": 17.98,
+        "Dubai": 51.99,
+        "Shanghai": 25,
+        "Singapore": 15
+      },
+      "4C": {
+        "NYC": 2.52,
+        "London": 1.25,
+        "Tokyo": 698,
+        "Rio": 6.8,
+        "Dubai": 11.29,
+        "Shanghai": 7.5,
+        "Singapore": 3.02
+      },
+      "4D": {
+        "NYC": 1.52,
+        "London": 0.9,
+        "Tokyo": 360,
+        "Rio": 8.5,
+        "Dubai": 5.5,
+        "Shanghai": 9.9,
+        "Singapore": 3.95
+      },
+      "5A": {
+        "NYC": 1.69,
+        "London": 1.14,
+        "Tokyo": 262,
+        "Rio": 6.29,
+        "Dubai": 6.99,
+        "Shanghai": 19.47,
+        "Singapore": 3.89
+      },
+      "5B": {
+        "NYC": 5.49,
+        "London": 4,
+        "Tokyo": 1640,
+        "Rio": 23.5,
+        "Dubai": 27.99,
+        "Shanghai": 99.75,
+        "Singapore": 14.26
+      },
+      "5C": {
+        "NYC": 3.21,
+        "London": 2.19,
+        "Tokyo": 240,
+        "Rio": 9.99,
+        "Dubai": 6,
+        "Shanghai": 5.8,
+        "Singapore": 2.65
+      },
+      "6A": {
+        "NYC": 11.98,
+        "London": 9.5,
+        "Tokyo": 950,
+        "Rio": 34,
+        "Dubai": 23,
+        "Shanghai": 29,
+        "Singapore": 5.5
+      },
+      "6B": {
+        "NYC": 12.76,
+        "London": 8.29,
+        "Tokyo": 840,
+        "Rio": 39.9,
+        "Dubai": 30,
+        "Shanghai": 32,
+        "Singapore": 9.5
+      },
+      "6C": {
+        "NYC": 34.47,
+        "London": 21.94,
+        "Tokyo": 2500,
+        "Rio": 90.2,
+        "Dubai": 83.6,
+        "Shanghai": 85,
+        "Singapore": 24.58
+      },
+      "6D_sbux": {
+        "NYC": 5.17,
+        "London": 4.65,
+        "Tokyo": 515,
+        "Rio": 20.9,
+        "Dubai": 19,
+        "Shanghai": 33,
+        "Singapore": 7.1
+      },
+      "6D_indie": {
+        "NYC": 6.99,
+        "London": 4.25,
+        "Tokyo": 680,
+        "Rio": 19,
+        "Dubai": 26,
+        "Shanghai": 34,
+        "Singapore": 7.79
+      },
+      "7A": {
+        "NYC": 3,
+        "London": 3.35,
+        "Tokyo": 178,
+        "Rio": 7.9,
+        "Dubai": 5,
+        "Shanghai": 4,
+        "Singapore": 1.49
+      },
+      "7B": {
+        "NYC": 151.67,
+        "London": 171.7,
+        "Tokyo": 7230,
+        "Rio": 347.6,
+        "Dubai": 230,
+        "Shanghai": 187.2,
+        "Singapore": 122
+      },
+      "8A": {
+        "NYC": 41.38,
+        "London": 19,
+        "Tokyo": 5200,
+        "Rio": 26,
+        "Dubai": 35,
+        "Shanghai": 36,
+        "Singapore": 17.75
+      },
+      "8B": {
+        "NYC": 35.48,
+        "London": 33,
+        "Tokyo": 4700,
+        "Rio": 48.5,
+        "Dubai": 31,
+        "Shanghai": 39,
+        "Singapore": 13.25
+      },
+      "8C": {
+        "NYC": 0.94,
+        "London": 1.58,
+        "Tokyo": 172.1,
+        "Rio": 6.5,
+        "Dubai": 3.16,
+        "Shanghai": 8.49,
+        "Singapore": 3.56
+      },
+      "8D": {
+        "NYC": 26959,
+        "London": 30845,
+        "Tokyo": 2580000,
+        "Rio": 178302,
+        "Dubai": 77370,
+        "Shanghai": 189074,
+        "Singapore": 203888
+      },
+      "9A": {
+        "NYC": 43.58,
+        "London": 28,
+        "Tokyo": 4500,
+        "Rio": 45,
+        "Dubai": 50,
+        "Shanghai": 45,
+        "Singapore": 20
+      },
+      "9B": {
+        "NYC": 65,
+        "London": 19,
+        "Tokyo": 3500,
+        "Rio": 30,
+        "Dubai": 42,
+        "Shanghai": 50,
+        "Singapore": 22.3
+      },
+      "9C": {
+        "NYC": 244.97,
+        "London": 110,
+        "Tokyo": 10000,
+        "Rio": 160,
+        "Dubai": 157.5,
+        "Shanghai": 150,
+        "Singapore": 119.9
+      },
+      "10A": {
+        "NYC": 250,
+        "London": 89,
+        "Tokyo": 5500,
+        "Rio": 110,
+        "Dubai": 250,
+        "Shanghai": 350,
+        "Singapore": 41.42
+      },
+      "10B": {
+        "NYC": 325,
+        "London": 225,
+        "Tokyo": 10000,
+        "Rio": 180,
+        "Dubai": 350,
+        "Shanghai": 200,
+        "Singapore": 147.15
+      },
+      "10C": {
+        "NYC": 3.74,
+        "London": 0.44,
+        "Tokyo": 1235,
+        "Rio": 8.9,
+        "Dubai": 7.1,
+        "Shanghai": 5,
+        "Singapore": 5.5
+      },
+      "11A": {
+        "NYC": 2.63,
+        "London": 1.29,
+        "Tokyo": 255,
+        "Rio": 5.8,
+        "Dubai": 11,
+        "Shanghai": 4.8,
+        "Singapore": 4.84
+      },
+      "11B_local": {
+        "NYC": 10.71,
+        "London": 6.75,
+        "Tokyo": 650,
+        "Rio": 13.75,
+        "Dubai": 50,
+        "Shanghai": 14,
+        "Singapore": 6
+      },
+      "11B_pub": {
+        "NYC": 10.71,
+        "London": 6.75,
+        "Tokyo": 940,
+        "Rio": 20.35,
+        "Dubai": 55,
+        "Shanghai": 58,
+        "Singapore": 19.78
+      },
+      "12A": {
+        "NYC": 36.58,
+        "London": 34.99,
+        "Tokyo": 8800,
+        "Rio": 168.23,
+        "Dubai": 219,
+        "Shanghai": 189,
+        "Singapore": 105
+      },
+      "12B": {
+        "NYC": 20.99,
+        "London": 13.5,
+        "Tokyo": 2200,
+        "Rio": 44,
+        "Dubai": 45,
+        "Shanghai": 52,
+        "Singapore": 15.75
+      },
+      "12C_nflx": {
+        "NYC": 19.99,
+        "London": 13.99,
+        "Tokyo": 1790,
+        "Rio": 51.9,
+        "Dubai": 49,
+        "Shanghai": null,
+        "Singapore": 22.98
+      },
+      "12C_spot": {
+        "NYC": 12.99,
+        "London": 12.99,
+        "Tokyo": 1080,
+        "Rio": 23.9,
+        "Dubai": 23.99,
+        "Shanghai": null,
+        "Singapore": 11.98
+      },
+      "13A": {
+        "NYC": 1305.41,
+        "London": 1199,
+        "Tokyo": 219800,
+        "Rio": 11999,
+        "Dubai": 5099,
+        "Shanghai": 9999,
+        "Singapore": 1899
+      },
+      "13B": {
+        "NYC": 125.21,
+        "London": 109.99,
+        "Tokyo": 16500,
+        "Rio": 799.99,
+        "Dubai": 649,
+        "Shanghai": 799,
+        "Singapore": 165
+      },
+      "13C": {
+        "NYC": 86.01,
+        "London": 55,
+        "Tokyo": 8999,
+        "Rio": null,
+        "Dubai": 295,
+        "Shanghai": 399,
+        "Singapore": 89
+      }
+    }
+  }
+}
