@@ -240,7 +240,7 @@ export function App() {
       <footer className="mt-10 border-t border-[#E6E3DC] bg-white py-6 text-xs text-[#6B7280]">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-2 px-4 sm:flex-row sm:px-6">
           <div>
-            <strong>PricePrism v3.0 Prototype</strong> · 7 Audited Cities · 44 Standardized SPD Anchors · 18
+            <strong>PricePrism v3.0</strong> · {CITIES.length} Audited Cities · 44 Standardized SPD Anchors · 18
             Consistency-Verified Categories (Hybrid Cash Basket + Multilateral CPD Engine).
           </div>
           <div>

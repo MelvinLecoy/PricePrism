@@ -608,6 +608,150 @@
         "CUF / Lusíadas / WOO / Digi PT / Toyota PT / Apple PT / IKEA PT"
       ],
       "documentedExceptions": []
+    },
+    "Beijing": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Beijing MBS & HRSS (2025 full-caliber avg ¥12,116/mo × 0.78 median less 20.5%+¥3 SS/10% HF + 3% IIT; 174h/mo)",
+      "primarySources": [
+        "Beijing Subway / BJSUBWAY & Yikatong 2026 cumulative discount schedule",
+        "State Grid Beijing 2026 Tier 1–2 residential tariff (¥0.4903/kWh at 250 kWh/mo)",
+        "Hema Fresh, JD Supermarket, Yonghui & NDRC Nov 26 / Dec 10, 2026 95# fuel ceiling (¥8.54/L)",
+        "Lianjia / Beike 2026 rents (wuyefei & heating landlord-paid) & DiDi/beijing.gov.cn taxi tariffs",
+        "FAW Toyota 4S dealer OTR, Grade-A Texu outpatient schedules, Apple/Nike/IKEA China"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "12C_nflx",
+          "type": "APPROVED_NULL",
+          "reason": "Netflix does not operate in Mainland China; left null (Shanghai parity)."
+        },
+        {
+          "anchor": "12C_spot",
+          "type": "APPROVED_NULL",
+          "reason": "Spotify does not operate in Mainland China; left null (Shanghai parity)."
+        }
+      ]
+    },
+    "Chongqing": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Chongqing MBS & HRSS (2025 full-caliber avg ¥7,588/mo × 0.78 median less 17.5%+¥5 SS/7% HF + ¥0 IIT; 174h/mo)",
+      "primarySources": [
+        "Chongqing Rail Transit (CRT) & Yuchangxing 2026 monthly cumulative fare schedule",
+        "State Grid Chongqing 2026 Tier 1–2 residential tariff (¥0.5300/kWh at 250 kWh/mo)",
+        "Yonghui, Hema Chongqing, Chongqing DRC monitor & NDRC Dec 10, 2026 95# fuel ceiling (¥8.53/L)",
+        "Beike / CREPRICE 2026 rents & Chongqing DRC taxi / DiDi Express tariffs",
+        "FAW Toyota 4S dealer OTR, CQMU First Affiliated Texu schedules, Apple/Nike/IKEA China"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "12C_nflx",
+          "type": "APPROVED_NULL",
+          "reason": "Netflix does not operate in Mainland China; left null (Shanghai parity)."
+        },
+        {
+          "anchor": "12C_spot",
+          "type": "APPROVED_NULL",
+          "reason": "Spotify does not operate in Mainland China; left null (Shanghai parity)."
+        }
+      ]
+    },
+    "HongKong": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "HK C&SD General Household Survey Q3 2026 median excl. FDH (HK$23,000/mo, 43h/wk) less 5% MPF & FY26/27 Salaries Tax",
+      "primarySources": [
+        "MTR Corporation 2026 domestic Octopus & post-Jun 2025 Airport Express (HK$120) tariffs",
+        "CLP Power Dec 2026 residential tariff (HK$1.46/kWh at 250 kWh/mo)",
+        "PARKnSHOP, Wellcome & HK Consumer Council Oil Price Watch (Dec 2026 HK$34.72/L)",
+        "RVD & Centaline/Midland 2026 saleable-area rents; Transport Dept red urban taxi formula",
+        "Crown Motors Toyota HK (FRT-incl.), QB House, Lazy, Hospital Authority, Apple/Nike/IKEA HK"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "8D",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Corolla Sedan discontinued in HK; entry Corolla-series SKU is Crown Motors Corolla Cross 2.0L Petrol Luxury (FRT-inclusive)."
+        }
+      ]
+    },
+    "Taipei": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "DGBAS Nov 30, 2026 FY2025 Taipei City FT domestic median (NT$756k/yr) less 2026 Labor Ins., 1.551% NHI & 5% IIT (173.3h/mo)",
+      "primarySources": [
+        "Taipei Metro (TRTC), Taoyuan Metro & TPASS 1200 official 2026 schedules",
+        "Taipower Residential Non-TOU 250 kWh/mo weighted avg (NT$2.08/kWh; frozen Apr & Oct 2026)",
+        "PX Mart, Carrefour TW, CPC Taiwan Dec 2026 95 unleaded (NT$32.70/L)",
+        "591 Housing & MOI H1 2026 rental stats; Taipei DOT taxi & Uber TW tariffs",
+        "Hotai Motor Corolla Altis 1.8 OTR, Chunghwa Telecom HiNet, Fitness Factory, Apple/Nike/IKEA TW"
+      ],
+      "documentedExceptions": []
+    },
+    "KualaLumpur": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "DOSM Formal Sector W.P. KL Q2/Jun 2026 median (RM 4,245/mo) less 11% EPF, SOCSO/EIS & YA2026 LHDN tax (182h/mo)",
+      "primarySources": [
+        "Prasarana / RapidKL (My50 RM 50/mo) & ERL KLIA Ekspres Dec 2026 official tariffs",
+        "TNB Peninsular Malaysia RP4 Tariff A w/ EEI rebate (RM 0.1993/kWh at 250 kWh/mo)",
+        "Lotus’s MY, Jaya Grocer & MoF Dec 10–16, 2026 BUDI95 RON95 petrol (RM 1.99/L)",
+        "PropertyGuru MY / iProperty 2026 rents; APAD budget taxi & Grab KL tariffs",
+        "UMW Toyota Corolla 1.8G OTR, CelcomDigi/TIME Fibre, Maideasy, MOH/MMA, Apple/Nike/IKEA MY"
+      ],
+      "documentedExceptions": []
+    },
+    "Jakarta": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "BPS Sakernas Aug 2026 DKI Jakarta net employee earnings (Rp 5,910,000/mo, already net of BPJS & PPh 21; 173h/mo per PP 35/2021)",
+      "primarySources": [
+        "PT MRT Jakarta (44-ride commuter model) & KAI Bandara CGK Executive Rail 2026 tariffs",
+        "PT PLN 2026 frozen R-1 1,300/2,200 VA tariff + 2.4% DKI PBJT-TL (Rp 1,479.37/kWh)",
+        "Super Indo, KlikIndomaret, GrandLucky & Pertamina Dec 2026 Pertamax 92 (Rp 15,950/L)",
+        "Rumah123 / Jendela360 2026 rents (incl. IPL); Blue Bird 2026 meter & Grab/GoCar tariffs",
+        "Toyota-Astra Motor Corolla Altis OTR, Biznet Home, Sejasa, RS Hermina/Audy Dental, iBox/Nike/IKEA ID"
+      ],
+      "documentedExceptions": []
     }
-  }
+  },
+  "lastUpdated": "2026-12-10",
+  "fxSnapshotDate": "2026-12-10"
 }

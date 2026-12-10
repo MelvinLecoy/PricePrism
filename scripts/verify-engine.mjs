@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 25, 'Expected at least 25 benchmark cities (Wave 1 + Wave 2 + Wave 3)');
+    assert.ok(data.CITIES.length >= 31, 'Expected at least 31 benchmark cities (Waves 1–4)');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
@@ -68,7 +68,7 @@ try {
         assert.ok(comp, `Missing computed category ${cat.id}`);
         assert.ok(Number.isFinite(comp.hiLoRatio) && comp.hiLoRatio >= 1, `Invalid hiLoRatio for ${cat.id}`);
 
-        const noGlobalStreamingCities = new Set(['Shanghai', 'Moscow', 'StPetersburg']);
+        const noGlobalStreamingCities = new Set(['Shanghai', 'Moscow', 'StPetersburg', 'Beijing', 'Chongqing']);
         for (const city of data.CITIES) {
           const idx = comp.index[city.id];
           if (cat.id === 'C17' && noGlobalStreamingCities.has(city.id)) {
@@ -129,6 +129,12 @@ try {
       baseBudgets.Singapore.totalCarUsd - baseBudgets.Singapore.totalTransitUsd > 1400,
       'Singapore COE car jump must exceed $1,400/mo'
     );
+    assert.equal(baseCats.C01.lowestCity, 'Chongqing', 'Chongqing must rank lowest in Shelter (C01) across 31 cities');
+    assert.equal(baseCats.C03.lowestCity, 'KualaLumpur', 'Kuala Lumpur must rank lowest in Electricity (C03) via TNB RP4 EEI rebate');
+    assert.ok(baseBudgets.Chongqing.totalTransitUsd < 650, 'Chongqing total monthly living cost must sit below $650/mo');
+    assert.ok(baseBudgets.Jakarta.exRentTransitUsd < 330, 'Jakarta ex-rent monthly living cost must lead lowest (<$330/mo)');
+    assert.ok(baseBudgets.Taipei.transitPctOfPay < 92, 'Taipei must sit below 92% of local median net pay');
+    assert.ok(baseBudgets.HongKong.totalTransitUsd > 3800 && baseBudgets.HongKong.exRentTransitUsd < 800, 'Hong Kong shelter-vs-ex-rent wedge sanity check');
 
     // 4. CSV export integrity
     const csv = engine.buildCsvExport(defaultSettings);

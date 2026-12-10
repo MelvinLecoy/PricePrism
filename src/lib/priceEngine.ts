@@ -42,6 +42,10 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   CAD: { symbol: 'C$', perUsd: 1.431, decimals: 2 },
   HUF: { symbol: 'Ft ', perUsd: 338.24, decimals: 0 },
   RON: { symbol: 'RON ', perUsd: 4.9235, decimals: 2 },
+  HKD: { symbol: 'HK$', perUsd: 7.832, decimals: 2 },
+  TWD: { symbol: 'NT$', perUsd: 33.03, decimals: 0 },
+  MYR: { symbol: 'RM ', perUsd: 4.145, decimals: 2 },
+  IDR: { symbol: 'Rp ', perUsd: 18388, decimals: 0 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);
@@ -72,6 +76,10 @@ export function usdToCurrency(usdAmount: number | null, currency: CurrencyCode):
 export function formatMoney(amount: number | null, currency: CurrencyCode, compact = false): string {
   if (amount === null || Number.isNaN(amount)) return 'N/A';
   const meta = CURRENCY_META[currency];
+  if (compact && Math.abs(amount) >= 1_000_000) {
+    const m = amount / 1_000_000;
+    return `${meta.symbol}${m.toFixed(m >= 100 ? 0 : m >= 10 ? 1 : 2)}M`;
+  }
   if (compact && Math.abs(amount) >= 10000) {
     const k = amount / 1000;
     return `${meta.symbol}${k.toFixed(k >= 100 ? 0 : 1)}k`;
