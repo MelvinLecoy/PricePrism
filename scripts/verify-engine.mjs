@@ -1,0 +1,134 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootDir = path.resolve(__dirname, '..');
+const tmpBundle = path.join(os.tmpdir(), `priceprism-engine-test-${process.pid}.mjs`);
+
+// Resolve esbuild binary from local node_modules (works cleanly on macOS, Linux CI, Windows)
+const esbuildPkgPath = path.join(rootDir, 'node_modules', 'esbuild', 'lib', 'main.js');
+const { buildSync } = await import(pathToFileURL(esbuildPkgPath).href);
+
+try {
+  buildSync({
+    entryPoints: [path.join(rootDir, 'src', 'lib', 'priceEngine.ts')],
+    bundle: true,
+    format: 'esm',
+    platform: 'node',
+    outfile: tmpBundle,
+  });
+
+  const engine = await import(pathToFileURL(tmpBundle).href);
+  const dataTmp = path.join(os.tmpdir(), `priceprism-data-test-${process.pid}.mjs`);
+  buildSync({
+    entryPoints: [path.join(rootDir, 'src', 'data', 'benchmarkData.ts')],
+    bundle: true,
+    format: 'esm',
+    platform: 'node',
+    outfile: dataTmp,
+  });
+  const data = await import(pathToFileURL(dataTmp).href);
+
+  try {
+    // 1. Structural dataset schema assertions
+    assert.ok(data.CITIES.length >= 7, 'Expected at least 7 benchmark cities');
+    assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
+    assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
+
+    const anchorCodes = new Set(data.ANCHORS.map((a) => a.code));
+    for (const cat of data.CATEGORIES) {
+      for (const r of cat.recipe) {
+        assert.ok(anchorCodes.has(r.code), `Category ${cat.id} recipe references missing anchor ${r.code}`);
+      }
+      for (const code of cat.cpdCodes) {
+        assert.ok(anchorCodes.has(code), `Category ${cat.id} cpdCodes references missing anchor ${code}`);
+      }
+    }
+
+    for (const city of data.CITIES) {
+      assert.ok(city.fxPerUsd > 0 && Number.isFinite(city.fxPerUsd), `Invalid FX for ${city.id}`);
+      assert.ok(city.netHourlyWageLocal > 0, `Invalid net hourly wage for ${city.id}`);
+      assert.ok(city.netMonthlyWageLocal > 0, `Invalid net monthly wage for ${city.id}`);
+    }
+
+    // 2. Verify all combinations of global engine modes produce finite outputs
+    const modes = [
+      { baseline: 'MEDIAN', displayMode: 'fx', displayCurrency: 'USD', alcoholMode: 'local', carMode: 'urban_otr' },
+      { baseline: 'NYC', displayMode: 'work_hours', displayCurrency: 'USD', alcoholMode: 'pub', carMode: 'ex_plate' },
+      { baseline: 'London', displayMode: 'local', displayCurrency: 'GBP', alcoholMode: 'local', carMode: 'urban_otr' },
+    ];
+
+    for (const settings of modes) {
+      const cats = engine.computeAllCategories(settings);
+      for (const cat of data.CATEGORIES) {
+        const comp = cats[cat.id];
+        assert.ok(comp, `Missing computed category ${cat.id}`);
+        assert.ok(Number.isFinite(comp.hiLoRatio) && comp.hiLoRatio >= 1, `Invalid hiLoRatio for ${cat.id}`);
+
+        for (const city of data.CITIES) {
+          const idx = comp.index[city.id];
+          if (cat.id === 'C17' && city.id === 'Shanghai') {
+            assert.equal(idx, null, 'Expected C17 Global Streaming to be null in Shanghai');
+          } else {
+            assert.ok(idx !== null && Number.isFinite(idx) && idx > 0, `Invalid index for ${cat.id} in ${city.id}`);
+          }
+        }
+      }
+
+      const budgets = engine.computeMonthlyBudgets(settings);
+      for (const city of data.CITIES) {
+        const b = budgets[city.id];
+        assert.ok(b.totalTransitUsd > 0 && Number.isFinite(b.totalTransitUsd), `Invalid transit budget for ${city.id}`);
+        assert.ok(b.totalCarUsd > b.totalTransitUsd || city.id === 'NYC', `Expected valid car budget for ${city.id}`);
+      }
+
+      const ratios = engine.computeStructuralRatios(settings);
+      for (const city of data.CITIES) {
+        for (const [k, v] of Object.entries(ratios[city.id])) {
+          assert.ok(Number.isFinite(v) && v > 0, `Invalid structural ratio ${k} for ${city.id}: ${v}`);
+        }
+      }
+
+      for (const persona of data.PERSONAS) {
+        const scores = engine.computePersonaComposites(persona.weights, cats, settings.baseline);
+        for (const city of data.CITIES) {
+          assert.ok(Number.isFinite(scores[city.id]) && scores[city.id] > 0, `Invalid persona score ${persona.id}/${city.id}`);
+        }
+      }
+    }
+
+    // 3. Spot-check verified Dec 2026 baseline benchmarks (sanity lock against accidental typos)
+    const defaultSettings = modes[0];
+    const baseCats = engine.computeAllCategories(defaultSettings);
+    const baseBudgets = engine.computeMonthlyBudgets(defaultSettings);
+
+    assert.equal(baseCats.C06.highestCity, 'Shanghai', 'Shanghai must rank #1 in Western Dairy (C06)');
+    assert.equal(baseCats.C09.highestCity, 'London', 'London must rank #1 in Public Transit (C09)');
+    assert.equal(baseCats.C09.lowestCity, 'Shanghai', 'Shanghai must rank lowest in Public Transit (C09)');
+    assert.equal(baseCats.C11.highestCity, 'Singapore', 'Singapore must rank #1 in Car & Fuel (C11)');
+    assert.equal(baseCats.C18.highestCity, 'Rio', 'Rio must rank #1 in Global Tradables via missing-safe CPD (C18)');
+    assert.ok(Math.abs(baseBudgets.NYC.totalTransitUsd - 5333) < 5, 'NYC monthly transit budget mismatch');
+    assert.ok(Math.abs(baseBudgets.Shanghai.exRentTransitUsd - 436) < 5, 'Shanghai Ex-Rent budget mismatch');
+    assert.ok(
+      baseBudgets.Singapore.totalCarUsd - baseBudgets.Singapore.totalTransitUsd > 1400,
+      'Singapore COE car jump must exceed $1,400/mo'
+    );
+
+    // 4. CSV export integrity
+    const csv = engine.buildCsvExport(defaultSettings);
+    const csvLines = csv.trim().split('\n');
+    assert.equal(csvLines.length, data.ANCHORS.length + 1, 'CSV export row count mismatch');
+
+    console.log(
+      `✓ PricePrism Engine Verification Passed: ${data.CITIES.length} cities, ${data.ANCHORS.length} SPD anchors, ` +
+      `${data.CATEGORIES.length} categories, ${data.PERSONAS.length} personas, 3 engine mode profiles, CSV export.`
+    );
+  } finally {
+    fs.rmSync(dataTmp, { force: true });
+  }
+} finally {
+  fs.rmSync(tmpBundle, { force: true });
+}
