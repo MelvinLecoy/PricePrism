@@ -1764,6 +1764,30 @@
           "reason": "UberX does not operate legally in Israel; priced via Gett app-dispatched licensed Tel Aviv metered taxi (₪65)."
         }
       ]
+    },
+    "Cairo": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "CAPMAS & 2026 Egypt National Council for Wages (Cairo formal median EGP 10,000 gross) less 11% NOSI & 2026 PIT",
+      "primarySources": [
+        "Central Bank of Egypt (cbe.org.eg) Dec 2026 rate (54.26 EGP/USD) & Cairo Metro / Mobility Cairo 2026 fares (EGP 10 / EGP 310)",
+        "EgyptERA 2026 residential electricity slabs (EGP 1.31/kWh @ 250 kWh) & Egypt Fuel Pricing Committee 95-octane (EGP 26.50/L)",
+        "Carrefour Egypt, Drinkies Egypt (Stella EGP 65), McDonald’s Egypt (Big Mac Meal EGP 204) & Property Finder Egypt",
+        "Toyota Egypt (Corolla EGP 1.28M+), Tradeline Egypt, IKEA Egypt (BILLY EGP 6,995), WE Telecom & Netflix/Spotify Egypt"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Cairo International Airport (CAI) has no direct passenger metro/rail station in Dec 2026 (Line 3 terminates at Adly Mansour); left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",

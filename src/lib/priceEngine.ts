@@ -62,6 +62,7 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   NZD: { symbol: 'NZ$', perUsd: 1.845, decimals: 2 },
   MNT: { symbol: '₮', perUsd: 3616, decimals: 0 },
   ILS: { symbol: '₪', perUsd: 3.3, decimals: 2 },
+  EGP: { symbol: 'EGP ', perUsd: 54.26, decimals: 0 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);

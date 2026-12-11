@@ -1,12 +1,12 @@
 {
-  "auditedAt": "2026-12-11T06:52:48.742Z",
+  "auditedAt": "2026-12-11T06:54:28.872Z",
   "asOfDate": "2026-12-11",
   "vintageDate": "2026-12-10",
   "protocolVersion": "3.0.0",
-  "previousRunFile": "2026-12-10_wave9-04-ulaanbaatar-71-total.json",
+  "previousRunFile": "2026-12-10_wave9-05-tel-aviv-72-total.json",
   "summary": {
     "status": "PASS",
-    "citiesAudited": 72,
+    "citiesAudited": 73,
     "anchorsAudited": 44,
     "categoriesAudited": 18,
     "errors": 0,
@@ -1025,15 +1025,29 @@
       "transitPassBreakeven": 39.38,
       "iphoneUsdSanity": 1575.45,
       "nikeUsdSanity": 136.33
+    },
+    "Cairo": {
+      "monthlyHoursPerNetWage": 195.02,
+      "barberToCleaningRatio": 1.08,
+      "barberToQuickLunchRatio": 1.53,
+      "sitDownToQuickLunchRatio": 3.76,
+      "gpToBarberRatio": 3.85,
+      "localBeerToRetailBeerRatio": 1.77,
+      "pubBeerVsLocalBeer": 2.09,
+      "centralityGradient": 1.82,
+      "core1BrImpliedAreaRatio": 1.2,
+      "transitPassBreakeven": 31,
+      "iphoneUsdSanity": 1621.82,
+      "nikeUsdSanity": 128.99
     }
   },
   "categoryStats": {
     "C01": {
       "shortName": "Shelter (Space)",
       "method": "BASKET",
-      "sigma": 0.1,
-      "rho": 0.976,
-      "obsCount": 144,
+      "sigma": 0.099,
+      "rho": 0.977,
+      "obsCount": 146,
       "policyExempt": false
     },
     "C02": {
@@ -1041,7 +1055,7 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 72,
+      "obsCount": 73,
       "policyExempt": false
     },
     "C03": {
@@ -1049,79 +1063,79 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 72,
+      "obsCount": 73,
       "policyExempt": false
     },
     "C04": {
       "shortName": "Telecom Bundle",
       "method": "BASKET",
-      "sigma": 0.312,
-      "rho": 0.789,
-      "obsCount": 144,
+      "sigma": 0.311,
+      "rho": 0.795,
+      "obsCount": 146,
       "policyExempt": true
     },
     "C05": {
       "shortName": "Local Groceries",
       "method": "BASKET",
-      "sigma": 0.296,
-      "rho": 0.455,
-      "obsCount": 288,
+      "sigma": 0.294,
+      "rho": 0.475,
+      "obsCount": 292,
       "policyExempt": true
     },
     "C06": {
       "shortName": "Western Dairy",
       "method": "BASKET",
       "sigma": 0.195,
-      "rho": 0.682,
-      "obsCount": 144,
+      "rho": 0.693,
+      "obsCount": 146,
       "policyExempt": false
     },
     "C07": {
       "shortName": "Eating Out (Meals)",
       "method": "BASKET",
-      "sigma": 0.184,
-      "rho": 0.912,
-      "obsCount": 216,
+      "sigma": 0.188,
+      "rho": 0.916,
+      "obsCount": 219,
       "policyExempt": false
     },
     "C08": {
       "shortName": "Café Lattes",
       "method": "CPD",
-      "sigma": 0.134,
-      "rho": 0.792,
-      "obsCount": 140,
+      "sigma": 0.137,
+      "rho": 0.801,
+      "obsCount": 142,
       "policyExempt": false
     },
     "C09": {
       "shortName": "Public Transit",
       "method": "CPD",
-      "sigma": 0.29,
-      "rho": 0.869,
-      "obsCount": 144,
+      "sigma": 0.289,
+      "rho": 0.874,
+      "obsCount": 146,
       "policyExempt": true
     },
     "C10": {
       "shortName": "Rideshare & Taxi",
       "method": "BASKET",
-      "sigma": 0.19,
-      "rho": 0.945,
-      "obsCount": 144,
+      "sigma": 0.189,
+      "rho": 0.947,
+      "obsCount": 146,
       "policyExempt": false
     },
     "C11": {
       "shortName": "Car & Fuel",
       "method": "BASKET",
-      "sigma": 0.282,
-      "rho": 0.437,
-      "obsCount": 144,
+      "sigma": 0.288,
+      "rho": 0.445,
+      "obsCount": 146,
       "policyExempt": true
     },
     "C12": {
       "shortName": "Mass Services (2A)",
       "method": "CPD",
-      "sigma": 0.195,
-      "rho": 0.947,
-      "obsCount": 144,
+      "sigma": 0.194,
+      "rho": 0.95,
+      "obsCount": 146,
       "policyExempt": false
     },
     "C13": {
@@ -1129,55 +1143,55 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 72,
+      "obsCount": 73,
       "policyExempt": false
     },
     "C14": {
       "shortName": "Private Clinical",
       "method": "BASKET",
-      "sigma": 0.289,
-      "rho": 0.878,
-      "obsCount": 144,
+      "sigma": 0.287,
+      "rho": 0.883,
+      "obsCount": 146,
       "policyExempt": true
     },
     "C15": {
       "shortName": "Alcohol & Bars",
       "method": "BASKET",
-      "sigma": 0.264,
-      "rho": 0.748,
-      "obsCount": 144,
+      "sigma": 0.265,
+      "rho": 0.752,
+      "obsCount": 146,
       "policyExempt": false
     },
     "C16": {
       "shortName": "Gym & Cinema",
       "method": "BASKET",
-      "sigma": 0.345,
-      "rho": 0.344,
-      "obsCount": 144,
+      "sigma": 0.344,
+      "rho": 0.37,
+      "obsCount": 146,
       "policyExempt": true
     },
     "C17": {
       "shortName": "Streaming Media",
       "method": "BASKET",
       "sigma": 0.235,
-      "rho": 0.88,
-      "obsCount": 132,
+      "rho": 0.885,
+      "obsCount": 134,
       "policyExempt": false
     },
     "C18": {
       "shortName": "Global Tradables",
       "method": "CPD",
-      "sigma": 0.139,
-      "rho": 0.227,
-      "obsCount": 200,
+      "sigma": 0.142,
+      "rho": 0.247,
+      "obsCount": 203,
       "policyExempt": true
     },
     "C14_CLINICAL_PAIR": {
       "shortName": "Clinical Labor Pair (10A+10B)",
       "method": "AUDIT_PAIR",
-      "sigma": 0.289,
-      "rho": 0.878,
-      "obsCount": 144,
+      "sigma": 0.287,
+      "rho": 0.883,
+      "obsCount": 146,
       "policyExempt": false
     }
   },
@@ -2905,6 +2919,30 @@
     },
     {
       "city": "TelAviv",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Cairo",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Cairo",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Cairo",
       "tier": "T3_STRUCTURAL",
       "lastRefreshed": "2026-12-10",
       "ageDays": 1,
