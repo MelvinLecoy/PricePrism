@@ -1667,6 +1667,30 @@
         "Starbucks Brisbane, Anytime Fitness AU, Chemist Warehouse, Apple AU, Nike AU & IKEA Logan/North Lakes"
       ],
       "documentedExceptions": []
+    },
+    "Auckland": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Stats NZ mid-2026 national median hourly (NZ$35.96 + 3% Auckland premium) less IRD 2026–27 brackets & 1.75% ACC earner levy",
+      "primarySources": [
+        "Auckland Transport (AT HOP) 2026 1-zone NZ$3.00 & NZ$50/wk cap; Tenancy Services NZ / Trade Me 2026 rents",
+        "Mercury/Contact Energy Vector Auckland 2026 tariffs & MBIE/Gaspy Dec 2026 95 RON petrol (NZ$3.12/L)",
+        "Woolworths NZ, PAK’nSAVE Auckland, Skinny/2degrees fibre & mobile, Toyota NZ Corolla GX Hybrid",
+        "IKEA Sylvia Park Auckland (NZ$149 BILLY), apple.com/nz (NZ$2,549), Foot Locker NZ (NZ$210) & Spotify/Netflix NZ"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Auckland Airport (AKL) has no direct passenger rail station in Dec 2026 (served by AirportLink feeder bus to Puhinui train NZ$6.50 or SkyDrive express coach NZ$21); left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
