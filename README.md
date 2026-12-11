@@ -2,7 +2,7 @@
 
 **PricePrism** separates global city price levels into **18 economically homogeneous price regimes**, **44 standardized anchor items (SPDs)**, **8 FX-invariant structural ratios**, real physical monthly cash baskets, and live interactive lifestyle personas—eliminating the distortions of single-number cost-of-living indices.
 
-## Benchmark Cities (73 Global Metros across 39 Currencies · Dec 2026 Verified)
+## Benchmark Cities (74 Global Metros across 40 Currencies · Dec 2026 Verified)
 
 - **Wave 1 (7 Cities):** **New York City** (`USD`) · **London** (`GBP`) · **Tokyo** (`JPY`) · **Rio de Janeiro** (`BRL`) · **Dubai** (`AED`) · **Shanghai** (`CNY`) · **Singapore** (`SGD`)
 - **Wave 2 (6 Cities):** **Zurich** (`CHF`) · **Paris** (`EUR`) · **Seoul** (`KRW`) · **Sydney** (`AUD`) · **Bangkok** (`THB`) · **Mexico City** (`MXN`)
@@ -12,7 +12,7 @@
 - **Wave 6 (4 Cities):** **Cape Town** (`ZAR`) · **Johannesburg** (`ZAR`) · **Buenos Aires** (`ARS`) · **Santiago** (`CLP`)
 - **Wave 7 (13 Cities):** **Panama City** (`USD`) · **Bogotá** (`COP`) · **Medellín** (`COP`) · **São Paulo** (`BRL`) · **Montevideo** (`UYU`) · **Chicago** (`USD`) · **Boston** (`USD`) · **Denver** (`USD`) · **Miami** (`USD`) · **Phoenix** (`USD`) · **Dallas** (`USD`) · **Houston** (`USD`) · **Los Angeles** (`USD`)
 - **Wave 8 (11 Cities):** **Athens** (`EUR`) · **Istanbul** (`TRY`) · **Vienna** (`EUR`) · **Berlin** (`EUR`) · **Munich** (`EUR`) · **Amsterdam** (`EUR`) · **Oslo** (`NOK`) · **Copenhagen** (`DKK`) · **Reykjavik** (`ISK`) · **Montreal** (`CAD`) · **Ann Arbor** (`USD`)
-- **Wave 9 (6 Cities):** **Perth** (`AUD`) · **Brisbane** (`AUD`) · **Auckland** (`NZD`) · **Ulaanbaatar** (`MNT`) · **Tel Aviv** (`ILS`) · **Cairo** (`EGP`)
+- **Wave 9 (7 Cities):** **Perth** (`AUD`) · **Brisbane** (`AUD`) · **Auckland** (`NZD`) · **Ulaanbaatar** (`MNT`) · **Tel Aviv** (`ILS`) · **Cairo** (`EGP`) · **Algiers** (`DZD`)
 
 Every price is normalized **All-In Out-of-Door** (base + VAT/GST/sales tax + mandatory housing/utility fees + customary tipping) and audited for **Horizontal** (exact cross-city item equivalence) and **Vertical ("Same-Person")** intra-city spender consistency.
 

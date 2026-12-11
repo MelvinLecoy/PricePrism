@@ -63,6 +63,7 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   MNT: { symbol: '₮', perUsd: 3616, decimals: 0 },
   ILS: { symbol: '₪', perUsd: 3.3, decimals: 2 },
   EGP: { symbol: 'EGP ', perUsd: 54.26, decimals: 0 },
+  DZD: { symbol: 'DZD ', perUsd: 138.65, decimals: 0 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);

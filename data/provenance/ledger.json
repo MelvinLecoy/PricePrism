@@ -1788,6 +1788,50 @@
           "reason": "Cairo International Airport (CAI) has no direct passenger metro/rail station in Dec 2026 (Line 3 terminates at Adly Mansour); left null."
         }
       ]
+    },
+    "Algiers": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Algiers formal urban median (+30% over national avg; 2026 SNMG DZD 24k) less 9% CNAS & 2026 IRG",
+      "primarySources": [
+        "Bank of Algeria (bank-of-algeria.dz) Dec 2026 FX (138.65), Métro d’Alger (50 / 1,820 DA) & SNTF airport train (80 DA)",
+        "Sonelgaz CREG tiered electricity (algerie-electricite.com) & ARH/Naftal regulated petrol (47 DA/L)",
+        "Ouedkniss 2026 rents & electronics, Algérie Télécom Idoom Fibre 120 Mbps (2,400 DA), Djezzy/Ooredoo & KFC Algérie",
+        "Fiat Algérie (Autobip Tipo 2.699M DA), Uno/Ardis groceries, Yassir Ride & Spotify/Netflix Algeria USD tiers"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "McDonald’s does not operate in Algeria; priced via KFC Algérie Zinger Meal (DZD 1,041)."
+        },
+        {
+          "anchor": "6D_sbux",
+          "type": "APPROVED_NULL",
+          "reason": "Starbucks does not operate in Algeria in Dec 2026; left null for missing-safe CPD."
+        },
+        {
+          "anchor": "8A",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Uber does not operate in Algeria; priced via Yassir Ride (DZD 950)."
+        },
+        {
+          "anchor": "8D",
+          "type": "PEER_EQUIVALENT",
+          "reason": "New vehicle imports restricted; priced via official Fiat Algérie locally assembled Fiat Tipo Sedan OTR (DZD 2.8M; parallel Corolla ~5.0M)."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate retail stores in Algeria in Dec 2026; left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",

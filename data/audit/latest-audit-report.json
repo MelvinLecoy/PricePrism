@@ -1,12 +1,12 @@
 {
-  "auditedAt": "2026-12-11T06:54:28.872Z",
+  "auditedAt": "2026-12-11T06:56:47.891Z",
   "asOfDate": "2026-12-11",
   "vintageDate": "2026-12-10",
   "protocolVersion": "3.0.0",
-  "previousRunFile": "2026-12-10_wave9-05-tel-aviv-72-total.json",
+  "previousRunFile": "2026-12-10_wave9-06-cairo-73-total.json",
   "summary": {
     "status": "PASS",
-    "citiesAudited": 73,
+    "citiesAudited": 74,
     "anchorsAudited": 44,
     "categoriesAudited": 18,
     "errors": 0,
@@ -1039,6 +1039,20 @@
       "transitPassBreakeven": 31,
       "iphoneUsdSanity": 1621.82,
       "nikeUsdSanity": 128.99
+    },
+    "Algiers": {
+      "monthlyHoursPerNetWage": 173.33,
+      "barberToCleaningRatio": 0.8,
+      "barberToQuickLunchRatio": 1.33,
+      "sitDownToQuickLunchRatio": 3.11,
+      "gpToBarberRatio": 3.33,
+      "localBeerToRetailBeerRatio": 2.25,
+      "pubBeerVsLocalBeer": 2,
+      "centralityGradient": 1.49,
+      "core1BrImpliedAreaRatio": 1.1,
+      "transitPassBreakeven": 36.4,
+      "iphoneUsdSanity": 2380.09,
+      "nikeUsdSanity": 158.67
     }
   },
   "categoryStats": {
@@ -1046,8 +1060,8 @@
       "shortName": "Shelter (Space)",
       "method": "BASKET",
       "sigma": 0.099,
-      "rho": 0.977,
-      "obsCount": 146,
+      "rho": 0.978,
+      "obsCount": 148,
       "policyExempt": false
     },
     "C02": {
@@ -1055,7 +1069,7 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 73,
+      "obsCount": 74,
       "policyExempt": false
     },
     "C03": {
@@ -1063,39 +1077,39 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 73,
+      "obsCount": 74,
       "policyExempt": false
     },
     "C04": {
       "shortName": "Telecom Bundle",
       "method": "BASKET",
-      "sigma": 0.311,
-      "rho": 0.795,
-      "obsCount": 146,
+      "sigma": 0.309,
+      "rho": 0.796,
+      "obsCount": 148,
       "policyExempt": true
     },
     "C05": {
       "shortName": "Local Groceries",
       "method": "BASKET",
-      "sigma": 0.294,
-      "rho": 0.475,
-      "obsCount": 292,
+      "sigma": 0.3,
+      "rho": 0.46,
+      "obsCount": 296,
       "policyExempt": true
     },
     "C06": {
       "shortName": "Western Dairy",
       "method": "BASKET",
-      "sigma": 0.195,
-      "rho": 0.693,
-      "obsCount": 146,
+      "sigma": 0.196,
+      "rho": 0.684,
+      "obsCount": 148,
       "policyExempt": false
     },
     "C07": {
       "shortName": "Eating Out (Meals)",
       "method": "BASKET",
-      "sigma": 0.188,
-      "rho": 0.916,
-      "obsCount": 219,
+      "sigma": 0.19,
+      "rho": 0.914,
+      "obsCount": 222,
       "policyExempt": false
     },
     "C08": {
@@ -1103,15 +1117,15 @@
       "method": "CPD",
       "sigma": 0.137,
       "rho": 0.801,
-      "obsCount": 142,
+      "obsCount": 143,
       "policyExempt": false
     },
     "C09": {
       "shortName": "Public Transit",
       "method": "CPD",
-      "sigma": 0.289,
-      "rho": 0.874,
-      "obsCount": 146,
+      "sigma": 0.287,
+      "rho": 0.877,
+      "obsCount": 148,
       "policyExempt": true
     },
     "C10": {
@@ -1119,15 +1133,15 @@
       "method": "BASKET",
       "sigma": 0.189,
       "rho": 0.947,
-      "obsCount": 146,
+      "obsCount": 148,
       "policyExempt": false
     },
     "C11": {
       "shortName": "Car & Fuel",
       "method": "BASKET",
-      "sigma": 0.288,
-      "rho": 0.445,
-      "obsCount": 146,
+      "sigma": 0.297,
+      "rho": 0.46,
+      "obsCount": 148,
       "policyExempt": true
     },
     "C12": {
@@ -1135,7 +1149,7 @@
       "method": "CPD",
       "sigma": 0.194,
       "rho": 0.95,
-      "obsCount": 146,
+      "obsCount": 148,
       "policyExempt": false
     },
     "C13": {
@@ -1143,55 +1157,55 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 73,
+      "obsCount": 74,
       "policyExempt": false
     },
     "C14": {
       "shortName": "Private Clinical",
       "method": "BASKET",
-      "sigma": 0.287,
-      "rho": 0.883,
-      "obsCount": 146,
+      "sigma": 0.286,
+      "rho": 0.884,
+      "obsCount": 148,
       "policyExempt": true
     },
     "C15": {
       "shortName": "Alcohol & Bars",
       "method": "BASKET",
-      "sigma": 0.265,
-      "rho": 0.752,
-      "obsCount": 146,
+      "sigma": 0.264,
+      "rho": 0.751,
+      "obsCount": 148,
       "policyExempt": false
     },
     "C16": {
       "shortName": "Gym & Cinema",
       "method": "BASKET",
       "sigma": 0.344,
-      "rho": 0.37,
-      "obsCount": 146,
+      "rho": 0.367,
+      "obsCount": 148,
       "policyExempt": true
     },
     "C17": {
       "shortName": "Streaming Media",
       "method": "BASKET",
-      "sigma": 0.235,
+      "sigma": 0.234,
       "rho": 0.885,
-      "obsCount": 134,
+      "obsCount": 136,
       "policyExempt": false
     },
     "C18": {
       "shortName": "Global Tradables",
       "method": "CPD",
-      "sigma": 0.142,
-      "rho": 0.247,
-      "obsCount": 203,
+      "sigma": 0.143,
+      "rho": 0.25,
+      "obsCount": 205,
       "policyExempt": true
     },
     "C14_CLINICAL_PAIR": {
       "shortName": "Clinical Labor Pair (10A+10B)",
       "method": "AUDIT_PAIR",
-      "sigma": 0.287,
-      "rho": 0.883,
-      "obsCount": 146,
+      "sigma": 0.286,
+      "rho": 0.884,
+      "obsCount": 148,
       "policyExempt": false
     }
   },
@@ -2943,6 +2957,30 @@
     },
     {
       "city": "Cairo",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Algiers",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Algiers",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Algiers",
       "tier": "T3_STRUCTURAL",
       "lastRefreshed": "2026-12-10",
       "ageDays": 1,
