@@ -4,6 +4,8 @@ This repository powers **PricePrism** (`https://priceprism.vercel.app`), a multi
 
 Whenever you add new cities, refresh existing prices, or modify `src/data/benchmarkData.ts` or `src/lib/priceEngine.ts`, you **MUST** strictly follow these non-negotiable rules.
 
+> **Complete AI Handoff & Architecture Context:** Read [`PROJECT_CONTEXT.md`](./PROJECT_CONTEXT.md) first for the full end-to-end architecture, mathematical formulas, all 66 cities / 35 currencies, documented exceptions, historical forensic lessons, and step-by-step Wave 9+ playbooks.
+
 ---
 
 ## 1. Non-Negotiable Data Validity Laws

@@ -51,6 +51,7 @@ Every city addition and periodic price refresh is governed by a 4-pillar system 
 
 ## Architecture
 
+- `PROJECT_CONTEXT.md` — Complete end-to-end architecture, mathematical engine specification, 66-city/35-currency registry, documented exceptions, forensic pitfalls, and AI handoff playbook.
 - `src/data/benchmarkData.ts` — Verified city metadata, FX rates, wages, 44 SPD anchors, 18 perfected categories, personas, and scatter presets.
 - `src/lib/priceEngine.ts` — Client-side Multilateral Country-Product-Dummy (CPD) log-linear solver, expenditure-weighted cash basket engine, work-time converter, structural ratios, and CSV builder.
 - `scripts/verify-engine.mjs` — Automated integrity test suite ensuring zero NaNs, broken anchor codes, or regression drift whenever new cities or updated price vintages are added.
