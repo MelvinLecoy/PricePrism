@@ -1,12 +1,12 @@
 {
-  "auditedAt": "2026-12-11T02:20:47.109Z",
+  "auditedAt": "2026-12-11T02:22:29.700Z",
   "asOfDate": "2026-12-11",
   "vintageDate": "2026-12-10",
   "protocolVersion": "3.0.0",
-  "previousRunFile": "2026-12-10_wave9-02-brisbane-69-total.json",
+  "previousRunFile": "2026-12-10_wave9-03-auckland-70-total.json",
   "summary": {
     "status": "PASS",
-    "citiesAudited": 70,
+    "citiesAudited": 71,
     "anchorsAudited": 44,
     "categoriesAudited": 18,
     "errors": 0,
@@ -997,15 +997,29 @@
       "transitPassBreakeven": 44,
       "iphoneUsdSanity": 1381.57,
       "nikeUsdSanity": 113.82
+    },
+    "Ulaanbaatar": {
+      "monthlyHoursPerNetWage": 173.34,
+      "barberToCleaningRatio": 1.12,
+      "barberToQuickLunchRatio": 2.07,
+      "sitDownToQuickLunchRatio": 2.67,
+      "gpToBarberRatio": 2.32,
+      "localBeerToRetailBeerRatio": 2.24,
+      "pubBeerVsLocalBeer": 1.64,
+      "centralityGradient": 1.5,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 44,
+      "iphoneUsdSanity": 1808.35,
+      "nikeUsdSanity": 127.21
     }
   },
   "categoryStats": {
     "C01": {
       "shortName": "Shelter (Space)",
       "method": "BASKET",
-      "sigma": 0.101,
+      "sigma": 0.1,
       "rho": 0.975,
-      "obsCount": 140,
+      "obsCount": 142,
       "policyExempt": false
     },
     "C02": {
@@ -1013,7 +1027,7 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 70,
+      "obsCount": 71,
       "policyExempt": false
     },
     "C03": {
@@ -1021,39 +1035,39 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 70,
+      "obsCount": 71,
       "policyExempt": false
     },
     "C04": {
       "shortName": "Telecom Bundle",
       "method": "BASKET",
-      "sigma": 0.315,
-      "rho": 0.787,
-      "obsCount": 140,
+      "sigma": 0.312,
+      "rho": 0.789,
+      "obsCount": 142,
       "policyExempt": true
     },
     "C05": {
       "shortName": "Local Groceries",
       "method": "BASKET",
       "sigma": 0.298,
-      "rho": 0.443,
-      "obsCount": 280,
+      "rho": 0.44,
+      "obsCount": 284,
       "policyExempt": true
     },
     "C06": {
       "shortName": "Western Dairy",
       "method": "BASKET",
-      "sigma": 0.198,
-      "rho": 0.675,
-      "obsCount": 140,
+      "sigma": 0.196,
+      "rho": 0.678,
+      "obsCount": 142,
       "policyExempt": false
     },
     "C07": {
       "shortName": "Eating Out (Meals)",
       "method": "BASKET",
-      "sigma": 0.186,
-      "rho": 0.911,
-      "obsCount": 210,
+      "sigma": 0.185,
+      "rho": 0.91,
+      "obsCount": 213,
       "policyExempt": false
     },
     "C08": {
@@ -1061,39 +1075,39 @@
       "method": "CPD",
       "sigma": 0.134,
       "rho": 0.792,
-      "obsCount": 138,
+      "obsCount": 139,
       "policyExempt": false
     },
     "C09": {
       "shortName": "Public Transit",
       "method": "CPD",
-      "sigma": 0.294,
-      "rho": 0.865,
-      "obsCount": 140,
+      "sigma": 0.292,
+      "rho": 0.869,
+      "obsCount": 142,
       "policyExempt": true
     },
     "C10": {
       "shortName": "Rideshare & Taxi",
       "method": "BASKET",
-      "sigma": 0.191,
+      "sigma": 0.19,
       "rho": 0.945,
-      "obsCount": 140,
+      "obsCount": 142,
       "policyExempt": false
     },
     "C11": {
       "shortName": "Car & Fuel",
       "method": "BASKET",
-      "sigma": 0.285,
-      "rho": 0.41,
-      "obsCount": 140,
+      "sigma": 0.284,
+      "rho": 0.414,
+      "obsCount": 142,
       "policyExempt": true
     },
     "C12": {
       "shortName": "Mass Services (2A)",
       "method": "CPD",
-      "sigma": 0.197,
-      "rho": 0.947,
-      "obsCount": 140,
+      "sigma": 0.196,
+      "rho": 0.946,
+      "obsCount": 142,
       "policyExempt": false
     },
     "C13": {
@@ -1101,39 +1115,39 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 70,
+      "obsCount": 71,
       "policyExempt": false
     },
     "C14": {
       "shortName": "Private Clinical",
       "method": "BASKET",
-      "sigma": 0.292,
-      "rho": 0.876,
-      "obsCount": 140,
+      "sigma": 0.29,
+      "rho": 0.878,
+      "obsCount": 142,
       "policyExempt": true
     },
     "C15": {
       "shortName": "Alcohol & Bars",
       "method": "BASKET",
-      "sigma": 0.266,
-      "rho": 0.742,
-      "obsCount": 140,
+      "sigma": 0.265,
+      "rho": 0.743,
+      "obsCount": 142,
       "policyExempt": false
     },
     "C16": {
       "shortName": "Gym & Cinema",
       "method": "BASKET",
-      "sigma": 0.343,
-      "rho": 0.346,
-      "obsCount": 140,
+      "sigma": 0.346,
+      "rho": 0.34,
+      "obsCount": 142,
       "policyExempt": true
     },
     "C17": {
       "shortName": "Streaming Media",
       "method": "BASKET",
-      "sigma": 0.237,
-      "rho": 0.886,
-      "obsCount": 128,
+      "sigma": 0.235,
+      "rho": 0.884,
+      "obsCount": 130,
       "policyExempt": false
     },
     "C18": {
@@ -1141,15 +1155,15 @@
       "method": "CPD",
       "sigma": 0.14,
       "rho": 0.222,
-      "obsCount": 195,
+      "obsCount": 197,
       "policyExempt": true
     },
     "C14_CLINICAL_PAIR": {
       "shortName": "Clinical Labor Pair (10A+10B)",
       "method": "AUDIT_PAIR",
-      "sigma": 0.292,
-      "rho": 0.876,
-      "obsCount": 140,
+      "sigma": 0.29,
+      "rho": 0.878,
+      "obsCount": 142,
       "policyExempt": false
     }
   },
@@ -2829,6 +2843,30 @@
     },
     {
       "city": "Auckland",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Ulaanbaatar",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Ulaanbaatar",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Ulaanbaatar",
       "tier": "T3_STRUCTURAL",
       "lastRefreshed": "2026-12-10",
       "ageDays": 1,

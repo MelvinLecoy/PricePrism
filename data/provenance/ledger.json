@@ -1691,6 +1691,50 @@
           "reason": "Auckland Airport (AKL) has no direct passenger rail station in Dec 2026 (served by AirportLink feeder bus to Puhinui train NZ$6.50 or SkyDrive express coach NZ$21); left null."
         }
       ]
+    },
+    "Ulaanbaatar": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "NSO Mongolia (1212.mn) 2026 nominal mean ₮3.03M scaled to Ulaanbaatar formal median less 11.5% SI & 10% PIT",
+      "primarySources": [
+        "Bank of Mongolia (mongolbank.mn) Dec 2026 fixing (3,616 MNT/USD) & Ulaanbaatar U-Money bus tariff (₮1,000)",
+        "ERC Mongolia 2025–2026 tiered residential power (montsame.mn) & GlobalPetrolPrices AI-95 petrol (₮5,540/L)",
+        "Unegui.mn rents, Emart/Nomin Mongolia groceries, KFC/Burger King Mongolia, UBCab & Monos Pharmacy",
+        "Mobicom Mongolia (iPhone 18 Pro ₮6.539M), Toyota Tavan Bogd, Unitel/Univision & Urgoo Cinema"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Chinggis Khaan International Airport (UBN, Khushig Valley) has zero rail link in Dec 2026; left null."
+        },
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "McDonald’s does not operate in Mongolia; priced via Burger King / KFC Mongolia standard burger combo (₮21,500)."
+        },
+        {
+          "anchor": "6D_sbux",
+          "type": "APPROVED_NULL",
+          "reason": "Starbucks does not operate in Mongolia in Dec 2026; left null for missing-safe CPD."
+        },
+        {
+          "anchor": "8A",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Uber does not operate in Mongolia; priced via UBCab app-dispatched taxi (₮22,000)."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate retail stores in Mongolia in Dec 2026; left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
