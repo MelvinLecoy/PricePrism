@@ -53,6 +53,8 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   ZAR: { symbol: 'R', perUsd: 17.44, decimals: 2 },
   ARS: { symbol: 'ARS ', perUsd: 1630, decimals: 0 },
   CLP: { symbol: 'CLP ', perUsd: 1030, decimals: 0 },
+  COP: { symbol: 'COP ', perUsd: 3515, decimals: 0 },
+  UYU: { symbol: '$U ', perUsd: 41.3, decimals: 0 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);

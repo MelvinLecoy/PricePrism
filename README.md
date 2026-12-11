@@ -2,7 +2,7 @@
 
 **PricePrism** separates global city price levels into **18 economically homogeneous price regimes**, **44 standardized anchor items (SPDs)**, **8 FX-invariant structural ratios**, real physical monthly cash baskets, and live interactive lifestyle personas—eliminating the distortions of single-number cost-of-living indices.
 
-## Benchmark Cities (43 Global Metros across 29 Currencies · Dec 2026 Verified)
+## Benchmark Cities (56 Global Metros across 31 Currencies · Dec 2026 Verified)
 
 - **Wave 1 (7 Cities):** **New York City** (`USD`) · **London** (`GBP`) · **Tokyo** (`JPY`) · **Rio de Janeiro** (`BRL`) · **Dubai** (`AED`) · **Shanghai** (`CNY`) · **Singapore** (`SGD`)
 - **Wave 2 (6 Cities):** **Zurich** (`CHF`) · **Paris** (`EUR`) · **Seoul** (`KRW`) · **Sydney** (`AUD`) · **Bangkok** (`THB`) · **Mexico City** (`MXN`)
@@ -10,6 +10,7 @@
 - **Wave 4 (6 Cities):** **Beijing** (`CNY`) · **Chongqing** (`CNY`) · **Hong Kong** (`HKD`) · **Taipei** (`TWD`) · **Kuala Lumpur** (`MYR`) · **Jakarta** (`IDR`)
 - **Wave 5 (8 Cities):** **Shenzhen** (`CNY`) · **Tashkent** (`UZS`) · **Astana** (`KZT`) · **Almaty** (`KZT`) · **Mumbai** (`INR`) · **New Delhi** (`INR`) · **Ho Chi Minh City** (`VND`) · **Hanoi** (`VND`)
 - **Wave 6 (4 Cities):** **Cape Town** (`ZAR`) · **Johannesburg** (`ZAR`) · **Buenos Aires** (`ARS`) · **Santiago** (`CLP`)
+- **Wave 7 (13 Cities):** **Panama City** (`USD`) · **Bogotá** (`COP`) · **Medellín** (`COP`) · **São Paulo** (`BRL`) · **Montevideo** (`UYU`) · **Chicago** (`USD`) · **Boston** (`USD`) · **Denver** (`USD`) · **Miami** (`USD`) · **Phoenix** (`USD`) · **Dallas** (`USD`) · **Houston** (`USD`) · **Los Angeles** (`USD`)
 
 Every price is normalized **All-In Out-of-Door** (base + VAT/GST/sales tax + mandatory housing/utility fees + customary tipping) and audited for **Horizontal** (exact cross-city item equivalence) and **Vertical ("Same-Person")** intra-city spender consistency.
 

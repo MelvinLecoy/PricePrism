@@ -1130,6 +1130,281 @@
           "reason": "Santiago Airport (SCL) has no active rail/metro connection in Dec 2026 (Line A branch projected 2032); left null."
         }
       ]
+    },
+    "PanamaCity": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "INEC Panama EML Aug 2026 national median scaled by Provincia de Panamá urban ratio (+7.22%) less 9.75% CSS + 1.25% SE, 0% ISR (195h/mo)",
+      "primarySources": [
+        "Metro de Panamá 2026 Line 1 ($0.35) & Line 2 Aeropuerto Tocumen ($0.85 w/ transfer)",
+        "ASEP H2 2026 EDEMET/ENSA BTS1 residential power tariff w/ -26.96% FET subsidy ($0.133/kWh)",
+        "Super 99, Supermercados Rey, ACODECO & SNE Dec 11–25, 2026 95 Octanos ceiling ($1.131/L)",
+        "Encuentra24 / Compreoalquile Dec 2026 rents; Ricardo Pérez Toyota PA, MacStore & Sportline PA"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA Panama announced AltaPlaza compact store in Aug 2026 but has no open retail store or sales in Dec 2026."
+        }
+      ]
+    },
+    "Bogota": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "DANE GEIH & DNP Urban Labor Market 2025–2026 (Bogotá +10% vs 13-city MIL, vs 2026 SMMLV+Auxilio) less 8% SS & 0% Retefuente (182h/mo @ Ley 2101 42h/wk)",
+      "primarySources": [
+        "Alcaldía de Bogotá / TransMilenio 2026 tariff (COP 3,550 / TransMiPass COP 160k) & Decreto 042/2026 taxi",
+        "Enel Colombia Dec 2026 Estrato 4 CU power tariff (COP 1,017/kWh)",
+        "Éxito (exito.com), MinMinas/CREG Dec 2026 Corriente petrol (COP 4,314/L) & Farmatodo/Cruz Verde",
+        "FincaRaíz/Metrocuadrado 2026 rents + admin; Toyota CO Corolla HEV, IKEA Mallplaza NQS & Mac Center"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Bogotá El Dorado Int’l Airport (BOG) has no rail link in Dec 2026; left null."
+        }
+      ]
+    },
+    "Medellin": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "DANE GEIH & DNP Urban Labor Market 2025–2026 (Medellín A.M. +9% vs 13-city MIL, vs 2026 SMMLV+Auxilio) less 8% SS & 0% Retefuente (182h/mo @ Ley 2101 42h/wk)",
+      "primarySources": [
+        "Metro de Medellín 2026 Cívica Frequent User (COP 3,820 / 44-ride COP 168k) & Sec. Movilidad Feb 2026 taxi",
+        "EPM Nov/Dec 2026 Estrato 4 CU power tariff (COP 1,063/kWh)",
+        "Éxito (exito.com), Colanta HQ dairy & MinMinas/CREG Dec 2026 Corriente petrol (COP 4,293/L)",
+        "La Lonja de Medellín/OIME 2026 rents + admin; Toyota CO Corolla HEV, IKEA Viva Envigado & Mac Center"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Medellín José María Córdova Airport (MDE, Rionegro) has no rail link in Dec 2026; left null."
+        }
+      ]
+    },
+    "SaoPaulo": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "IBGE PNAD Contínua Q3 2026 SP/RMSP + Novo CAGED/Seade Q3 2026 less 2026 progressive INSS & 0% IRPF (Lei 15.270/2025; 184h/mo)",
+      "primarySources": [
+        "Metrô SP, CPTM & SPTrans 2026 official tariffs (R$5.40 single & Line 13-Jade GRU Expresso; R$262.43 Bilhete Único Mensal)",
+        "ANEEL REH 3.596/2026 Enel SP B1 Convencional + Dec Bandeira Verde + 18% ICMS + COSIP (R$1.06/kWh)",
+        "ANP Dec 2026 São Paulo petrol (R$6.38/L), Pão de Açúcar / Carrefour BR & DIEESE/Procon-SP",
+        "FipeZAP SP & QuintoAndar Q4 2026 rents + condomínio; Toyota BR, dr.consulta SP, Apple Morumbi & Nike BR"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA operates no retail stores in Brazil in Dec 2026; left null (exact Rio parity)."
+        }
+      ]
+    },
+    "Montevideo": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "INE Uruguay ECH 2025–Q3 2026 Montevideo indexed via INE IMS Oct 2026 (+5.94%) less 19.6% CESS & 0% net IRPF (182h/mo)",
+      "primarySources": [
+        "Intendencia de Montevideo Jan 5, 2026 STM bus card ($U 52 single / $U 2,280 44-ride w/ frequent rebate)",
+        "UTE Uruguay 2026 Tarifa Residencial Simple (3.7 kW, incl. cargo fijo & 22% IVA = $U 12.28/kWh)",
+        "ANCAP Dec 1, 2026 Nafta Súper 95 ($U 87.01/L), Tienda Inglesa / Disco / Ta-Ta & DGI 2026 IVA schedule",
+        "InfoCasas / INE Uruguay 2026 rents + gastos comunes; Antel, Toyota Ayax, SMU arancel, MundoMac & Nike UY"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Carrasco Int’l Airport (MVD) has no rail/metro link in Dec 2026; left null."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA operates no retail stores in Uruguay in Dec 2026; left null for missing-safe CPD."
+        }
+      ]
+    },
+    "Chicago": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Chicago–Naperville–Elgin MSA median less 2026 Fed + IL 4.95% + 7.65% FICA",
+      "primarySources": [
+        "CTA 2026 frozen fares ($2.50 / $75 pass / $5 ORD Blue Line) & IL IDOR Aug 1, 2026 10.50% NITA sales tax",
+        "ComEd Multi-Family Dec 2026 tariff ($0.2185/kWh @ 250 kWh) & US EIA Dec 7, 2026 Chicago gas ($3.692/gal)",
+        "Jewel-Osco Chicago, Binny’s, Zillow/Apartments.com Dec 2026 rents & Chicago Amusement Tax schedules",
+        "Toyota US + IL/Cook/Chicago vehicle fees, AT&T Fiber, Visible, Apple/Nike/IKEA US"
+      ],
+      "documentedExceptions": []
+    },
+    "Boston": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Boston–Cambridge–Newton MSA median less 2026 Fed + MA 5.0% + 0.46% PFML + 7.65% FICA",
+      "primarySources": [
+        "MBTA 2026 fares ($2.40 subway/airport / $90 LinkPass) & MA DOR 6.25% tax / ≤$175 footwear exemption",
+        "Eversource Greater Boston R-1 + BCCE Standard default ($0.3685/kWh) & US EIA Dec 7, 2026 Boston gas ($3.493/gal)",
+        "Market Basket / Stop & Shop Greater Boston, Total Wine & Zillow/Apartments.com Dec 2026 rents",
+        "Toyota US + MA RMV/excise, Verizon Fios, Visible, Apple/Nike/IKEA US"
+      ],
+      "documentedExceptions": []
+    },
+    "Denver": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Denver–Aurora–Centennial MSA median less 2026 Fed + CO 4.40% + 0.45% FAMLI + Denver OPT + FICA",
+      "primarySources": [
+        "RTD Denver 2026 fares ($2.75 local / $88 pass / $10 A-Line) & Denver 9.15% sales / 8.00% F&B tax",
+        "Xcel Energy CO Dec 2026 tariff ($0.185/kWh @ 250 kWh) & US EIA Dec 7, 2026 Denver gas ($2.986/gal)",
+        "King Soopers Denver, Argonaut Liquor & Zillow/Apartments.com Dec 2026 rents",
+        "Toyota US + CO SOT/DMV, Quantum Fiber, Visible, Apple/Nike/IKEA US"
+      ],
+      "documentedExceptions": []
+    },
+    "Miami": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Miami–Ft. Lauderdale–WPB MSA median less 2026 Fed + 7.65% FICA (0% FL income tax)",
+      "primarySources": [
+        "Miami-Dade Transit Dec 2026 ($2.25 Metrorail/Orange Line / $112.50 EASY Card) & FDOR 7% sales / 12.66% CST",
+        "FPL RS-1 Jan 2026 settlement + Miami franchise/PST ($0.1931/kWh) & AAA Dec 2026 Miami gas ($3.39/gal)",
+        "Publix Miami, Zillow/Apartments.com Dec 2026 rents & MD Now Miami self-pay clinic schedule",
+        "Toyota US + FL HSMV ($50 surtax cap), AT&T Fiber, Visible, Apple/Nike/IKEA US"
+      ],
+      "documentedExceptions": []
+    },
+    "Phoenix": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Phoenix–Mesa–Chandler MSA median less 2026 Fed + 2.5% AZ flat tax + 7.65% FICA",
+      "primarySources": [
+        "Valley Metro 2026 ($2.00 rail / $64 Smart Fare cap / free PHX Sky Train) & Phoenix Ord. G-7369 9.1% TPT",
+        "APS R-1 Small Tier + Phoenix utility tax ($0.2138/kWh) & AAA Dec 2026 Phoenix gas ($3.71/gal)",
+        "Fry’s Food Stores Phoenix, Zillow/Apartments.com Dec 2026 rents & Banner Urgent Care self-pay",
+        "Toyota US + AZ MVD VLT/2-tier TPT, Quantum Fiber, Visible, Apple/Nike/IKEA US"
+      ],
+      "documentedExceptions": []
+    },
+    "Dallas": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Dallas–Fort Worth–Arlington MSA median less 2026 Fed + 7.65% FICA (0% TX income tax)",
+      "primarySources": [
+        "DART 2026 fare restructuring ($3.00 3-Hr / DFW Orange Line / $126 Local Monthly) & TX Rule 3.313 streaming repeal",
+        "ERCOT Oncor TDU Dec 2026 + flat REP + 1% Dallas tax ($0.1619/kWh) & AAA Dec 2026 Dallas gas ($2.99/gal)",
+        "Kroger Dallas / H-E-B DFW, Zillow/Apartments.com Dec 2026 rents & CareNow Dallas self-pay",
+        "Toyota US + 6.25% TX MV tax & HB 3297 IPRF, AT&T Fiber, Visible, Apple/Nike/IKEA US"
+      ],
+      "documentedExceptions": []
+    },
+    "Houston": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Houston–Pasadena–The Woodlands MSA median less 2026 Fed + 7.65% FICA (0% TX income tax)",
+      "primarySources": [
+        "RideMETRO 2026 ($1.25 flat / 1-free-per-10 → $50 44-ride commute) & TX Rule 3.313 streaming repeal",
+        "ERCOT CenterPoint TDU Dec 2026 + flat REP + 1% Houston tax ($0.1619/kWh) & AAA Dec 2026 Houston gas ($2.98/gal)",
+        "H-E-B Houston, Zillow/Apartments.com Dec 2026 rents & CareNow Houston self-pay",
+        "Toyota US + 6.25% TX MV tax & HB 3297 IPRF, AT&T Fiber, Visible, Apple/Nike/IKEA US"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Neither IAH nor HOU has an airport rail/METRORail link in Dec 2026 (Route 500 is an express bus); left null."
+        }
+      ]
+    },
+    "LosAngeles": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) LA–Long Beach–Anaheim MSA median less 2026 Fed + CA FTB + 1.3% SDI + 7.65% FICA",
+      "primarySources": [
+        "CDTFA Oct 1, 2026 Measure ER 10.25% City of LA sales tax + LADOT official taxi & LAX flat-rate schedules",
+        "LA Metro Dec 2026 ($1.75 / $18 wk TAP cap / LAX Metro Transit Center) & LADWP Q4 2026 R-1A ($0.3106/kWh)",
+        "US EIA Dec 7, 2026 LA gas ($5.085/gal) + Ralphs / Vons LA supermarket shelves",
+        "Zumper / RentCafe / Apartments.com Dec 2026 rents + Carbon Health LA, Toyota US + CA DMV, Apple/Nike/IKEA US"
+      ],
+      "documentedExceptions": []
     }
   },
   "lastUpdated": "2026-12-10",
