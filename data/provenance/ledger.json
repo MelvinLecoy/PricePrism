@@ -1649,6 +1649,24 @@
         "Starbucks Perth, Anytime Fitness AU, Chemist Warehouse, Apple AU, Nike AU & IKEA Perth (Innaloo)"
       ],
       "documentedExceptions": []
+    },
+    "Brisbane": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "ABS Employee Earnings & May 2026 QLD AWOTE (0.979× AU) full-time median est. A$90,500/yr less FY26–27 ATO + 2% Medicare",
+      "primarySources": [
+        "Translink QLD permanent A$0.50 flat fare & Airtrain BNE (A$23.30) + QLD TMR regulated taxi tariffs",
+        "Energex SEQ 2026–27 DMO residential power (A$0.5133/kWh @ 250 kWh) & RACQ/FuelRadar Dec 2026 PULP 95",
+        "QLD RTA Q3 2026 & Domain Brisbane rents; Woolworths/Coles QLD; Event Cinemas; Toyota AU QLD driveaway",
+        "Starbucks Brisbane, Anytime Fitness AU, Chemist Warehouse, Apple AU, Nike AU & IKEA Logan/North Lakes"
+      ],
+      "documentedExceptions": []
     }
   },
   "lastUpdated": "2026-12-10",
