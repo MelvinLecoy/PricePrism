@@ -1832,6 +1832,50 @@
           "reason": "IKEA does not operate retail stores in Algeria in Dec 2026; left null."
         }
       ]
+    },
+    "Tunis": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "INS Tunisia median scaled for Greater Tunis (+22% = TND 1,100 gross) less 9.68% CNSS, 2025–26 IRPP & 0.5% CSS",
+      "primarySources": [
+        "Central Bank of Tunisia (BCT) Dec 2026 FX (3.09 TND/USD), Transtu Tunis Metro Léger fares & regulated yellow taxi meter",
+        "STEG Tunisia 2026 electricity slabs (0.245 TND/kWh @ 250 kWh) & GlobalPetrolPrices regulated petrol (2.53 TND/L)",
+        "Carrefour Tunisie, Monoprix Tunisie, KFC Tunisie, Mubawab/Tayara rents & Ooredoo/Orange Fibre 100 Mbps",
+        "BSB Toyota Tunisie (Corolla TND 108k), Yatoo/Mytek (iPhone 18 Pro TND 7,059), Pathé Tunis & Spotify Tunisia (12.50 DT)"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Tunis–Carthage International Airport (TUN) has no direct passenger rail/Metro Léger link in Dec 2026; left null."
+        },
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "McDonald’s does not operate in Tunisia; priced via KFC Tunisie Zinger meal (TND 18)."
+        },
+        {
+          "anchor": "6D_sbux",
+          "type": "APPROVED_NULL",
+          "reason": "Starbucks does not operate in Tunisia in Dec 2026; left null for missing-safe CPD."
+        },
+        {
+          "anchor": "8A",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Uber does not operate and Bolt was suspended in Tunisia; priced via Yassir/inDrive app taxi (TND 12)."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate retail stores in Tunisia in Dec 2026; left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
