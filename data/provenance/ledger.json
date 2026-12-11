@@ -1631,6 +1631,24 @@
           "reason": "Detroit Metropolitan Airport (DTW) has no direct rail/metro link to Ann Arbor in Dec 2026 (served by Michigan Flyer express motorcoach $15 & airport taxis); left null."
         }
       ]
+    },
+    "Perth": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "ABS Employee Earnings WA full-time median est. A$97,500/yr less FY26–27 ATO Stage 3 + 2% Medicare (38h/wk)",
+      "primarySources": [
+        "Transperth 2026 Go Anywhere flat fare overhaul (A$2.80 SmartRider Autoload incl. PER Airport Line) & WA Dept of Transport taxi tariff",
+        "Synergy WA Regulated Tariff A1 eff. Jul 1, 2026 (A$0.4777/kWh @ 250 kWh) & FuelWatch Perth Dec 2026",
+        "REIWA 2026 Perth metro 1BR/2BR rents; Woolworths/Coles WA; Hoyts Perth; Toyota AU WA driveaway",
+        "Starbucks Perth, Anytime Fitness AU, Chemist Warehouse, Apple AU, Nike AU & IKEA Perth (Innaloo)"
+      ],
+      "documentedExceptions": []
     }
   },
   "lastUpdated": "2026-12-10",

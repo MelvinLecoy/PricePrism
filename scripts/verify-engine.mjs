@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 67, 'Expected at least 67 benchmark cities (Waves 1–8 + Ann Arbor)');
+    assert.ok(data.CITIES.length >= 68, 'Expected at least 68 benchmark cities');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
