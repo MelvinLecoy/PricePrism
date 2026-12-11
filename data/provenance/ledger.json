@@ -1900,6 +1900,35 @@
           "reason": "Uber does not operate in Morocco; priced via InDrive/Careem Casablanca 10 km daytime trip (MAD 55)."
         }
       ]
+    },
+    "Marrakesh": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "HCP Morocco & Jan 2026 SMIG (Marrakesh formal median MAD 5,200 gross) less 6.74% CNSS, 2.26% AMO & 2026 IR",
+      "primarySources": [
+        "Bank Al-Maghrib Dec 2026 FX (10.15 MAD/USD), ALSA Marrakech urban bus (MAD 4) & RAK Airport posted taxi tariff (MAD 100)",
+        "SRM Marrakech-Safi (ex-RADEEMA) electricity w/ 2026 20% TVA (MAD 1.38/kWh) & Medias24 Dec 2026 petrol (MAD 14.65/L)",
+        "Mubawab 2026 Guéliz/Hivernage/Massira rents, Marjane/Carrefour Almazar, Megarama Marrakech (MAD 60) & Novotel/Ibis",
+        "Toyota Maroc, McDonald’s Guéliz, Starbucks Menara Mall, Orange Fibre (MAD 349), IKEA.ma & Netflix/Spotify Maroc"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Marrakech–Menara International Airport (RAK) has no passenger rail link in Dec 2026 (ALSA Bus L19 MAD 20 only); left null."
+        },
+        {
+          "anchor": "8A",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Uber does not operate in Morocco; priced via InDrive / Roby Marrakesh 10 km daytime trip (MAD 50)."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
