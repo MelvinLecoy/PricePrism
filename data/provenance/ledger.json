@@ -1929,6 +1929,24 @@
           "reason": "Uber does not operate in Morocco; priced via InDrive / Roby Marrakesh 10 km daytime trip (MAD 50)."
         }
       ]
+    },
+    "Seattle": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Seattle–Tacoma–Bellevue MSA median ($72,610) less 2026 Fed, FICA, WA PFML & WA Cares (0% WA income tax)",
+      "primarySources": [
+        "WA DOR Jan 1, 2026 10.55% Seattle sales tax, Sound Transit Link / King County Metro ($3.00 / $108 ORCA PugetPass) & City of Seattle taxi tariff",
+        "Seattle City Light 2026 residential tariff ($0.1818/kWh @ 250 kWh), US EIA Dec 7, 2026 Seattle gas ($4.526/gal) & Seattle Sweetened Beverage Tax",
+        "Apartments.com / Zillow Dec 2026 Capitol Hill, Belltown, Shoreline/Burien/Renton rents & Fred Meyer / Safeway groceries",
+        "Toyota US + WA DOL/RTA fees, Starbucks Seattle HQ, AMC Pacific Place, Visible, Quantum Fiber, Apple/Nike US & IKEA Renton"
+      ],
+      "documentedExceptions": []
     }
   },
   "lastUpdated": "2026-12-10",

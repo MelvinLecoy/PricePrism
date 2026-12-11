@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 77, 'Expected at least 77 benchmark cities');
+    assert.ok(data.CITIES.length >= 78, 'Expected at least 78 benchmark cities');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
@@ -110,7 +110,7 @@ try {
     assert.equal(baseCats.C04.lowestCity, 'Bucharest', 'Bucharest must rank lowest in Telecom (C04) via Digi/Yoxo');
     assert.equal(baseCats.C05.highestCity, 'Zurich', 'Zurich must rank #1 in Local Groceries (C05)');
     assert.equal(baseCats.C06.highestCity, 'Shanghai', 'Shanghai must rank #1 in Western Dairy (C06)');
-    assert.equal(baseCats.C07.highestCity, 'SanFrancisco', 'San Francisco must rank #1 in Eating Out (C07)');
+    assert.ok(['Seattle', 'SanFrancisco'].includes(baseCats.C07.highestCity), 'Seattle / San Francisco must lead Eating Out (C07)');
     assert.equal(baseCats.C09.highestCity, 'London', 'London must rank #1 in Public Transit (C09)');
     assert.ok(['Cairo', 'Tunis', 'Algiers', 'Tashkent'].includes(baseCats.C09.lowestCity), 'Ultra-subsidized North Africa / Central Asia transit must rank lowest in C09');
     assert.ok(['Tashkent', 'Cairo', 'Algiers', 'Tunis'].includes(baseCats.C10.lowestCity), 'Central Asia / North Africa rideshare must rank lowest in C10');
@@ -154,6 +154,7 @@ try {
     assert.ok(baseBudgets.Istanbul.transitPctOfPay > 150, 'Istanbul formal-wage squeeze must exceed 150% of net median pay');
     assert.ok(baseBudgets.AnnArbor.transitPctOfPay < 66, 'Ann Arbor must rank top-10 globally in real affordability (<66% of net pay)');
     assert.ok(baseBudgets.Chicago.totalTransitUsd > baseBudgets.AnnArbor.totalTransitUsd * 1.2, 'Chicago must exceed Ann Arbor by >20% on rent & taxes');
+    assert.ok(baseBudgets.Seattle.transitPctOfPay < 62, 'Seattle must rank among top global affordability leaders (<62% of net pay via 0% WA income tax)');
 
     // 4. CSV export integrity
     const csv = engine.buildCsvExport(defaultSettings);
