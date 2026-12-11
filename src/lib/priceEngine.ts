@@ -65,6 +65,7 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   EGP: { symbol: 'EGP ', perUsd: 54.26, decimals: 0 },
   DZD: { symbol: 'DZD ', perUsd: 138.65, decimals: 0 },
   TND: { symbol: 'TND ', perUsd: 3.09, decimals: 2 },
+  MAD: { symbol: 'MAD ', perUsd: 10.15, decimals: 2 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);

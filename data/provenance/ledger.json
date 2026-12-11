@@ -1876,6 +1876,30 @@
           "reason": "IKEA does not operate retail stores in Tunisia in Dec 2026; left null."
         }
       ]
+    },
+    "Casablanca": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "HCP Morocco & Jan 2026 SMIG (Casablanca formal median MAD 6,500 gross) less 6.74% CNSS, 2.26% AMO & 2026 IR (40k exempt)",
+      "primarySources": [
+        "Bank Al-Maghrib (bkam.ma) Dec 2026 FX (10.15 MAD/USD), Casatramway (8 / 230 MAD) & ONCF CMN airport train (55 MAD)",
+        "Lydec/SRM Casablanca-Settat electricity w/ 2026 20% TVA (MAD 1.38/kWh) & Medias24 Dec 2026 petrol (MAD 14.65/L)",
+        "Marjane/Carrefour Maroc groceries, McDonald’s Maroc (Big Mac Menu MAD 68), Starbucks Maroc & Mubawab 2026 rents",
+        "Toyota Maroc (Corolla Prestige HEV MAD 270.9k), IKEA Maroc Zenata, Orange Fibre (MAD 349) & Netflix/Spotify Maroc"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "8A",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Uber does not operate in Morocco; priced via InDrive/Careem Casablanca 10 km daytime trip (MAD 55)."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
