@@ -1405,6 +1405,208 @@
         "Zumper / RentCafe / Apartments.com Dec 2026 rents + Carbon Health LA, Toyota US + CA DMV, Apple/Nike/IKEA US"
       ],
       "documentedExceptions": []
+    },
+    "Athens": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Ministry of Labor ERGANI & e-EFKA 2025–2026 Attica FT median (€1,360×14) less 13.37% e-EFKA & Law 5246/2025 2026 PIT w/ €777 credit",
+      "primarySources": [
+        "OASA (oasa.gr) 2026 Metro/ATH fares (€1.20 / €27 / €9) & Greek Ministry of Transport €50 ATH daytime flat taxi",
+        "DEI (PPC) Dec 2026 Green G1 electricity tariff w/ ADMIE/DEDDIE/ETMEAR/YKO + 6% VAT (€0.2852/kWh)",
+        "Sklavenitis (sklavenitis.gr), AB Vassilopoulos, FuelPrices.gr Dec 2026 & EOF galinos.gr pharma prices",
+        "Spitogatos SPI Q3 2026 rents + koinoxrista; Toyota Hellas, iStorm/Plaisio, Nike GR & IKEA GR"
+      ],
+      "documentedExceptions": []
+    },
+    "Istanbul": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "TÜİK/SGK 2026 Istanbul formal salaried median (₺55,000 gross, 1.49× net Asgari Ücret) less 15% SGK, 2026 GV w/ min-wage exemption & 0.759% stamp",
+      "primarySources": [
+        "UKOME Jul 2026 İETT/Metro İstanbul & M11 IST Airport fares (₺46.20 / ₺3,628 Mavi Kart) & yellow taxi meter",
+        "EPDK Q4 2026 residential electricity tariff (₺3.24/₺4.86 = ₺3.30/kWh @ 250 kWh) & Opet/Petrol Ofisi Dec 2026 fuel",
+        "Migros Sanal Market Oct–Dec 2026 groceries, TİTCK 2026 Nurofen & İstanbul Berberler Odası Class B tariff",
+        "BETAM/Sahibinden/Emlakjet Q4 2026 rents + aidat; Toyota TR, apple.com/tr (₺137,999), Nike TR & IKEA TR"
+      ],
+      "documentedExceptions": []
+    },
+    "Vienna": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Statistik Austria 2024 FT median indexed +6.4% via Tariflohnindex 16 to Dec 2026 (€59,241/yr × 14) less SV & 2026 EStG",
+      "primarySources": [
+        "Wiener Linien Jan 2026 tariff reform (€3.00 digital / €65.20 31 Tage WIEN) & ÖBB S7/Railjet VIE (€5.50)",
+        "Wien Energie & Wiener Netze 2026 residential power (€0.3007/kWh @ 250 kWh) & ÖAMTC Dec 2026 Eurosuper 95",
+        "BILLA, SPAR Austria, 2026 Wahlarzt-Kosten-Report (€108) & Austrian Apotheke retail tariffs",
+        "Immopreise/Willhaben Dec 2026 Bruttomiete; Toyota AT, HoT/Magenta, Apple/Nike/IKEA AT"
+      ],
+      "documentedExceptions": []
+    },
+    "Berlin": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Bundesagentur für Arbeit Entgeltatlas (Dec 2025 cutoff, pub. 2026) Berlin FT median €4,459/mo less 21.75% SV & 2026 §32a EStG StKl I",
+      "primarySources": [
+        "Deutschlandticket Jan 2026 (€63/mo) & BVG/VBB Jan 2026 Berlin AB (€4.00) / ABC BER (€5.00)",
+        "Vattenfall Grundversorgung Berlin Basis eff. Apr 1, 2026 (€0.3793/kWh + €13.40/mo = €0.4329/kWh) & ADAC Dec 2026 E10",
+        "REWE / EDEKA Berlin, Jan 2026 permanent 7% DE restaurant food VAT & GOÄ/GOZ self-pay schedules",
+        "ImmoScout24 Q3 2026 Warmmiete; Toyota DE, fraenk/Vodafone, FitX Nov 2026, Apple/Nike/IKEA DE"
+      ],
+      "documentedExceptions": []
+    },
+    "Munich": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Bundesagentur für Arbeit Entgeltatlas (Dec 2025 cutoff, pub. 2026) Stadt München FT median €5,600/mo less 21.75% SV & 2026 §32a EStG StKl I",
+      "primarySources": [
+        "Deutschlandticket Jan 2026 (€63/mo), MVVswipe Zone M (€3.74) / M–5 MUC (€15.10), €96 MUC taxi & statutory Uber min fare",
+        "SWM Grundversorgung M-Strom eff. Feb 1, 2026 (€0.3244/kWh + €149.70/yr = €0.3743/kWh) & ADAC Dec 2026 E10",
+        "REWE / EDEKA Munich, Jan 2026 permanent 7% DE restaurant food VAT & Munich GOÄ/GOZ schedules",
+        "ImmoScout24 Q3 2026 Warmmiete; Toyota DE, fraenk/Vodafone, FitX Nov 2026, Apple/Nike/IKEA DE"
+      ],
+      "documentedExceptions": []
+    },
+    "Amsterdam": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "CPB/CBS 2026 Modaal (€48,000) × 1.10× CBS Groot-Amsterdam FT premium less 2026 Box 1 & algemene/arbeidskorting",
+      "primarySources": [
+        "GVB 2026 OVpay (€1.16 + €0.217/km) & GVB Vrij (€129/mo), NS Schiphol OVpay (€5.50) & Jan 2026 21% NL hotel VAT",
+        "Vattenfall NL + Liander 2026 netbeheer less €628.96/yr vermindering energiebelasting (€0.3037/kWh net) & ANWB Dec 2026 Euro95",
+        "Albert Heijn (ah.nl), Kruidvat & official NZa 2026 Passantentarief (€33.80) / dental C002+M03 (€78.97)",
+        "Pararius 2026 rents + servicekosten; Toyota NL (incl. BPM), Simyo/Odido, Basic-Fit, Apple/Nike/IKEA NL"
+      ],
+      "documentedExceptions": []
+    },
+    "Oslo": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "SSB Norway (Nov 2025, pub. Feb 2026) Oslo FT median NOK 62,350/mo less 2026 Skatteetaten (7.6% trygdeavgift, 22% alminnelig inntekt, trinnskatt)",
+      "primarySources": [
+        "Ruter 2026 Zone 1 single (NOK 46) & regular structural 30-day pass (NOK 805; temporary Nov 2026 pilot NOK 495) + Vy OSL (NOK 134)",
+        "2026 Norgespris fixed electricity (64% Oslo uptake: NOK 0.50 incl. MVA) + Tibber + Elvia Trinn 2 (NOK 2.14/kWh)",
+        "Oda.com, Meny, DrivstoffAppen/Circle K Dec 2026, Dr.Dropin Oslo & Apotek 1",
+        "Utleiemegleren / SSB Oslo 2-roms & 3-roms rents; Toyota NO Corolla Cross Hybrid, Chilimobil/GlobalConnect, Apple/Nike/IKEA NO"
+      ],
+      "documentedExceptions": []
+    },
+    "Copenhagen": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Danmarks Statistik Lønstruktur 2025 (LONS30, pub. Sep 2026) Region Hovedstaden median less 12% pension/ATP & 2026 AM/bundskat/Kbh 23.39%",
+      "primarySources": [
+        "DOT / DSB 2026 2-zone single (DKK 24) / Pendlerkort (DKK 530) / 3-zone CPH airport rail (DKK 30) & Taxa 4x35 meter",
+        "Nord Pool DK2 Nov 2026 spot (€188/MWh = DKK 1.82 incl. moms) + Andel + Radius Q4 + 2026 EU-min elafgift (DKK 3.00/kWh)",
+        "BilkaToGo, Nemlig.com, OK/Q8 Dec 2026 petrol, Lægerne Danmark, KL/Tandlægeforeningen & Jan 2026 25% fitness MOMS",
+        "BoligPortal Q4 2026 2-vær & 3-vær rents; Toyota DK (incl. registreringsafgift), OiSTER/Hiper, Apple/Nike/IKEA DK"
+      ],
+      "documentedExceptions": []
+    },
+    "Reykjavik": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "Statistics Iceland 2025 FT regular median uprated +5.5% YoY (Oct 2026 Wage Index) less 4% pension, 2026 Skatturinn + 14.97% Reykjavik útsvar & 0.7% union",
+      "primarySources": [
+        "Strætó eff. Jul 16, 2026 Klapp fares (ISK 690 / ISK 12,000), Hreyfill Mar 2026 taxi & Jan 1, 2026 petrol excise abolition (bensinverd.is ISK 243/L)",
+        "Veitur A1D Apr/Jul 2026 + ON Power Sept 2026 residential electricity incl. 24% VSK (ISK 30.76/kWh @ 250 kWh)",
+        "Krónan (kronan.is), ÁTVR Vínbúðin, Lyfja, Starbucks Iceland (opened Jul 2025), Reykjavik Roasters & Ministry of Health ósjúkratryggðir GP fee",
+        "myigloo.is / HMS Leiguskrá Dec 2026 rents; Toyota IS, Nova/Hringdu, Epli/Macland, Air.is & IKEA Iceland"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Iceland has zero passenger railways; KEF International Airport is connected only by road (Flybus/Airport Direct/Strætó Bus 55/taxi)."
+        },
+        {
+          "anchor": "6B",
+          "type": "PEER_EQUIVALENT",
+          "reason": "McDonald’s exited Iceland in 2009; priced using KFC Iceland standard burger/twister combo meal (ISK 2,399), cross-checked against direct successor Metro."
+        },
+        {
+          "anchor": "8A",
+          "type": "PEER_EQUIVALENT",
+          "reason": "Uber does not operate in Iceland; priced using Hopp Taxi (hopp.bike), Reykjavik’s licensed upfront-fare app ride-hailing platform."
+        }
+      ]
+    },
+    "Montreal": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "StatCan LFS 2025–2026 QC FT median less 2026 Fed 14% (w/ 16.5% QC abatement) + Revenu Québec + QPP 6.30%/QC EI 1.30%/QPIP 0.430%",
+      "primarySources": [
+        "ARTM / STM Jul 1, 2026 OPUS Zone A fares (C$3.75 / C$110), rem.info & CTQ / ADMTL taxi tariff + QC Bill 72 pre-tax tipping",
+        "Hydro-Québec Rate D Apr 1, 2026 residential tariff + 14.975% GST+QST (C$0.1449/kWh @ 250 kWh)",
+        "Maxi, Super C, Metro QC, RMAAQ 2026 regulated milk, RACJ beer floors & Pharmaprix",
+        "Rentals.ca & liv.rent late-2026 Greater Montreal rents; ACDQ 2026, Fizz/EBOX, Toyota CA + SAAQ CMM, Apple/Nike/IKEA CA"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "REM YUL–Aéroport-Montréal-Trudeau rail station is scheduled to open in late 2027 (rem.info/admtl.com); only STM 747 express bus (C$11.25) serves YUL in Dec 2026; left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",

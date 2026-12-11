@@ -55,6 +55,10 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   CLP: { symbol: 'CLP ', perUsd: 1030, decimals: 0 },
   COP: { symbol: 'COP ', perUsd: 3515, decimals: 0 },
   UYU: { symbol: '$U ', perUsd: 41.3, decimals: 0 },
+  TRY: { symbol: '₺', perUsd: 51.1, decimals: 2 },
+  NOK: { symbol: 'NOK ', perUsd: 9.86, decimals: 2 },
+  DKK: { symbol: 'DKK ', perUsd: 6.91, decimals: 2 },
+  ISK: { symbol: 'ISK ', perUsd: 126.02, decimals: 0 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);

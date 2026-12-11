@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 56, 'Expected at least 56 benchmark cities (Waves 1–7)');
+    assert.ok(data.CITIES.length >= 66, 'Expected at least 66 benchmark cities (Waves 1–8)');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
@@ -144,6 +144,14 @@ try {
     assert.ok(baseBudgets.NYC.totalTransitUsd > baseBudgets.Houston.totalTransitUsd * 2.3, 'NYC must exceed Houston by >2.3x inside the same country');
     assert.ok(baseBudgets.Taipei.transitPctOfPay < 92, 'Taipei must sit below 92% of local median net pay');
     assert.ok(baseBudgets.HongKong.totalTransitUsd > 3800 && baseBudgets.HongKong.exRentTransitUsd < 800, 'Hong Kong shelter-vs-ex-rent wedge sanity check');
+    assert.equal(baseCats.C15.highestCity, 'Reykjavik', 'Reykjavik must rank #1 in Alcohol & Bars (C15)');
+    assert.equal(baseCats.C16.highestCity, 'Reykjavik', 'Reykjavik must rank #1 in Gym & Cinema (C16)');
+    assert.ok(baseBudgets.Reykjavik.exRentTransitUsd > baseBudgets.Zurich.exRentTransitUsd, 'Reykjavik Ex-Rent must edge Zurich as #1 globally');
+    assert.ok(baseBudgets.Vienna.transitPctOfPay < 63, 'Vienna must rank top-3 globally in real affordability (<63% of net pay)');
+    assert.ok(baseBudgets.Oslo.transitPctOfPay < 68, 'Oslo must sit below 68% of local median net pay');
+    assert.ok(baseBudgets.Munich.totalTransitUsd > baseBudgets.Berlin.totalTransitUsd * 1.2, 'Munich must exceed Berlin by >20% on shelter/services gap');
+    assert.ok(baseBudgets.Toronto.totalTransitUsd > baseBudgets.Montreal.totalTransitUsd * 1.15, 'Toronto must exceed Montreal by >15% on rent & hydro gap');
+    assert.ok(baseBudgets.Istanbul.transitPctOfPay > 150, 'Istanbul formal-wage squeeze must exceed 150% of net median pay');
 
     // 4. CSV export integrity
     const csv = engine.buildCsvExport(defaultSettings);

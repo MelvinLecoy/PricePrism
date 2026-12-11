@@ -27,14 +27,14 @@ interface CityComparatorViewProps {
 }
 
 const INTERESTING_PAIRS: Array<{ a: CityId; b: CityId; label: string }> = [
+  { a: 'Berlin', b: 'Munich', label: 'Berlin vs. Munich' },
+  { a: 'Oslo', b: 'Copenhagen', label: 'Oslo vs. Copenhagen' },
+  { a: 'Vienna', b: 'Amsterdam', label: 'Vienna vs. Amsterdam' },
+  { a: 'Athens', b: 'Istanbul', label: 'Athens vs. Istanbul' },
+  { a: 'Montreal', b: 'Toronto', label: 'Montreal vs. Toronto' },
+  { a: 'Reykjavik', b: 'Zurich', label: 'Reykjavik vs. Zurich' },
   { a: 'NYC', b: 'Houston', label: 'NYC vs. Houston' },
-  { a: 'SanFrancisco', b: 'LosAngeles', label: 'SF vs. Los Angeles' },
-  { a: 'Boston', b: 'Denver', label: 'Boston vs. Denver' },
-  { a: 'SaoPaulo', b: 'Montevideo', label: 'São Paulo vs. Montevideo' },
-  { a: 'Bogota', b: 'Medellin', label: 'Bogotá vs. Medellín' },
-  { a: 'CapeTown', b: 'Johannesburg', label: 'Cape Town vs. Joburg' },
   { a: 'HongKong', b: 'Shenzhen', label: 'Hong Kong vs. Shenzhen' },
-  { a: 'Mumbai', b: 'NewDelhi', label: 'Mumbai vs. New Delhi' },
 ];
 
 export const CityComparatorView: React.FC<CityComparatorViewProps> = ({
