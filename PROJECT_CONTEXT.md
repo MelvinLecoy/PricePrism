@@ -11,8 +11,8 @@
 - **GitHub Repository:** https://github.com/MelvinLecoy/PricePrism
 - **Local Workspace Path:** `/Users/dz/.gemini/antigravity/scratch/priceprism`
 - **Current Scale (as of Dec 10, 2026 / Wave 8 + Ann Arbor):**
-  - **71 Audited Global Cities** across **37 Currencies** and **7 Regional Filter Buckets**
-  - **44 Standardized Product Descriptions (SPDs)** = **3,124 verified anchor cells**
+  - **72 Audited Global Cities** across **38 Currencies** and **7 Regional Filter Buckets**
+  - **44 Standardized Product Descriptions (SPDs)** = **3,168 verified anchor cells**
   - **18 Economically Homogeneous Price Categories** across **5 Domains**
   - **10 FX-Invariant / Work-Time Structural Ratios** + **4 Built-In Lifestyle Personas** (live interactive 18-slider weighting)
   - **0 Audit Errors · 0 Audit Warnings · 804/804 Same-Person Checks Passed · 201/201 Freshness SLA Buckets Fresh**

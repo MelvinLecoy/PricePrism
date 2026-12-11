@@ -1,12 +1,12 @@
 {
-  "auditedAt": "2026-12-11T02:22:29.700Z",
+  "auditedAt": "2026-12-11T06:52:48.742Z",
   "asOfDate": "2026-12-11",
   "vintageDate": "2026-12-10",
   "protocolVersion": "3.0.0",
-  "previousRunFile": "2026-12-10_wave9-03-auckland-70-total.json",
+  "previousRunFile": "2026-12-10_wave9-04-ulaanbaatar-71-total.json",
   "summary": {
     "status": "PASS",
-    "citiesAudited": 71,
+    "citiesAudited": 72,
     "anchorsAudited": 44,
     "categoriesAudited": 18,
     "errors": 0,
@@ -1011,6 +1011,20 @@
       "transitPassBreakeven": 44,
       "iphoneUsdSanity": 1808.35,
       "nikeUsdSanity": 127.21
+    },
+    "TelAviv": {
+      "monthlyHoursPerNetWage": 181.98,
+      "barberToCleaningRatio": 1.27,
+      "barberToQuickLunchRatio": 2.5,
+      "sitDownToQuickLunchRatio": 2.8,
+      "gpToBarberRatio": 3.68,
+      "localBeerToRetailBeerRatio": 3.77,
+      "pubBeerVsLocalBeer": 1.25,
+      "centralityGradient": 1.48,
+      "core1BrImpliedAreaRatio": 1,
+      "transitPassBreakeven": 39.38,
+      "iphoneUsdSanity": 1575.45,
+      "nikeUsdSanity": 136.33
     }
   },
   "categoryStats": {
@@ -1018,8 +1032,8 @@
       "shortName": "Shelter (Space)",
       "method": "BASKET",
       "sigma": 0.1,
-      "rho": 0.975,
-      "obsCount": 142,
+      "rho": 0.976,
+      "obsCount": 144,
       "policyExempt": false
     },
     "C02": {
@@ -1027,7 +1041,7 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 71,
+      "obsCount": 72,
       "policyExempt": false
     },
     "C03": {
@@ -1035,7 +1049,7 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 71,
+      "obsCount": 72,
       "policyExempt": false
     },
     "C04": {
@@ -1043,31 +1057,31 @@
       "method": "BASKET",
       "sigma": 0.312,
       "rho": 0.789,
-      "obsCount": 142,
+      "obsCount": 144,
       "policyExempt": true
     },
     "C05": {
       "shortName": "Local Groceries",
       "method": "BASKET",
-      "sigma": 0.298,
-      "rho": 0.44,
-      "obsCount": 284,
+      "sigma": 0.296,
+      "rho": 0.455,
+      "obsCount": 288,
       "policyExempt": true
     },
     "C06": {
       "shortName": "Western Dairy",
       "method": "BASKET",
-      "sigma": 0.196,
-      "rho": 0.678,
-      "obsCount": 142,
+      "sigma": 0.195,
+      "rho": 0.682,
+      "obsCount": 144,
       "policyExempt": false
     },
     "C07": {
       "shortName": "Eating Out (Meals)",
       "method": "BASKET",
-      "sigma": 0.185,
-      "rho": 0.91,
-      "obsCount": 213,
+      "sigma": 0.184,
+      "rho": 0.912,
+      "obsCount": 216,
       "policyExempt": false
     },
     "C08": {
@@ -1075,15 +1089,15 @@
       "method": "CPD",
       "sigma": 0.134,
       "rho": 0.792,
-      "obsCount": 139,
+      "obsCount": 140,
       "policyExempt": false
     },
     "C09": {
       "shortName": "Public Transit",
       "method": "CPD",
-      "sigma": 0.292,
+      "sigma": 0.29,
       "rho": 0.869,
-      "obsCount": 142,
+      "obsCount": 144,
       "policyExempt": true
     },
     "C10": {
@@ -1091,23 +1105,23 @@
       "method": "BASKET",
       "sigma": 0.19,
       "rho": 0.945,
-      "obsCount": 142,
+      "obsCount": 144,
       "policyExempt": false
     },
     "C11": {
       "shortName": "Car & Fuel",
       "method": "BASKET",
-      "sigma": 0.284,
-      "rho": 0.414,
-      "obsCount": 142,
+      "sigma": 0.282,
+      "rho": 0.437,
+      "obsCount": 144,
       "policyExempt": true
     },
     "C12": {
       "shortName": "Mass Services (2A)",
       "method": "CPD",
-      "sigma": 0.196,
-      "rho": 0.946,
-      "obsCount": 142,
+      "sigma": 0.195,
+      "rho": 0.947,
+      "obsCount": 144,
       "policyExempt": false
     },
     "C13": {
@@ -1115,55 +1129,55 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 71,
+      "obsCount": 72,
       "policyExempt": false
     },
     "C14": {
       "shortName": "Private Clinical",
       "method": "BASKET",
-      "sigma": 0.29,
+      "sigma": 0.289,
       "rho": 0.878,
-      "obsCount": 142,
+      "obsCount": 144,
       "policyExempt": true
     },
     "C15": {
       "shortName": "Alcohol & Bars",
       "method": "BASKET",
-      "sigma": 0.265,
-      "rho": 0.743,
-      "obsCount": 142,
+      "sigma": 0.264,
+      "rho": 0.748,
+      "obsCount": 144,
       "policyExempt": false
     },
     "C16": {
       "shortName": "Gym & Cinema",
       "method": "BASKET",
-      "sigma": 0.346,
-      "rho": 0.34,
-      "obsCount": 142,
+      "sigma": 0.345,
+      "rho": 0.344,
+      "obsCount": 144,
       "policyExempt": true
     },
     "C17": {
       "shortName": "Streaming Media",
       "method": "BASKET",
       "sigma": 0.235,
-      "rho": 0.884,
-      "obsCount": 130,
+      "rho": 0.88,
+      "obsCount": 132,
       "policyExempt": false
     },
     "C18": {
       "shortName": "Global Tradables",
       "method": "CPD",
-      "sigma": 0.14,
-      "rho": 0.222,
-      "obsCount": 197,
+      "sigma": 0.139,
+      "rho": 0.227,
+      "obsCount": 200,
       "policyExempt": true
     },
     "C14_CLINICAL_PAIR": {
       "shortName": "Clinical Labor Pair (10A+10B)",
       "method": "AUDIT_PAIR",
-      "sigma": 0.29,
+      "sigma": 0.289,
       "rho": 0.878,
-      "obsCount": 142,
+      "obsCount": 144,
       "policyExempt": false
     }
   },
@@ -2867,6 +2881,30 @@
     },
     {
       "city": "Ulaanbaatar",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "TelAviv",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "TelAviv",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "TelAviv",
       "tier": "T3_STRUCTURAL",
       "lastRefreshed": "2026-12-10",
       "ageDays": 1,

@@ -1735,6 +1735,35 @@
           "reason": "IKEA does not operate retail stores in Mongolia in Dec 2026; left null."
         }
       ]
+    },
+    "TelAviv": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "CBS Israel late-2026 wage reports (Tel Aviv District FT median est. ₪13,500) less 2026 Mas Hachnasa, Bituach Leumi & 6% Pensia Chova",
+      "primarySources": [
+        "Bank of Israel Dec 2026 representative rate (3.30 ILS/USD), Derech Shaveh Rav-Kav fares (₪8 / ₪315) & Israel Railways TLV (₪11.50)",
+        "IEC 2026 household electricity tariff (₪0.64/kWh incl. 18% VAT) & Ministry of Energy Dec 1, 2026 95-octane ceiling (₪7.61/L)",
+        "Shufersal/Rami Levy & Israeli Ministry of Economy price-controlled eggs/milk, Yad2 rents & Gett regulated taxi meter",
+        "Union Motors Toyota Israel (₪159,990), iDigital/KSP (₪5,199), IKEA Israel (₪245), Golan/Partner & Spotify/Netflix IL"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "6D_sbux",
+          "type": "APPROVED_NULL",
+          "reason": "Starbucks exited Israel in 2003 and operates zero stores in Dec 2026; left null for missing-safe CPD."
+        },
+        {
+          "anchor": "8A",
+          "type": "PEER_EQUIVALENT",
+          "reason": "UberX does not operate legally in Israel; priced via Gett app-dispatched licensed Tel Aviv metered taxi (₪65)."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",

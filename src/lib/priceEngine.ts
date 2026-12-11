@@ -61,6 +61,7 @@ export const CURRENCY_META: Record<CurrencyCode, { symbol: string; perUsd: numbe
   ISK: { symbol: 'ISK ', perUsd: 126.02, decimals: 0 },
   NZD: { symbol: 'NZ$', perUsd: 1.845, decimals: 2 },
   MNT: { symbol: '₮', perUsd: 3616, decimals: 0 },
+  ILS: { symbol: '₪', perUsd: 3.3, decimals: 2 },
 };
 
 export const CITY_IDS: CityId[] = CITIES.map((c) => c.id);
