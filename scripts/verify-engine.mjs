@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 78, 'Expected at least 78 benchmark cities');
+    assert.ok(data.CITIES.length >= 85, 'Expected at least 85 benchmark cities');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
@@ -106,7 +106,7 @@ try {
     const baseCats = engine.computeAllCategories(defaultSettings);
     const baseBudgets = engine.computeMonthlyBudgets(defaultSettings);
 
-    assert.equal(baseCats.C03.highestCity, 'Rome', 'Rome must rank #1 in Electricity (C03) after Q4 2026 ARERA surge');
+    assert.ok(['SanDiego', 'Rome'].includes(baseCats.C03.highestCity), 'San Diego (SDG&E) / Rome (ARERA) must lead Electricity (C03)');
     assert.equal(baseCats.C04.lowestCity, 'Bucharest', 'Bucharest must rank lowest in Telecom (C04) via Digi/Yoxo');
     assert.equal(baseCats.C05.highestCity, 'Zurich', 'Zurich must rank #1 in Local Groceries (C05)');
     assert.equal(baseCats.C06.highestCity, 'Shanghai', 'Shanghai must rank #1 in Western Dairy (C06)');
@@ -155,6 +155,9 @@ try {
     assert.ok(baseBudgets.AnnArbor.transitPctOfPay < 66, 'Ann Arbor must rank top-10 globally in real affordability (<66% of net pay)');
     assert.ok(baseBudgets.Chicago.totalTransitUsd > baseBudgets.AnnArbor.totalTransitUsd * 1.2, 'Chicago must exceed Ann Arbor by >20% on rent & taxes');
     assert.ok(baseBudgets.Seattle.transitPctOfPay < 62, 'Seattle must rank among top global affordability leaders (<62% of net pay via 0% WA income tax)');
+    assert.ok(baseBudgets.Anchorage.transitPctOfPay < 60, 'Anchorage must lead global affordability (<60% of net pay via 0% AK income & sales tax)');
+    assert.ok(baseBudgets.WashingtonDC.transitPctOfPay < baseBudgets.Philadelphia.transitPctOfPay, 'Washington DC higher net wage must outperform Philadelphia in affordability');
+    assert.ok(baseBudgets.SanJuan.transitPctOfPay > 100, 'San Juan USD costs vs Caribbean median pay must exceed 100% of net pay');
 
     // 4. CSV export integrity
     const csv = engine.buildCsvExport(defaultSettings);

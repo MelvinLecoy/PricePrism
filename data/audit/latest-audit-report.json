@@ -1,12 +1,12 @@
 {
-  "auditedAt": "2026-12-11T16:10:07.812Z",
+  "auditedAt": "2026-12-11T16:27:28.456Z",
   "asOfDate": "2026-12-11",
   "vintageDate": "2026-12-10",
   "protocolVersion": "3.0.0",
-  "previousRunFile": "2026-12-10_wave9-10-marrakesh-77-total.json",
+  "previousRunFile": "2026-12-10_wave9-11-seattle-78-total.json",
   "summary": {
     "status": "PASS",
-    "citiesAudited": 78,
+    "citiesAudited": 85,
     "anchorsAudited": 44,
     "categoriesAudited": 18,
     "errors": 0,
@@ -1109,15 +1109,113 @@
       "transitPassBreakeven": 36,
       "iphoneUsdSanity": 1325.49,
       "nikeUsdSanity": 127.13
+    },
+    "SanDiego": {
+      "monthlyHoursPerNetWage": 173.28,
+      "barberToCleaningRatio": 0.8,
+      "barberToQuickLunchRatio": 3.56,
+      "sitDownToQuickLunchRatio": 2.47,
+      "gpToBarberRatio": 4.48,
+      "localBeerToRetailBeerRatio": 3.47,
+      "pubBeerVsLocalBeer": 1.29,
+      "centralityGradient": 1.37,
+      "core1BrImpliedAreaRatio": 1.2,
+      "transitPassBreakeven": 28.33,
+      "iphoneUsdSanity": 1291.92,
+      "nikeUsdSanity": 123.91
+    },
+    "Anchorage": {
+      "monthlyHoursPerNetWage": 173.28,
+      "barberToCleaningRatio": 0.75,
+      "barberToQuickLunchRatio": 3.31,
+      "sitDownToQuickLunchRatio": 1.99,
+      "gpToBarberRatio": 4.9,
+      "localBeerToRetailBeerRatio": 2.43,
+      "pubBeerVsLocalBeer": 1.45,
+      "centralityGradient": 1.26,
+      "core1BrImpliedAreaRatio": 1.12,
+      "transitPassBreakeven": 30,
+      "iphoneUsdSanity": 1199,
+      "nikeUsdSanity": 115
+    },
+    "Atlanta": {
+      "monthlyHoursPerNetWage": 173.33,
+      "barberToCleaningRatio": 0.78,
+      "barberToQuickLunchRatio": 3.67,
+      "sitDownToQuickLunchRatio": 2.88,
+      "gpToBarberRatio": 4.17,
+      "localBeerToRetailBeerRatio": 3.48,
+      "pubBeerVsLocalBeer": 1.36,
+      "centralityGradient": 1.69,
+      "core1BrImpliedAreaRatio": 1.44,
+      "transitPassBreakeven": 38,
+      "iphoneUsdSanity": 1305.71,
+      "nikeUsdSanity": 125.24
+    },
+    "Orlando": {
+      "monthlyHoursPerNetWage": 173.35,
+      "barberToCleaningRatio": 0.77,
+      "barberToQuickLunchRatio": 3.21,
+      "sitDownToQuickLunchRatio": 2.59,
+      "gpToBarberRatio": 4.56,
+      "localBeerToRetailBeerRatio": 3.48,
+      "pubBeerVsLocalBeer": 1.32,
+      "centralityGradient": 1.49,
+      "core1BrImpliedAreaRatio": 1.36,
+      "transitPassBreakeven": 25,
+      "iphoneUsdSanity": 1276.94,
+      "nikeUsdSanity": 122.48
+    },
+    "WashingtonDC": {
+      "monthlyHoursPerNetWage": 173.35,
+      "barberToCleaningRatio": 0.82,
+      "barberToQuickLunchRatio": 3.49,
+      "sitDownToQuickLunchRatio": 2.6,
+      "gpToBarberRatio": 4.48,
+      "localBeerToRetailBeerRatio": 4.4,
+      "pubBeerVsLocalBeer": 1.29,
+      "centralityGradient": 1.69,
+      "core1BrImpliedAreaRatio": 1.26,
+      "transitPassBreakeven": 34.78,
+      "iphoneUsdSanity": 1270.94,
+      "nikeUsdSanity": 121.9
+    },
+    "Philadelphia": {
+      "monthlyHoursPerNetWage": 173.36,
+      "barberToCleaningRatio": 0.86,
+      "barberToQuickLunchRatio": 3.31,
+      "sitDownToQuickLunchRatio": 2.52,
+      "gpToBarberRatio": 3.45,
+      "localBeerToRetailBeerRatio": 3.84,
+      "pubBeerVsLocalBeer": 1.25,
+      "centralityGradient": 1.57,
+      "core1BrImpliedAreaRatio": 1.3,
+      "transitPassBreakeven": 40,
+      "iphoneUsdSanity": 1294.92,
+      "nikeUsdSanity": 115
+    },
+    "SanJuan": {
+      "monthlyHoursPerNetWage": 173.32,
+      "barberToCleaningRatio": 0.89,
+      "barberToQuickLunchRatio": 2.67,
+      "sitDownToQuickLunchRatio": 2.48,
+      "gpToBarberRatio": 1.98,
+      "localBeerToRetailBeerRatio": 2.66,
+      "pubBeerVsLocalBeer": 1.58,
+      "centralityGradient": 1.81,
+      "core1BrImpliedAreaRatio": 1.2,
+      "transitPassBreakeven": 33.33,
+      "iphoneUsdSanity": 1336.89,
+      "nikeUsdSanity": 128.23
     }
   },
   "categoryStats": {
     "C01": {
       "shortName": "Shelter (Space)",
       "method": "BASKET",
-      "sigma": 0.1,
-      "rho": 0.98,
-      "obsCount": 156,
+      "sigma": 0.099,
+      "rho": 0.977,
+      "obsCount": 170,
       "policyExempt": false
     },
     "C02": {
@@ -1125,7 +1223,7 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 78,
+      "obsCount": 85,
       "policyExempt": false
     },
     "C03": {
@@ -1133,79 +1231,79 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 78,
+      "obsCount": 85,
       "policyExempt": false
     },
     "C04": {
       "shortName": "Telecom Bundle",
       "method": "BASKET",
-      "sigma": 0.31,
+      "sigma": 0.301,
       "rho": 0.789,
-      "obsCount": 156,
+      "obsCount": 170,
       "policyExempt": true
     },
     "C05": {
       "shortName": "Local Groceries",
       "method": "BASKET",
-      "sigma": 0.302,
-      "rho": 0.453,
-      "obsCount": 312,
+      "sigma": 0.297,
+      "rho": 0.449,
+      "obsCount": 340,
       "policyExempt": true
     },
     "C06": {
       "shortName": "Western Dairy",
       "method": "BASKET",
-      "sigma": 0.212,
-      "rho": 0.664,
-      "obsCount": 156,
+      "sigma": 0.209,
+      "rho": 0.634,
+      "obsCount": 170,
       "policyExempt": false
     },
     "C07": {
       "shortName": "Eating Out (Meals)",
       "method": "BASKET",
-      "sigma": 0.195,
-      "rho": 0.914,
-      "obsCount": 234,
+      "sigma": 0.191,
+      "rho": 0.922,
+      "obsCount": 255,
       "policyExempt": false
     },
     "C08": {
       "shortName": "Café Lattes",
       "method": "CPD",
-      "sigma": 0.139,
-      "rho": 0.812,
-      "obsCount": 150,
+      "sigma": 0.135,
+      "rho": 0.822,
+      "obsCount": 164,
       "policyExempt": false
     },
     "C09": {
       "shortName": "Public Transit",
       "method": "CPD",
-      "sigma": 0.284,
+      "sigma": 0.277,
       "rho": 0.886,
-      "obsCount": 156,
+      "obsCount": 170,
       "policyExempt": true
     },
     "C10": {
       "shortName": "Rideshare & Taxi",
       "method": "BASKET",
-      "sigma": 0.191,
-      "rho": 0.947,
-      "obsCount": 156,
+      "sigma": 0.186,
+      "rho": 0.942,
+      "obsCount": 170,
       "policyExempt": false
     },
     "C11": {
       "shortName": "Car & Fuel",
       "method": "BASKET",
-      "sigma": 0.295,
-      "rho": 0.44,
-      "obsCount": 156,
+      "sigma": 0.286,
+      "rho": 0.407,
+      "obsCount": 170,
       "policyExempt": true
     },
     "C12": {
       "shortName": "Mass Services (2A)",
       "method": "CPD",
-      "sigma": 0.189,
-      "rho": 0.954,
-      "obsCount": 156,
+      "sigma": 0.187,
+      "rho": 0.959,
+      "obsCount": 170,
       "policyExempt": false
     },
     "C13": {
@@ -1213,55 +1311,55 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 78,
+      "obsCount": 85,
       "policyExempt": false
     },
     "C14": {
       "shortName": "Private Clinical",
       "method": "BASKET",
-      "sigma": 0.279,
-      "rho": 0.888,
-      "obsCount": 156,
+      "sigma": 0.271,
+      "rho": 0.905,
+      "obsCount": 170,
       "policyExempt": true
     },
     "C15": {
       "shortName": "Alcohol & Bars",
       "method": "BASKET",
-      "sigma": 0.262,
-      "rho": 0.744,
-      "obsCount": 156,
+      "sigma": 0.257,
+      "rho": 0.733,
+      "obsCount": 170,
       "policyExempt": false
     },
     "C16": {
       "shortName": "Gym & Cinema",
       "method": "BASKET",
-      "sigma": 0.339,
-      "rho": 0.392,
-      "obsCount": 156,
+      "sigma": 0.34,
+      "rho": 0.384,
+      "obsCount": 170,
       "policyExempt": true
     },
     "C17": {
       "shortName": "Streaming Media",
       "method": "BASKET",
-      "sigma": 0.229,
-      "rho": 0.888,
-      "obsCount": 144,
+      "sigma": 0.22,
+      "rho": 0.894,
+      "obsCount": 158,
       "policyExempt": false
     },
     "C18": {
       "shortName": "Global Tradables",
       "method": "CPD",
-      "sigma": 0.142,
-      "rho": 0.301,
-      "obsCount": 216,
+      "sigma": 0.148,
+      "rho": 0.272,
+      "obsCount": 236,
       "policyExempt": true
     },
     "C14_CLINICAL_PAIR": {
       "shortName": "Clinical Labor Pair (10A+10B)",
       "method": "AUDIT_PAIR",
-      "sigma": 0.279,
-      "rho": 0.888,
-      "obsCount": 156,
+      "sigma": 0.271,
+      "rho": 0.905,
+      "obsCount": 170,
       "policyExempt": false
     }
   },
@@ -3133,6 +3231,174 @@
     },
     {
       "city": "Seattle",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "SanDiego",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "SanDiego",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "SanDiego",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Anchorage",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Anchorage",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Anchorage",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Atlanta",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Atlanta",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Atlanta",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Orlando",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Orlando",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Orlando",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "WashingtonDC",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "WashingtonDC",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "WashingtonDC",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "Philadelphia",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "Philadelphia",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "Philadelphia",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "SanJuan",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "SanJuan",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "SanJuan",
       "tier": "T3_STRUCTURAL",
       "lastRefreshed": "2026-12-10",
       "ageDays": 1,

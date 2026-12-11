@@ -1947,6 +1947,161 @@
         "Toyota US + WA DOL/RTA fees, Starbucks Seattle HQ, AMC Pacific Place, Visible, Quantum Fiber, Apple/Nike US & IKEA Renton"
       ],
       "documentedExceptions": []
+    },
+    "SanDiego": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) San Diego–Chula Vista–Carlsbad MSA median ($58,690) less 2026 Fed, CA FTB, 1.3% CA SDI & FICA",
+      "primarySources": [
+        "CDTFA 7.75% City of San Diego sales tax, Measure C hotel TOT + 2% TMD & San Diego MTS ($3.00 / $85 PRONTO cap; taxi rate schedule)",
+        "SDG&E 2026 Schedule TOU-DR1 + AB 205 Base Services Charge ($0.486/kWh @ 250 kWh) & AAA Dec 2026 San Diego gas ($5.339/gal)",
+        "Apartments.com / Rent.com / RentCafe Dec 2026 Downtown, North Park, Hillcrest, Chula Vista & La Mesa rents; Ralphs/Vons groceries",
+        "Toyota US + CA DMV fees, Starbucks SoCal, AMC Mission Valley 20, 24 Hour Fitness, Visible, AT&T Fiber, Apple/Nike US & IKEA Mission Valley"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "San Diego International Airport (SAN) has no direct rail/Trolley station in Dec 2026 (served by MTS Route 992 bus $3.00 or free San Diego Flyer shuttle to Old Town Trolley); left null."
+        }
+      ]
+    },
+    "Anchorage": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Anchorage, AK MSA median ($60,200) less 2026 Fed, 7.65% FICA & 0.50% AK employee SUI (0% AK income tax)",
+      "primarySources": [
+        "Municipality of Anchorage (0% general sales tax, 5% AMC 12.65 alcohol tax, 12% hotel bed tax, People Mover $2/$60 & AMC Title 11 taxi tariff)",
+        "Chugach Electric Association 2026 RCA tariff ($0.270/kWh @ 250 kWh), AAA Dec 2026 Anchorage gas ($3.812/gal) & ACS/GCI broadband",
+        "RentCafe / AHFC 2026 Anchorage rents, Fred Meyer & Carrs-Safeway groceries (AK freight premium) & Brown Jug alcohol retail",
+        "Kendall Toyota Anchorage + AK DMV MVRT, Kaladi Brothers, Cinemark Century 16, Solv/ANHC AK healthcare & Apple/Nike 0%-tax US retail"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Ted Stevens Anchorage International Airport (ANC) has no passenger rail link in Dec 2026 (served by People Mover Route 40 bus $2.00); left null."
+        },
+        {
+          "anchor": "13C",
+          "type": "APPROVED_NULL",
+          "reason": "IKEA does not operate retail stores or offer direct consumer delivery in Alaska (nearest store Renton, WA); left null for missing-safe CPD."
+        }
+      ]
+    },
+    "Atlanta": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Atlanta–Sandy Springs–Roswell MSA median ($51,170) less 2026 Fed, GA 4.99% flat (HB 463) & FICA",
+      "primarySources": [
+        "GA DOR 8.9% Atlanta sales tax (4.9% local grocery tax, 7% TAVT, 16.9%+$5 hotel tax), GA HB 463 (4.99% income tax) & MARTA ($2.50/$95)",
+        "Georgia Power Schedule R-31 (Jun 2026 tariff @ 250 kWh), AAA Dec 2026 Atlanta gas ($2.98/gal) & City of Atlanta Sec. 162-118 taxi tariff",
+        "RentCafe / Zumper 2026 Midtown, O4W, Marietta & Smyrna rents; Kroger & Publix Atlanta groceries",
+        "Toyota US + GA TAVT, Dancing Goats, AMC Madison Yards, Visible, AT&T Fiber, Apple/Nike US & IKEA Midtown Atlanta"
+      ],
+      "documentedExceptions": []
+    },
+    "Orlando": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Orlando–Kissimmee–Sanford MSA median ($46,630) less 2026 Fed & 7.65% FICA (0% FL income tax)",
+      "primarySources": [
+        "FL DOR 6.5% Orange County sales tax (0% grocery/OTC analgesics, 12.96% Orlando CST, 12.5% hotel tax) & LYNX ($2/$50)",
+        "OUC Schedule RS DemandLevel (Nov 2026 tariff @ 250 kWh), AAA Dec 2026 Orlando gas ($3.37/gal) & Orlando metered taxi ordinance",
+        "RentCafe / Apartments.com / Zumper 2026 Downtown, Lake Eola, Altamonte Springs & Kissimmee rents; Publix & Walmart groceries",
+        "Toyota US + FL DMV fees, Lineage/Craft & Common, Regal Waterford Lakes, Visible, AT&T Fiber, Apple/Nike US & IKEA Orlando Millenia"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Orlando International Airport (MCO) has no local commuter rail link to Downtown Orlando in Dec 2026 (Brightline is intercity only; served locally by LYNX Bus Link 11 $2.00); left null."
+        }
+      ]
+    },
+    "WashingtonDC": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Washington–Arlington–Alexandria MSA median ($71,060) less 2026 Fed, DC 4–6.5% & FICA (0% emp. PFL)",
+      "primarySources": [
+        "DC OTR 2026 taxes (6% general thru Sep 2027, 8% soda, 10% dining/bars, 10.25% retail alc, 15.95% hotel) & DC DMV 2.2% green MV excise",
+        "WMATA ($2.30 / $80 pass / $2.85 DCA rail), DFHV taxi tariff (+$1 active fuel surcharge), Pepco DC Schedule R & AAA Dec 2026 DC gas ($3.90/gal)",
+        "RentCafe / Zumper 2026 Dupont, Logan, Shaw, Silver Spring & Alexandria rents; Giant Food & Safeway DC groceries",
+        "Toyota US + DC DMV, Compass Coffee, AMC Georgetown, LA Fitness, Visible, Verizon Fios 300M, Apple Carnegie Library & IKEA College Park"
+      ],
+      "documentedExceptions": []
+    },
+    "Philadelphia": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) Philadelphia–Camden–Wilmington MSA median ($54,310) less 2026 Fed, PA 3.07%, Philly 3.735% Wage Tax, 0.07% UC & FICA",
+      "primarySources": [
+        "PA DOR & City of Philadelphia 2026 taxes (8% sales, 10% Liquor-by-the-Drink only, 1.5¢/oz PBT, 5% Amusement, 15.5% hotel, 3.735% Wage Tax, 0% footwear/gyms)",
+        "SEPTA post-hike fares ($2.90 / $116 / $8.75 PHL rail), PPA taxi Order 25-10 ($32 PHL flat), PECO Dec 2026 PTC & AAA Dec 2026 Philly gas ($3.78/gal)",
+        "RentCafe / Zumper 2026 Center City, Fishtown, NE Philly & Upper Darby rents; ShopRite/Giant groceries & Franklin Beverage",
+        "Toyota US + PennDOT, La Colombe/Elixr, Vybe Urgent Care ($145), AMC Fashion District, Visible, Verizon Fios 300M, Apple Walnut St & IKEA South Philly"
+      ],
+      "documentedExceptions": []
+    },
+    "SanJuan": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. May 2026) San Juan–Bayamón–Caguas, PR MSA median ($29,440) less 7.65% FICA & PR Hacienda §1021.01 (0% US Fed IRC §933)",
+      "primarySources": [
+        "PR Hacienda Law 1-2011 taxes (11.5% IVU, 7% DA 19-06 prepared food, 1% muni grocery, 9% Tourism Co. room tax & §3020.08 car arbitrios)",
+        "PREB / LUMA Energy Q4 2026 GRS tariff ($0.361/kWh @ 250 kWh), DACO Dec 2026 fuel ($0.94/L) & ATI Tren Urbano ($1.50/$50)",
+        "ORIL OA 2025-19 milk regulation ($7.09/gal), SuperMax/Econo/Walmart PR groceries & ClasificadosOnline/Zillow Dec 2026 San Juan rents",
+        "Toyota de Puerto Rico ($28,355 TSRP), Metro by T-Mobile PR, Claro Fibra PR, Caribbean Cinemas, Planet Fitness PR & IKEA Puerto Rico ($135+IVU)"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Luis Muñoz Marín International Airport (SJU) has no direct rail/metro link in Dec 2026 (Tren Urbano terminates at Sagrado Corazón ~9 km west; served only by AMA buses T5/D53 at $0.75); left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
