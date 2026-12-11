@@ -10,12 +10,12 @@
 - **Live Production URL:** https://priceprism.vercel.app (auto-deployed from `main` via Vercel with `buildCommand: "npm run check"`)
 - **GitHub Repository:** https://github.com/MelvinLecoy/PricePrism
 - **Local Workspace Path:** `/Users/dz/.gemini/antigravity/scratch/priceprism`
-- **Current Scale (as of Dec 10, 2026 / Wave 8):**
-  - **66 Audited Global Cities** across **35 Currencies** and **7 Regional Filter Buckets**
-  - **44 Standardized Product Descriptions (SPDs)** = **2,904 verified anchor cells**
+- **Current Scale (as of Dec 10, 2026 / Wave 8 + Ann Arbor):**
+  - **67 Audited Global Cities** across **35 Currencies** and **7 Regional Filter Buckets**
+  - **44 Standardized Product Descriptions (SPDs)** = **2,948 verified anchor cells**
   - **18 Economically Homogeneous Price Categories** across **5 Domains**
   - **10 FX-Invariant / Work-Time Structural Ratios** + **4 Built-In Lifestyle Personas** (live interactive 18-slider weighting)
-  - **0 Audit Errors · 0 Audit Warnings · 792/792 Same-Person Checks Passed · 198/198 Freshness SLA Buckets Fresh**
+  - **0 Audit Errors · 0 Audit Warnings · 804/804 Same-Person Checks Passed · 201/201 Freshness SLA Buckets Fresh**
 
 ### Core Economic Thesis
 Single-number cost-of-living indices (Numbeo, Expatistan, EIU) systematically distort urban price comparisons because cities operate under **orthogonal price regimes** driven by five distinct economic forces:
@@ -239,7 +239,7 @@ Every anchor code below is registered identically in `data/protocol/spd-catalog.
 ## 6. Complete 66-City & 35-Currency Master Registry (Dec 10, 2026)
 
 ### Regional Filter Buckets (`REGION_FILTERS` in `src/data/benchmarkData.ts`)
-- `ALL` (**66**) · `EUROPE` (**20**, incl. transcontinental Istanbul, Moscow, St. Petersburg) · `NORTH_AMERICA` (**13**) · `APAC` (**16** = East Asia + Southeast Asia + Oceania) · `SOUTH_CENTRAL_ASIA` (**5** = South Asia + Central Asia) · `LATAM` (**9**) · `AFRICA_MENA` (**3** = Africa + Middle East).
+- `ALL` (**67**) · `EUROPE` (**20**, incl. transcontinental Istanbul, Moscow, St. Petersburg) · `NORTH_AMERICA` (**14**) · `APAC` (**16** = East Asia + Southeast Asia + Oceania) · `SOUTH_CENTRAL_ASIA` (**5** = South Asia + Central Asia) · `LATAM` (**9**) · `AFRICA_MENA` (**3** = Africa + Middle East).
 
 ### 35 Currencies Frozen FX Snapshot (`CURRENCY_META` in `src/lib/priceEngine.ts`)
 `USD: 1.0 ($)` · `GBP: 1/1.31 (£)` · `JPY: 160.5 (¥)` · `BRL: 5.68 (R$)` · `AED: 3.6725` · `CNY: 6.67 (¥)` · `SGD: 1.292 (S$)` · `CHF: 0.8583` · `EUR: 0.9224 (€)` · `KRW: 1321.9 (₩)` · `AUD: 1.5156 (A$)` · `THB: 33.87 (฿)` · `MXN: 19.84 (MX$)` · `RUB: 82.25 (₽)` · `UAH: 45.13 (₴)` · `CAD: 1.431 (C$)` · `HUF: 338.24 (Ft)` · `RON: 4.9235` · `HKD: 7.832 (HK$)` · `TWD: 33.03 (NT$)` · `MYR: 4.145 (RM)` · `IDR: 18388 (Rp)` · `UZS: 12121` · `KZT: 463.09 (₸)` · `INR: 92.74 (₹)` · `VND: 25990 (₫)` · `ZAR: 17.44 (R)` · `ARS: 1630` · `CLP: 1030` · `COP: 3515` · `UYU: 41.3 ($U)` · `TRY: 51.1 (₺)` · `NOK: 9.86` · `DKK: 6.91` · `ISK: 126.02`.
@@ -314,10 +314,11 @@ Every anchor code below is registered identically in `data/protocol/spd-catalog.
 | 64 | `Copenhagen` | Copenhagen, Denmark | Europe | DKK | 6.91 | `#A4161A` | \$3,041 | \$1,123 | \$3,492 | \$4,389 | 69.3% |
 | 65 | `Reykjavik` | Reykjavik, Iceland | Europe | ISK | 126.02 | `#0277BD` | \$3,490 | **\$1,427** | \$3,979 | \$4,898 | 71.2% |
 | 66 | `Montreal` | Montreal, Canada | North America | CAD | 1.431 | `#9333EA` | \$2,067 | \$844 | \$2,231 | \$2,927 | 70.6% |
+| 67 | `AnnArbor` | Ann Arbor, US | North America | USD | 1 | `#00274C` | \$2,394 | \$958 | \$2,582 | \$3,764 | **63.6%** |
 
 ### All Registered Exceptions in `data/provenance/ledger.json`
 - **`APPROVED_NULL` (Missing-Safe CPD):**
-  - `2B_rail`: `Kyiv`, `Tashkent`, `Almaty`, `HoChiMinhCity`, `Hanoi`, `CapeTown`, `BuenosAires`, `Santiago`, `Bogota`, `Medellin`, `Montevideo`, `Houston`, `Reykjavik`, `Montreal` (14 cities without operational airport rail in Dec 2026)
+  - `2B_rail`: `Kyiv`, `Tashkent`, `Almaty`, `HoChiMinhCity`, `Hanoi`, `CapeTown`, `BuenosAires`, `Santiago`, `Bogota`, `Medellin`, `Montevideo`, `Houston`, `Reykjavik`, `Montreal`, `AnnArbor` (15 cities without operational airport rail in Dec 2026)
   - `2B_taxi`: `Kyiv` (airspace closed under martial law)
   - `6D_sbux`: `Kyiv`, `Tashkent` (Starbucks absent; note Reykjavik IS active since Jul 2025!)
   - `12C_nflx` & `12C_spot`: `Shanghai`, `Beijing`, `Chongqing`, `Shenzhen`, `Moscow`, `StPetersburg` (6 cities — strictly synced with `noGlobalStreamingCities` in `scripts/verify-engine.mjs`!)

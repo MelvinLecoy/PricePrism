@@ -1,12 +1,12 @@
 {
-  "auditedAt": "2026-12-11T01:53:15.516Z",
+  "auditedAt": "2026-12-11T02:07:48.904Z",
   "asOfDate": "2026-12-11",
   "vintageDate": "2026-12-10",
   "protocolVersion": "3.0.0",
-  "previousRunFile": "2026-12-10_wave7-thirteen-americas-cities-56-total.json",
+  "previousRunFile": "2026-12-10_wave8-ten-europe-nordics-montreal-66-total.json",
   "summary": {
     "status": "PASS",
-    "citiesAudited": 66,
+    "citiesAudited": 67,
     "anchorsAudited": 44,
     "categoriesAudited": 18,
     "errors": 0,
@@ -941,15 +941,29 @@
       "transitPassBreakeven": 29.33,
       "iphoneUsdSanity": 1405.25,
       "nikeUsdSanity": 120.52
+    },
+    "AnnArbor": {
+      "monthlyHoursPerNetWage": 173.3,
+      "barberToCleaningRatio": 0.8,
+      "barberToQuickLunchRatio": 2.83,
+      "sitDownToQuickLunchRatio": 2.28,
+      "gpToBarberRatio": 3.19,
+      "localBeerToRetailBeerRatio": 3.32,
+      "pubBeerVsLocalBeer": 1.5,
+      "centralityGradient": 1.47,
+      "core1BrImpliedAreaRatio": 1.24,
+      "transitPassBreakeven": 30,
+      "iphoneUsdSanity": 1270.94,
+      "nikeUsdSanity": 121.9
     }
   },
   "categoryStats": {
     "C01": {
       "shortName": "Shelter (Space)",
       "method": "BASKET",
-      "sigma": 0.102,
+      "sigma": 0.101,
       "rho": 0.976,
-      "obsCount": 132,
+      "obsCount": 134,
       "policyExempt": false
     },
     "C02": {
@@ -957,7 +971,7 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 66,
+      "obsCount": 67,
       "policyExempt": false
     },
     "C03": {
@@ -965,79 +979,79 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 66,
+      "obsCount": 67,
       "policyExempt": false
     },
     "C04": {
       "shortName": "Telecom Bundle",
       "method": "BASKET",
-      "sigma": 0.319,
+      "sigma": 0.317,
       "rho": 0.787,
-      "obsCount": 132,
+      "obsCount": 134,
       "policyExempt": true
     },
     "C05": {
       "shortName": "Local Groceries",
       "method": "BASKET",
-      "sigma": 0.293,
-      "rho": 0.475,
-      "obsCount": 264,
+      "sigma": 0.292,
+      "rho": 0.468,
+      "obsCount": 268,
       "policyExempt": true
     },
     "C06": {
       "shortName": "Western Dairy",
       "method": "BASKET",
-      "sigma": 0.202,
-      "rho": 0.651,
-      "obsCount": 132,
+      "sigma": 0.2,
+      "rho": 0.654,
+      "obsCount": 134,
       "policyExempt": false
     },
     "C07": {
       "shortName": "Eating Out (Meals)",
       "method": "BASKET",
-      "sigma": 0.188,
-      "rho": 0.909,
-      "obsCount": 198,
+      "sigma": 0.187,
+      "rho": 0.911,
+      "obsCount": 201,
       "policyExempt": false
     },
     "C08": {
       "shortName": "Café Lattes",
       "method": "CPD",
-      "sigma": 0.138,
-      "rho": 0.786,
-      "obsCount": 130,
+      "sigma": 0.137,
+      "rho": 0.789,
+      "obsCount": 132,
       "policyExempt": false
     },
     "C09": {
       "shortName": "Public Transit",
       "method": "CPD",
-      "sigma": 0.302,
-      "rho": 0.863,
-      "obsCount": 132,
+      "sigma": 0.3,
+      "rho": 0.861,
+      "obsCount": 134,
       "policyExempt": true
     },
     "C10": {
       "shortName": "Rideshare & Taxi",
       "method": "BASKET",
-      "sigma": 0.192,
-      "rho": 0.946,
-      "obsCount": 132,
+      "sigma": 0.194,
+      "rho": 0.944,
+      "obsCount": 134,
       "policyExempt": false
     },
     "C11": {
       "shortName": "Car & Fuel",
       "method": "BASKET",
-      "sigma": 0.288,
-      "rho": 0.447,
-      "obsCount": 132,
+      "sigma": 0.286,
+      "rho": 0.441,
+      "obsCount": 134,
       "policyExempt": true
     },
     "C12": {
       "shortName": "Mass Services (2A)",
       "method": "CPD",
-      "sigma": 0.202,
-      "rho": 0.942,
-      "obsCount": 132,
+      "sigma": 0.201,
+      "rho": 0.944,
+      "obsCount": 134,
       "policyExempt": false
     },
     "C13": {
@@ -1045,55 +1059,55 @@
       "method": "BASKET",
       "sigma": null,
       "rho": null,
-      "obsCount": 66,
+      "obsCount": 67,
       "policyExempt": false
     },
     "C14": {
       "shortName": "Private Clinical",
       "method": "BASKET",
-      "sigma": 0.297,
-      "rho": 0.872,
-      "obsCount": 132,
+      "sigma": 0.295,
+      "rho": 0.876,
+      "obsCount": 134,
       "policyExempt": true
     },
     "C15": {
       "shortName": "Alcohol & Bars",
       "method": "BASKET",
-      "sigma": 0.271,
-      "rho": 0.746,
-      "obsCount": 132,
+      "sigma": 0.27,
+      "rho": 0.747,
+      "obsCount": 134,
       "policyExempt": false
     },
     "C16": {
       "shortName": "Gym & Cinema",
       "method": "BASKET",
-      "sigma": 0.351,
-      "rho": 0.324,
-      "obsCount": 132,
+      "sigma": 0.35,
+      "rho": 0.318,
+      "obsCount": 134,
       "policyExempt": true
     },
     "C17": {
       "shortName": "Streaming Media",
       "method": "BASKET",
-      "sigma": 0.239,
-      "rho": 0.887,
-      "obsCount": 120,
+      "sigma": 0.238,
+      "rho": 0.885,
+      "obsCount": 122,
       "policyExempt": false
     },
     "C18": {
       "shortName": "Global Tradables",
       "method": "CPD",
       "sigma": 0.141,
-      "rho": 0.245,
-      "obsCount": 183,
+      "rho": 0.239,
+      "obsCount": 186,
       "policyExempt": true
     },
     "C14_CLINICAL_PAIR": {
       "shortName": "Clinical Labor Pair (10A+10B)",
       "method": "AUDIT_PAIR",
-      "sigma": 0.297,
-      "rho": 0.872,
-      "obsCount": 132,
+      "sigma": 0.295,
+      "rho": 0.876,
+      "obsCount": 134,
       "policyExempt": false
     }
   },
@@ -2677,6 +2691,30 @@
     },
     {
       "city": "Montreal",
+      "tier": "T3_STRUCTURAL",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 270,
+      "status": "FRESH"
+    },
+    {
+      "city": "AnnArbor",
+      "tier": "T1_HIGH",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 90,
+      "status": "FRESH"
+    },
+    {
+      "city": "AnnArbor",
+      "tier": "T2_MEDIUM",
+      "lastRefreshed": "2026-12-10",
+      "ageDays": 1,
+      "maxStalenessDays": 180,
+      "status": "FRESH"
+    },
+    {
+      "city": "AnnArbor",
       "tier": "T3_STRUCTURAL",
       "lastRefreshed": "2026-12-10",
       "ageDays": 1,

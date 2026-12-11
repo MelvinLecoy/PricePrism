@@ -34,7 +34,7 @@ try {
 
   try {
     // 1. Structural dataset schema assertions
-    assert.ok(data.CITIES.length >= 66, 'Expected at least 66 benchmark cities (Waves 1–8)');
+    assert.ok(data.CITIES.length >= 67, 'Expected at least 67 benchmark cities (Waves 1–8 + Ann Arbor)');
     assert.ok(data.ANCHORS.length >= 44, 'Expected at least 44 verified SPD anchors');
     assert.equal(data.CATEGORIES.length, 18, 'Expected 18 perfected categories');
 
@@ -152,6 +152,8 @@ try {
     assert.ok(baseBudgets.Munich.totalTransitUsd > baseBudgets.Berlin.totalTransitUsd * 1.2, 'Munich must exceed Berlin by >20% on shelter/services gap');
     assert.ok(baseBudgets.Toronto.totalTransitUsd > baseBudgets.Montreal.totalTransitUsd * 1.15, 'Toronto must exceed Montreal by >15% on rent & hydro gap');
     assert.ok(baseBudgets.Istanbul.transitPctOfPay > 150, 'Istanbul formal-wage squeeze must exceed 150% of net median pay');
+    assert.ok(baseBudgets.AnnArbor.transitPctOfPay < 66, 'Ann Arbor must rank top-10 globally in real affordability (<66% of net pay)');
+    assert.ok(baseBudgets.Chicago.totalTransitUsd > baseBudgets.AnnArbor.totalTransitUsd * 1.2, 'Chicago must exceed Ann Arbor by >20% on rent & taxes');
 
     // 4. CSV export integrity
     const csv = engine.buildCsvExport(defaultSettings);

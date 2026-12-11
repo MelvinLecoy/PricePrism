@@ -1607,6 +1607,30 @@
           "reason": "REM YUL–Aéroport-Montréal-Trudeau rail station is scheduled to open in late 2027 (rem.info/admtl.com); only STM 747 express bus (C$11.25) serves YUL in Dec 2026; left null."
         }
       ]
+    },
+    "AnnArbor": {
+      "onboardedDate": "2026-12-10",
+      "lastFullAuditDate": "2026-12-10",
+      "lastRefreshedByTier": {
+        "T1_HIGH": "2026-12-10",
+        "T2_MEDIUM": "2026-12-10",
+        "T3_STRUCTURAL": "2026-12-10"
+      },
+      "samePersonAuditPassed": true,
+      "wageAgency": "US BLS OEWS May 2025 (pub. Jul 2026) Ann Arbor MSA median est. from $35.35/hr mean less 2026 Fed + MI 4.25% + 7.65% FICA",
+      "primarySources": [
+        "TheRide (AAATA) 2026 fares ($1.50 single / $45 30-Day Flex Pass) & Washtenaw County 5% accommodations tax",
+        "DTE Energy MI Rate D1.11 Non-Summer + 4% MI residential electricity sales tax ($0.2313/kWh) & AAA Dec 2026 Ann Arbor gas ($3.52/gal)",
+        "Meijer & Kroger Ann Arbor groceries (0% MI tax), Frita Batidos, Ashley’s, Coach & Four / Arcade Barbers & HELLOMED / MI Express Urgent Care",
+        "Zillow/Apartments.com late-2026 Ann Arbor & Ypsilanti/Pittsfield rents; Toyota MI, Briarwood Apple Store, Nike US & IKEA Canton MI"
+      ],
+      "documentedExceptions": [
+        {
+          "anchor": "2B_rail",
+          "type": "APPROVED_NULL",
+          "reason": "Detroit Metropolitan Airport (DTW) has no direct rail/metro link to Ann Arbor in Dec 2026 (served by Michigan Flyer express motorcoach $15 & airport taxis); left null."
+        }
+      ]
     }
   },
   "lastUpdated": "2026-12-10",
